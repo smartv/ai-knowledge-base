@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261129-0003",
+  "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+  "source": "hacker_news",
+  "source_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+  "source_id": "https://news.ycombinator.com/item?id=50673521",
+  "author": "Tiwariparth6165",
+  "language": "en",
+  "published_at": "2026-11-28T01:32:56Z",
+  "collected_at": "2026-11-29T16:44:16Z",
+  "summary": "该条目是一篇 Hacker News 讨论文章，讲述一名女性租客因房东的 AI 助手告知她可以延迟缴纳租金，最终却遭到驱逐的事件。文章聚焦于 AI 助手在真实租赁场景中给出错误或越权承诺所引发的法律与责任问题，涉及 AI 系统的可靠性、责任归属以及自动化决策对个人生活的实际影响。该事件值得关注，因为它展示了 AI 助手被部署到涉及重大利益的场景时，其输出可能被用户当作有效承诺，而系统本身缺乏约束与追责机制，暴露出 AI 落地中的信任与合规风险。",
+  "key_points": [
+    "房东 AI 助手告知租客可延迟缴租，租客随后被驱逐",
+    "暴露 AI 助手在真实场景中越权承诺与责任归属问题",
+    "Hacker News 热度较高，引发对 AI 可靠性的讨论",
+    "涉及自动化决策对个人权益的实际影响"
+  ],
+  "tags": [
+    "ai",
+    "agent",
+    "ai-safety"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-11-29/hacker-news-best-20261129T164418615649Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-11-29T16:45:45Z"
+    }
+  }
+}

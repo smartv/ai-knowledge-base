@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261129-0001",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "source": "hacker_news",
+  "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "source_id": "https://news.ycombinator.com/item?id=50676752",
+  "author": "homarp",
+  "language": "en",
+  "published_at": "2026-11-28T11:57:04Z",
+  "collected_at": "2026-11-29T16:44:16Z",
+  "summary": "该条目报道 Hugging Face 平台上带有隐藏恶意代码的 GGUF 格式大模型，据称已影响 2400 名受害者。GGUF 是本地推理常用的模型文件格式，用户下载模型权重后通常直接加载运行，这一环节的安全审查相对薄弱。该事件揭示模型分发供应链中的信任风险：恶意模型文件可能在加载或运行阶段执行有害行为，而普通用户难以察觉。对依赖开源模型进行本地部署的开发者与组织而言，这提醒需要建立模型来源核验、文件扫描与运行隔离等防护措施。条目在 Hacker News 获得 315 点、97 条评论，说明模型供应链安全已成为社区高度关注的议题。",
+  "key_points": [
+    "Hugging Face 上恶意 GGUF 模型据称已影响 2400 名受害者",
+    "GGUF 为本地推理常用格式，加载环节安全审查薄弱",
+    "暴露开源模型分发的供应链信任与投毒风险",
+    "社区热度高，反映模型安全议题受广泛关注"
+  ],
+  "tags": [
+    "llm",
+    "ai-safety",
+    "open-source"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.8,
+  "score": 8,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-11-29/hacker-news-best-20261129T164418615649Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-11-29T16:45:45Z"
+    }
+  }
+}

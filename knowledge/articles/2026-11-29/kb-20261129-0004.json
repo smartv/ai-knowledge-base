@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261129-0004",
+  "title": "I'm Scared of AI",
+  "source": "hacker_news",
+  "source_url": "https://thesoapbox.email/archive/3",
+  "source_id": "https://news.ycombinator.com/item?id=50669561",
+  "author": "mgirkins",
+  "language": "en",
+  "published_at": "2026-11-27T17:45:31Z",
+  "collected_at": "2026-11-29T16:44:16Z",
+  "summary": "这是 Hacker News 上的一篇个人观点文章，标题为《I'm Scared of AI》，发布在 thesoapbox.email 上，作者为 mgirkins。从标题与来源看，文章围绕作者对 AI 的担忧展开，属于个人评论而非技术发布或研究论文。条目本身仅提供标题、链接与讨论数据，未披露具体论点、案例或数据。其值得关注之处在于 HN 上的讨论热度：221 分、255 条评论，说明该话题在技术社区引发较大争议与共鸣，可作为观察从业者对 AI 风险情绪与公共讨论走向的样本。由于缺少正文细节，无法判断其论证质量与具体主张，分析时应保持谨慎。",
+  "key_points": [
+    "标题表明作者对 AI 表达恐惧与担忧",
+    "属个人观点文章，非技术发布或研究论文",
+    "HN 热度 221 分、255 条评论，讨论度高",
+    "条目未提供正文细节，具体论点无法核实"
+  ],
+  "tags": [
+    "ai",
+    "ai-safety",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-29/hacker-news-best-20261129T164418615649Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

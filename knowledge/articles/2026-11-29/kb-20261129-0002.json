@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261129-0002",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "source": "hacker_news",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "source_id": "https://news.ycombinator.com/item?id=50686688",
+  "author": "bloopernova",
+  "language": "en",
+  "published_at": "2026-11-29T10:46:31Z",
+  "collected_at": "2026-11-29T16:44:16Z",
+  "summary": "该条目是 Google Antigravity CLI 仓库中的一个 issue，指出通过 ACP 使用 custom-agent 时，每个 token 会消耗 4 倍配额。它反映的是代理接入层与计费/配额统计之间的不一致问题，可能直接影响依赖该 CLI 的开发者成本与用量规划。由于该 issue 在 Hacker News 获得 390 分、190 条评论，说明配额计量异常已引起较多开发者共鸣，值得关注其后续定位与修复进展。",
+  "key_points": [
+    "Antigravity CLI 的 custom-agent 经 ACP 调用时每 token 消耗 4 倍配额",
+    "问题以 GitHub issue 形式提出，涉及代理接入与配额计量",
+    "HN 热度 390 分、190 条评论，开发者关注度较高",
+    "可能影响使用该 CLI 的开发者成本与用量预估"
+  ],
+  "tags": [
+    "agent",
+    "cli",
+    "tool-use"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-11-29/hacker-news-best-20261129T164418615649Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-11-29T16:45:45Z"
+    }
+  }
+}
