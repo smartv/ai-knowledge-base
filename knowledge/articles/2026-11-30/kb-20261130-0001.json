@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261130-0001",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "source_id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-11-30T15:10:01Z",
+  "collected_at": "2026-11-30T20:49:57Z",
+  "summary": "该条目为 Hugging Face 博客发布的 Granite Docling V2，标题表明其定位是面向端到端文档转换的紧凑型视觉语言模型。它要解决的问题是文档转换流程通常需要多个环节拼接，而该系列尝试用单一视觉语言模型完成从文档图像到目标格式的端到端转换，并以紧凑模型形态降低部署成本。值得关注的原因在于：文档转换是企业与知识管理场景的高频需求，紧凑型视觉语言模型若能在该任务上达到可用效果，将有利于本地化与低成本部署；同时它延续了 IBM Granite 系列在开源模型生态中的布局。由于条目未提供描述，具体能力、参数规模、评测结果与发布细节均无法确认，需以原文为准。",
+  "key_points": [
+    "标题显示为面向端到端文档转换的紧凑型视觉语言模型",
+    "以单一模型替代多环节文档转换流程的思路值得关注",
+    "紧凑形态有利于低成本与本地化部署",
+    "条目无描述，具体参数与评测表现未知"
+  ],
+  "tags": [
+    "vision",
+    "model",
+    "open-source"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-30/huggingface-blog-20261130T205000540628Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261130-0006",
+  "title": "Edge AI in wonderland",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "source_id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-11-30T11:16:32Z",
+  "collected_at": "2026-11-30T20:49:57Z",
+  "summary": "这是 Hugging Face 博客上由 Arm 发布的一篇题为《Edge AI in wonderland》的文章，来源为 RSS 订阅，发布时间为 2026-11-30。条目未提供描述内容，因此无法确认文章的具体技术内容、涉及的产品或方法论。从标题与发布方推断，文章主题与边缘侧人工智能相关，可能讨论在终端或嵌入式设备上运行 AI 的实践与前景，但这一推断仅基于标题，缺乏原文事实支撑。该条目值得关注之处在于 Hugging Face 与 Arm 两个平台在边缘 AI 方向的联合发声，可能对关注端侧推理、部署与硬件协同的读者有参考价值；在缺少描述的情况下，建议读者直接查阅原文以获取准确信息，不宜依据本条摘要做技术判断。",
+  "key_points": [
+    "标题为 Edge AI in wonderland，由 Arm 发布于 Hugging Face 博客",
+    "条目无描述，具体技术内容与结论无法从现有信息确认",
+    "主题指向边缘 AI，涉及端侧运行与部署方向",
+    "发布方组合暗示硬件与模型社区在边缘场景的协作"
+  ],
+  "tags": [
+    "ai",
+    "deployment",
+    "inference"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-30/huggingface-blog-20261130T205000540628Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261130-0004",
+  "title": "An Introduction to Probabilistic Programming (2021)",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/1809.10756",
+  "source_id": "https://lobste.rs/s/qtjgym",
+  "author": "arxiv.org via priime",
+  "language": "en",
+  "published_at": "2026-11-30T18:47:51Z",
+  "collected_at": "2026-11-30T20:49:57Z",
+  "summary": "该条目指向 arXiv 论文《An Introduction to Probabilistic Programming》（编号 1809.10756，标题标注 2021），来源为 RSS 聚合，描述中仅含 Lobste.rs 评论链接，未提供摘要、方法或实验信息。从标题可知其主题是概率编程入门，通常面向希望用编程语言表达概率模型并进行推断的读者，属于教学/综述性质的介绍材料。值得关注之处在于概率编程为不确定性建模提供统一框架，是统计学习与生成模型的基础工具之一；但本条信息量极少，无法判断其具体贡献、覆盖范围或与当前技术热点的关联，因此评分应保持谨慎。",
+  "key_points": [
+    "标题表明为概率编程入门介绍材料",
+    "条目仅含评论链接，无摘要与实验细节",
+    "主题涉及概率模型表达与推断",
+    "信息量有限，难以评估具体贡献"
+  ],
+  "tags": [
+    "paper",
+    "research",
+    "training"
+  ],
+  "category": "paper",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-30/lobsters-ai-ml-20261130T205000539842Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

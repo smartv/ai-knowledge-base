@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261130-0010",
+  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "source_id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-11-30T00:00:00Z",
+  "collected_at": "2026-11-30T20:49:57Z",
+  "summary": "该条目是 OpenAI 商业客户故事，介绍 Smart Biz iT 创始人 Shawn Thornton 使用名为 dot 的助手为小企业构建“网络教练”类应用。dot 负责协调任务与后续跟进，并发现问题，帮助这支小团队在服务客户的同时开发 SecuriNav。条目价值在于展示小型团队如何借助 AI 助手承担协调与跟进工作，从而在不扩充人手的情况下维持客户服务并推进产品开发，属于 AI 在中小企业运营中的落地案例，而非技术发布或模型能力说明。",
+  "key_points": [
+    "OpenAI 客户故事，介绍 Smart Biz iT 的实践",
+    "dot 负责任务协调、后续跟进与问题发现",
+    "帮助小团队兼顾客户服务与 SecuriNav 开发",
+    "属于中小企业应用 AI 助手的落地案例"
+  ],
+  "tags": [
+    "agent",
+    "automation",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-30/openai-blog-20261130T205000540241Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

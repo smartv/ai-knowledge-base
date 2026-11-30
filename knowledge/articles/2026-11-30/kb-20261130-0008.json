@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261130-0008",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "source": "rss",
+  "source_url": "https://arxiv.org/html/2605.10754",
+  "source_id": "https://lobste.rs/s/4mt9fz",
+  "author": "arxiv.org via saulshanabrook",
+  "language": "en",
+  "published_at": "2026-11-29T18:42:55Z",
+  "collected_at": "2026-11-30T20:49:57Z",
+  "summary": "该条目是一篇 arXiv 论文的链接，标题为《The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents》，由 saulshanabrook 通过 RSS 分享，并附有 Lobste.rs 的讨论链接。从标题看，论文主张基础智能体（foundation agents）研究缺少一门“智能体控制论”学科，用以理解智能体如何被使用、如何相互协作与调控。条目本身仅提供标题、链接与评论入口，未给出摘要、方法、实验或结论，因此无法确认其具体贡献与证据强度。值得关注之处在于它提出了一个跨学科视角，可能为智能体编排、运行时治理与安全对齐提供新的理论框架，但在缺少原文细节的情况下应保持谨慎。",
+  "key_points": [
+    "标题提出“智能体控制论”作为基础智能体缺失的科学",
+    "条目仅含 arXiv 链接与 Lobste.rs 评论入口，无摘要细节",
+    "主题涉及智能体使用、编排与调控的理论视角",
+    "缺少方法与实验信息，贡献与证据强度待核实"
+  ],
+  "tags": [
+    "agent",
+    "agents",
+    "research"
+  ],
+  "category": "paper",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-30/lobsters-ai-ml-20261130T205000539842Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

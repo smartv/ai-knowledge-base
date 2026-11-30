@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261130-0009",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+  "source_id": "https://openai.com/business/customer-stories/netomi-2026",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-11-30T08:00:00Z",
+  "collected_at": "2026-11-30T20:49:57Z",
+  "summary": "这是 OpenAI 商业客户案例页，介绍 Netomi 的 Agentic Digital Experience Studio 如何借助 OpenAI 的前沿智能，在每位客户探索品牌数字世界时动态塑造该体验。条目本身是厂商客户故事，而非技术发布或研究论文，因此信息量有限：它说明企业级智能体体验正被用于面向客户的数字交互场景，体现 OpenAI 模型在企业营销与客户体验领域的落地方式。值得关注之处在于它反映了“智能体化网络”在企业侧的产品化方向，但缺少具体架构、性能数据与可复现细节，参考价值偏向行业动向而非技术深度。",
+  "key_points": [
+    "OpenAI 商业客户案例，介绍 Netomi 的企业级智能体体验产品",
+    "产品基于 OpenAI 前沿模型能力构建",
+    "面向客户探索品牌数字世界时动态生成体验",
+    "属厂商叙事，无技术架构与量化数据"
+  ],
+  "tags": [
+    "agent",
+    "openai",
+    "product"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-11-30/openai-blog-20261130T205000540241Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
