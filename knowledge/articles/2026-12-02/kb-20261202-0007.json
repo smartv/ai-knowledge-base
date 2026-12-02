@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261202-0007",
+  "title": "FizzBuzz at the Frontier: Humans Need Not Apply",
+  "source": "rss",
+  "source_url": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
+  "source_id": "https://lobste.rs/s/gvpcsn",
+  "author": "kirancodes.me by kirancodes",
+  "language": "en",
+  "published_at": "2026-12-01T23:44:11Z",
+  "collected_at": "2026-12-02T05:25:28Z",
+  "summary": "这是一篇来自个人博客 kirancodes.me 的文章，标题为《FizzBuzz at the Frontier: Humans Need Not Apply》，在 Lobste.rs 上有讨论入口。从标题看，文章以经典的 FizzBuzz 编程题作为切入点，讨论前沿模型在基础编程任务上的表现，并借“Humans Need Not Apply”这一说法引出人类程序员是否会被替代的话题。但所提供的描述仅包含 Lobste.rs 评论链接，没有给出文章正文、具体模型、测试方法、数据或结论，因此无法确认其实际内容与论证质量。该条目热度为 0，属于个人观点类文章，值得关注之处仅在于它触及模型编程能力与人类岗位替代这一持续讨论的话题，实际参考价值需待阅读原文后判断。",
+  "key_points": [
+    "标题借 FizzBuzz 与“Humans Need Not Apply”讨论模型编程能力与人类替代",
+    "来源为个人博客，Lobste.rs 提供评论入口",
+    "描述仅含评论链接，缺少正文、模型与数据细节",
+    "热度为 0，属个人观点类内容，参考价值待原文确认"
+  ],
+  "tags": [
+    "llm",
+    "coding-assistant",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-02/lobsters-ai-ml-20261202T052530167156Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

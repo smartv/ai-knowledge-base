@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261202-0004",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "source": "rss",
+  "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "source_id": "https://openai.com/index/openai-aws-reinvent-2026",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-01T16:30:00Z",
+  "collected_at": "2026-12-02T05:25:28Z",
+  "summary": "OpenAI 与 AWS 在 re:Invent 大会上宣布扩大双方合作，目标是帮助企业加强网络防御能力，并推动 AI 进入生产环境。该条目属于企业级合作与落地类消息，核心信息集中在“安全防护”与“生产化部署”两个方向，但描述未披露具体产品、技术细节、可用区域或时间表。值得关注之处在于，两大平台厂商的合作通常会影响企业采购路径、云上 AI 部署方式以及安全合规方案的选择；不过由于信息量有限，实际影响仍需等待更多细节公布后才能判断。",
+  "key_points": [
+    "OpenAI 与 AWS 宣布扩大合作伙伴关系",
+    "合作聚焦企业网络防御与 AI 生产化落地",
+    "未披露具体产品、技术细节与时间表",
+    "可能影响企业云上 AI 部署与采购路径"
+  ],
+  "tags": [
+    "openai",
+    "deployment",
+    "ai-safety"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-02/openai-blog-20261202T052530167877Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
