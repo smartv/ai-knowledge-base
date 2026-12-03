@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "openai-blog",
+  "source": "rss",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "author": "openai-blog",
+      "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "published_at": "2026-12-02T20:00:00Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "author": "openai-blog",
+      "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "published_at": "2026-12-02T20:00:00Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "author": "openai-blog",
+      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "published_at": "2026-12-02T01:05:00Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "author": "openai-blog",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "published_at": "2026-12-02T08:00:00Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/godaddy",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "author": "openai-blog",
+      "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "published_at": "2026-12-02T00:00:00Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

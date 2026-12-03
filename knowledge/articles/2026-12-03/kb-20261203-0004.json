@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0004",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source_id": "https://huggingface.co/blog/allenai/molmoweb2",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-02T15:59:23Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "该条目为 Hugging Face 博客上 AllenAI 发布的 MolmoWeb 2 公告，标题表明其主题是借助强化学习推进开放式视觉网页智能体。由于描述为空，可确认的信息仅限于标题层面：它属于视觉网页智能体方向的工作，强调“开放”与强化学习训练方法，并以 MolmoWeb 系列第二代的形式发布。其潜在价值在于视觉网页智能体需要同时处理网页界面理解与多步操作决策，强化学习是提升这类长程交互能力的常见路径，而开放属性有利于社区复现与后续研究。但条目未提供模型规模、基准成绩、数据构成或开放程度等细节，实际影响需以原文为准，当前仅可视为值得跟踪的发布信号。",
+  "key_points": [
+    "标题显示为 MolmoWeb 系列第二代视觉网页智能体发布",
+    "方法上强调使用强化学习推进开放视觉网页智能体",
+    "条目无描述，具体模型规模与评测结果未知",
+    "开放属性可能利于社区复现与后续研究"
+  ],
+  "tags": [
+    "agent",
+    "vision",
+    "open-source"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-03/huggingface-blog-20261203T095042875293Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

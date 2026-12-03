@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0001",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "source": "rss",
+  "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "source_id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-02T08:00:00Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "这是一份由 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 与 Oracle 等科技公司共同签署的联合声明，支持美国政府关于加快采用 NIST 后量子密码标准的呼吁。该声明针对量子计算发展对现有公钥密码体系构成的长期风险，主张尽早迁移到抗量子加密标准，以保护数据与基础设施安全。其价值在于多家主要云与 AI 厂商形成一致立场，可能推动行业与监管层面的迁移节奏，对依赖加密通信、存储与身份认证的系统具有广泛影响。",
+  "key_points": [
+    "多家科技巨头联合支持加快采用 NIST 后量子密码标准",
+    "声明回应量子计算对现有加密体系的潜在威胁",
+    "签署方涵盖主要云服务与 AI 公司，体现行业共识",
+    "可能推动后量子迁移在监管与产业层面的加速"
+  ],
+  "tags": [
+    "ai-safety",
+    "infrastructure",
+    "deployment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-03/openai-blog-20261203T095042874880Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-03T09:51:47Z"
+    }
+  }
+}

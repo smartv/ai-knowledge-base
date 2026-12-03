@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0008",
+  "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+  "source": "rss",
+  "source_url": "https://8e9f.github.io/amber_eye/",
+  "source_id": "https://lobste.rs/s/bi3qf0",
+  "author": "8e9f.github.io via aw1621107",
+  "language": "en",
+  "published_at": "2026-12-02T18:31:50Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "Amber Eye 是一个针对卡牌游戏《Slay the Spire》的引擎项目，其目标被描述为接近顶级水平游玩。该条目仅提供项目主页链接与讨论页链接，未披露具体技术实现、算法方案或性能数据。从标题看，它属于游戏 AI 与自动决策方向的工作，可能涉及搜索、规划或学习型策略，但描述中没有任何可核实的技术细节。值得关注之处在于：将 AI 系统推向高难度策略卡牌游戏的高水平表现，通常需要处理不完全信息、长程规划与组合爆炸等挑战，此类项目对游戏 AI 与通用决策研究具有参考价值；不过由于信息有限，其实际能力与创新程度尚无法判断。",
+  "key_points": [
+    "Amber Eye 是面向《Slay the Spire》的游戏引擎项目",
+    "标题称其表现接近顶级水平游玩",
+    "条目未提供技术方案、算法或性能数据",
+    "策略卡牌游戏对长程规划与不完全信息决策要求高"
+  ],
+  "tags": [
+    "agent",
+    "reasoning",
+    "open-source"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-03/lobsters-ai-ml-20261203T095042874462Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

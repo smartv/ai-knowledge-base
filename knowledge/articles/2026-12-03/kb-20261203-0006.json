@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0006",
+  "title": "The demand for frontier intelligence",
+  "source": "rss",
+  "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source_id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-02T20:00:00Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "这是 OpenAI 经济研究团队发布的一篇分析，主题是企业对前沿推理模型的需求。内容聚焦企业侧对前沿推理模型的使用增长情况，以及这种使用在不同岗位角色和不同能力维度上的分布差异。它不涉及新模型或新工具发布，而是从经济研究视角观察前沿智能在企业中的实际渗透方式，帮助理解推理模型从能力展示走向业务落地的节奏与结构。值得关注之处在于，它提供了来自模型提供方一侧的企业使用观察，可作为判断推理模型商业化进展和岗位级采用差异的参考；但条目未给出具体数据、方法细节或结论，实际信息量有限，需结合原文进一步核实。",
+  "key_points": [
+    "OpenAI 经济研究视角，聚焦企业侧前沿推理模型需求",
+    "关注使用量增长及不同岗位角色间的使用差异",
+    "按能力维度刻画企业使用结构，而非发布新模型",
+    "可作为推理模型商业化与落地进展的参考观察"
+  ],
+  "tags": [
+    "openai",
+    "reasoning",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-03/openai-blog-20261203T095042874880Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

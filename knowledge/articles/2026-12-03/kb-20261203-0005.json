@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0005",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "source": "rss",
+  "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "source_id": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-02T01:05:00Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "OpenAI 与 Salesforce 宣布扩大合作，通过更新后的插件把 Salesforce 的销售、营销和收入运营工作流接入 ChatGPT 与 dots。该条目解决的是企业用户需要在对话式 AI 界面与 CRM 业务系统之间来回切换、手动搬运数据的问题，让相关业务流程可以直接在 ChatGPT 和 dots 中被调用。值得关注的原因在于，这是 OpenAI 与大型企业软件厂商在插件层面的深度集成，反映出对话式 AI 正从通用问答向嵌入企业核心业务工作流的方向延伸，也提示插件机制可能成为 AI 平台连接 SaaS 生态的重要方式。条目本身信息有限，未披露具体功能范围、上线时间或技术细节。",
+  "key_points": [
+    "OpenAI 与 Salesforce 扩大合作，更新插件实现集成",
+    "Salesforce 销售、营销、收入运营工作流接入 ChatGPT 与 dots",
+    "目标是让企业业务流在对话式 AI 界面内直接调用",
+    "体现 AI 平台通过插件嵌入企业 SaaS 工作流的趋势"
+  ],
+  "tags": [
+    "openai",
+    "workflow",
+    "api"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-03/openai-blog-20261203T095042874880Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

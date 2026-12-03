@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "lobsters-ai-ml",
+  "source": "rss",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/bi3qf0",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "author": "8e9f.github.io via aw1621107",
+      "description": "<p><a href=\"https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching\">Comments</a></p>",
+      "published_at": "2026-12-02T18:31:50Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/qtjgym",
+      "title": "An Introduction to Probabilistic Programming (2021)",
+      "url": "https://arxiv.org/abs/1809.10756",
+      "author": "arxiv.org via priime",
+      "description": "<p><a href=\"https://lobste.rs/s/qtjgym/introduction_probabilistic\">Comments</a></p>",
+      "published_at": "2026-11-30T18:47:51Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/4mt9fz",
+      "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+      "url": "https://arxiv.org/html/2605.10754",
+      "author": "arxiv.org via saulshanabrook",
+      "description": "<p><a href=\"https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics\">Comments</a></p>",
+      "published_at": "2026-11-29T18:42:55Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/kn0pmh",
+      "title": "Matrix Multiplication is Θ(n^2.25)",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "author": "raw.githubusercontent.com via kchanqvq",
+      "description": "<p><a href=\"https://lobste.rs/s/kn0pmh/matrix_multiplication_is_n_2_25\">Comments</a></p>",
+      "published_at": "2026-11-25T03:15:59Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/gn5qb1",
+      "title": "Rebuilding my local voice assistant pipeline",
+      "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
+      "author": "blog.platypush.tech by blacklight",
+      "description": "<p><a href=\"https://lobste.rs/s/gn5qb1/rebuilding_my_local_voice_assistant\">Comments</a></p>",
+      "published_at": "2026-11-19T19:50:25Z",
+      "collected_at": "2026-12-03T09:50:37Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0009",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/voice-code-bench",
+  "source_id": "https://huggingface.co/blog/voice-code-bench",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-02T00:00:00Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "该条目宣布 Voice Code Bench 加入 Open ASR Leaderboard，属于 Hugging Face 博客发布的评测榜单更新。从标题可判断，它涉及语音识别（ASR）领域的基准评测体系，将一个新的评测项目纳入公开排行榜，但描述为空，无法确认该基准的具体任务定义、数据构成、评测指标或参与模型。其价值在于为 ASR 模型提供统一、可比较的公开评测入口，便于研究者和开发者横向对比语音识别系统表现；不过由于缺少细节，实际影响范围与评测严谨性尚无法评估，需查阅原文才能判断其参考价值。",
+  "key_points": [
+    "Voice Code Bench 被纳入 Open ASR Leaderboard 公开榜单",
+    "属于语音识别领域的基准评测更新",
+    "描述缺失，具体评测内容与指标未知",
+    "为 ASR 模型提供统一横向对比入口"
+  ],
+  "tags": [
+    "speech",
+    "benchmark",
+    "evaluation"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-03/huggingface-blog-20261203T095042875293Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

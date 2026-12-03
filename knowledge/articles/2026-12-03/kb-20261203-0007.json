@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261203-0007",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "source_id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-03T05:01:31Z",
+  "collected_at": "2026-12-03T09:50:37Z",
+  "summary": "VisionPsy2 是发布在 Hugging Face 博客上的一项工作，从标题看，它聚焦于把视觉语言模型（VLM）的参数规模压到 10 亿以下，并面向端侧设备部署。它要解决的核心问题，是在手机、嵌入式设备等算力与内存受限的硬件上运行多模态模型，同时尽量保留视觉理解能力。值得关注的原因在于，当前主流 VLM 普遍体积较大、依赖云端推理，而亚 10 亿参数级别的端侧方案若能落地，将显著降低多模态应用的部署门槛、延迟与隐私风险。由于条目未提供描述，其具体架构、训练方法、评测数据与性能表现均无法确认，需查阅原文进一步核实。",
+  "key_points": [
+    "聚焦亚 10 亿参数视觉语言模型，面向端侧设备部署",
+    "目标是在受限算力与内存下运行多模态推理",
+    "有望降低多模态应用的延迟、成本与隐私风险",
+    "条目无描述，具体方法与评测结果需查阅原文"
+  ],
+  "tags": [
+    "vision",
+    "llm",
+    "deployment"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-03/huggingface-blog-20261203T095042875293Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
