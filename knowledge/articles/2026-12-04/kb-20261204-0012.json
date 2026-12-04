@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0012",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "source": "hacker_news",
+  "source_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "source_id": "https://news.ycombinator.com/item?id=50736464",
+  "author": "cpach",
+  "language": "en",
+  "published_at": "2026-12-02T21:26:00Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "该条目是 Hacker News 上关于 WireGuard 邮件列表帖子的讨论入口，标题提及后量子 WireGuard、WireGuard v2、持续中的 AI 发现等内容，但提供的描述仅包含文章链接、评论链接、990 点热度与 231 条评论等元信息，未给出帖子正文的具体技术细节。因此无法确认其实际方案、性能数据或发布计划。值得关注之处在于 WireGuard 是广泛使用的 VPN 协议，若其后量子迁移与 v2 演进确有实质内容，将对网络安全基础设施产生影响；同时标题中 AI 相关表述的具体含义也需查阅原文才能判断。本条更适合作为线索而非可直接引用的技术结论。",
+  "key_points": [
+    "标题涉及后量子 WireGuard 与 WireGuard v2 等协议演进方向",
+    "描述仅含链接与热度数据，缺少正文技术细节",
+    "HN 热度 990 点、231 条评论，社区关注度较高",
+    "AI 相关表述含义不明，需查阅原始邮件列表确认"
+  ],
+  "tags": [
+    "open-source",
+    "infrastructure",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-04/hacker-news-best-20261204T163935048511Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

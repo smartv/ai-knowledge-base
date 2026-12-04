@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0013",
+  "title": "The Riemann Hypothesis for humans",
+  "source": "rss",
+  "source_url": "https://arxiv.org/html/2612.03144v1",
+  "source_id": "https://lobste.rs/s/yeiued",
+  "author": "arxiv.org via bitshift",
+  "language": "en",
+  "published_at": "2026-12-03T19:45:25Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "该条目是 arXiv 上的一篇题为《The Riemann Hypothesis for humans》的论文，经 bitshift 在 Lobste.rs 上分享并附有讨论链接。从标题看，它面向普通读者讲解黎曼猜想这一数学难题，可能涉及猜想的表述、意义与相关背景，而非提出新的证明或计算成果。条目本身仅提供标题、链接与评论入口，未给出摘要、方法或结论，因此无法判断其具体内容深度与原创性。值得关注之处在于它试图降低高等数学话题的理解门槛，并借助社区讨论扩散，但缺乏实质信息支撑，价值需待阅读原文后确认。",
+  "key_points": [
+    "标题表明面向大众讲解黎曼猜想",
+    "条目仅含链接与评论入口，无摘要",
+    "来源为 arXiv 论文，经 Lobste.rs 分享",
+    "无法从描述判断是否含新证明或结果"
+  ],
+  "tags": [
+    "paper",
+    "research",
+    "opinion"
+  ],
+  "category": "paper",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-04/lobsters-ai-ml-20261204T163935049131Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

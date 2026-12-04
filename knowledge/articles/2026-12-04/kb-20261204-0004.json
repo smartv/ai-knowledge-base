@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0004",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/molmo3",
+  "source_id": "https://huggingface.co/blog/allenai/molmo3",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-03T15:55:32Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "该条目为 Hugging Face 博客上关于 Molmo 3 的发布公告，标题显示其为开放视觉-语言模型，并引入 3D 理解与 grounding（定位/接地）能力。它要解决的问题是：让开源多模态模型不仅能识别图像内容，还能在三维空间中理解与定位对象，从而支撑需要空间感知的任务。值得关注的原因在于，3D 理解与 grounding 是视觉-语言模型从二维识别走向空间交互的关键能力，而该模型以开放形式发布，可能降低相关研究与应用的接入门槛。由于描述为空，本摘要仅依据标题信息，不涉及具体参数、基准成绩或训练细节。",
+  "key_points": [
+    "Molmo 3 是开放视觉-语言模型，新增 3D 理解与 grounding 能力",
+    "目标是把多模态能力从二维识别扩展到三维空间理解与定位",
+    "以开放形式发布，可能降低空间感知研究的接入门槛",
+    "条目无描述，具体性能与实现细节未在原文中给出"
+  ],
+  "tags": [
+    "vision",
+    "multimodal",
+    "open-source"
+  ],
+  "category": "model",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-04/huggingface-blog-20261204T163935050182Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-04T16:40:42Z"
+    }
+  }
+}

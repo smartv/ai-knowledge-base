@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0002",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "source": "hacker_news",
+  "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "source_id": "https://news.ycombinator.com/item?id=50760520",
+  "author": "sheep1165",
+  "language": "en",
+  "published_at": "2026-12-04T13:35:38Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "该条目是 Hacker News 上的一则讨论帖，指向 Reddit r/googlecloud 的一篇用户经历：作者称 Google 将其账单移交催收，起因是 GCP 的 Vertex AI 告警机制出现问题——本应 20 分钟内触发的 AI 告警延迟约 10 小时才发出，最终产生 7.6 万美元账单。帖子在 HN 获得 321 分、153 条评论，说明云平台计费告警的可靠性与成本失控风险引发广泛共鸣。值得关注之处在于：它揭示了依赖云厂商告警作为成本兜底手段的脆弱性，对使用托管 AI 服务、需要做预算防护与异常检测的团队具有警示意义，也涉及云服务商责任边界与用户自救措施（如预算上限、独立监控）的讨论。",
+  "key_points": [
+    "GCP Vertex AI 告警延迟约 10 小时，远超设定的 20 分钟阈值",
+    "用户称因此产生 7.6 万美元账单并被移交催收",
+    "HN 热度 321 分、153 条评论，反映云成本失控的普遍担忧",
+    "暴露仅依赖云厂商告警做成本兜底的可靠性风险"
+  ],
+  "tags": [
+    "deployment",
+    "observability",
+    "infrastructure"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-04/hacker-news-best-20261204T163935048511Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-04T16:40:42Z"
+    }
+  }
+}

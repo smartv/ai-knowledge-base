@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0011",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/pillsbury",
+  "source_id": "https://openai.com/business/customer-stories/pillsbury",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-03T08:00:00Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "这是 OpenAI 官网发布的一则客户案例，介绍律师事务所 Pillsbury 如何重新思考其集体法律知识的获取方式。据描述，Pillsbury 首席 AI 官 Oz Benamram 说明了 AI 如何帮助律师调用事务所既往工作成果，同时将法律判断权保留在律师手中。该条目属于企业应用案例，而非模型或技术发布，未提供具体技术架构、产品名称、性能数据或量化成效。其价值在于展示生成式 AI 在专业服务知识管理场景中的落地思路，即让 AI 承担检索与复用历史工作内容的辅助角色，而非替代专业判断，这对关注法律行业 AI 应用与知识库建设的读者具有一定参考意义，但信息密度有限。",
+  "key_points": [
+    "OpenAI 客户案例，介绍 Pillsbury 律所的知识获取改造",
+    "核心思路是让 AI 调用事务所既往工作成果",
+    "强调法律判断仍由律师掌握，AI 仅作辅助",
+    "未披露具体技术方案、产品细节或量化成效"
+  ],
+  "tags": [
+    "openai",
+    "knowledge-base",
+    "rag"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-04/openai-blog-20261204T163935049652Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

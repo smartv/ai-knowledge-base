@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0008",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/intuit",
+  "source_id": "https://openai.com/business/customer-stories/intuit",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-03T14:00:00Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "该条目介绍 Intuit 与 OpenAI 合作构建 NightFalcon，将 Intuit 的业务上下文与 OpenAI 的网络安全能力结合，用于自动化安全调查并指导修复工作。它面向复杂工作流的安全防护场景，试图减少人工排查环节、提升响应效率。值得关注之处在于，这是企业业务知识与模型安全能力结合的落地案例，展示了 AI 在安全运营自动化中的实际应用方向；但条目未披露具体技术架构、性能数据或部署细节，评估时应保持谨慎。",
+  "key_points": [
+    "Intuit 与 OpenAI 合作构建 NightFalcon 安全工具",
+    "结合业务上下文与网络安全能力",
+    "自动化安全调查并指导修复",
+    "属于企业级 AI 安全落地案例"
+  ],
+  "tags": [
+    "ai-safety",
+    "automation",
+    "workflow"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-04/openai-blog-20261204T163935049652Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

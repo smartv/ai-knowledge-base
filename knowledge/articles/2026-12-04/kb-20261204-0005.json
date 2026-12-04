@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0005",
+  "title": "A fictional, and simplified, account of an AI-enabled attack",
+  "source": "hacker_news",
+  "source_url": "https://ai-killchain.airwars.org",
+  "source_id": "https://news.ycombinator.com/item?id=50742477",
+  "author": "tastyface",
+  "language": "en",
+  "published_at": "2026-12-03T08:18:38Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "这是一篇发布在 Hacker News 上的文章，标题为《A fictional, and simplified, account of an AI-enabled attack》，链接指向 ai-killchain.airwars.org。从标题与描述看，文章以虚构且简化的方式叙述一次由 AI 赋能（AI-enabled）的攻击过程，属于对 AI 被用于攻击链的推演性叙述，而非真实事件报告或技术实现。它值得关注之处在于：以叙事形式呈现 AI 在攻击场景中的角色，有助于读者理解 AI 安全与滥用风险；同时该条目在 Hacker News 获得 543 分、444 条评论，说明社区对 AI 攻击话题讨论热度较高。但条目未提供具体技术细节、数据或结论，内容性质偏观点与推演，实际信息增量有限。",
+  "key_points": [
+    "以虚构简化叙事呈现 AI 赋能攻击的过程",
+    "属于推演性叙述，非真实事件或技术实现",
+    "Hacker News 热度高，543 分、444 条评论",
+    "未提供具体技术细节、数据或结论"
+  ],
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-04/hacker-news-best-20261204T163935048511Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

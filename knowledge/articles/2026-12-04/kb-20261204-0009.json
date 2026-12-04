@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0009",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "source_id": "https://huggingface.co/blog/qwen4",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-04T00:00:00Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "该条目为 Hugging Face 博客发布的公告，标题为《Welcome Qwen 4: Cutting-edge intelligence on-device》，发布时间为 2026 年 12 月 4 日，但未提供正文描述。从标题可判断，这是 Qwen 系列第四代模型的发布信息，核心卖点指向“端侧”（on-device）的前沿智能能力，即强调模型可在本地设备上运行并保持较强性能。其潜在价值在于端侧部署通常关联隐私保护、离线可用、低延迟与推理成本控制等诉求，若属实可能影响本地推理与边缘 AI 的选型。但由于缺少描述，模型规模、架构、许可协议、基准成绩与可用渠道均无法确认，需以原文为准，不宜过度解读。",
+  "key_points": [
+    "标题显示为 Qwen 第四代模型发布公告",
+    "强调端侧设备上的前沿智能能力",
+    "无描述，具体参数与评测未知",
+    "端侧定位或涉及隐私与低延迟场景"
+  ],
+  "tags": [
+    "qwen",
+    "llm",
+    "deployment"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-04/huggingface-blog-20261204T163935050182Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

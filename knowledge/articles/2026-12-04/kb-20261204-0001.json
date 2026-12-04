@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261204-0001",
+  "title": "I quit big tech to build with AI",
+  "source": "hacker_news",
+  "source_url": "https://drawsolve.com/blog/building-with-ai",
+  "source_id": "https://news.ycombinator.com/item?id=50754860",
+  "author": "James_Stryker_D",
+  "language": "en",
+  "published_at": "2026-12-04T00:55:48Z",
+  "collected_at": "2026-12-04T16:39:26Z",
+  "summary": "这是一篇作者自述型博客：一位有 23 年硬件经验、首次真正做软件产品的机械/产品设计工程师，离开 Big Tech 后独自用编码智能体构建第一性原理工程物理引擎。其架构让 LLM 负责构造符号残差方程 R(x)=0，由独立的确定性求解器完成全部数学计算与目标求解。作者在 1000+ 次会话、约 30 万行代码、测试套件规模约为产品 75% 的实践中，最意外的发现是第 2 周时更新的前沿模型让原本 5 个月、89 步的无状态流水线大部分过时，于是重构为 15 步并删除约 10 万行代码，同时让引擎在新领域更强。值得关注的是它提供了长周期智能体会话中防止架构漂移、划分求解器与 LLM 边界的一手经验。",
+  "key_points": [
+    "LLM 只负责构造符号残差方程，数学求解交给独立确定性求解器",
+    "1000+ 次智能体会话、约 30 万行代码的 solo 实践复盘",
+    "新前沿模型使 89 步流水线重构为 15 步，删除约 10 万行代码",
+    "关注点包括防止架构漂移与 LLM/求解器边界划分"
+  ],
+  "tags": [
+    "agent",
+    "llm",
+    "coding-assistant"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.7,
+  "score": 7,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-04/hacker-news-best-20261204T163935048511Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-04T16:40:42Z"
+    }
+  }
+}
