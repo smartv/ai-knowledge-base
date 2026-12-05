@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "feed": "hacker-news-best",
+  "source": "hacker_news",
+  "collected_at": "2026-12-05T16:49:39Z",
+  "count": 4,
+  "items": [
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50762585",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "author": "cbeuw",
+      "description": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 965 # Comments: 646",
+      "published_at": "2026-12-04T16:00:11Z",
+      "collected_at": "2026-12-05T16:49:39Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "author": "sheep1165",
+      "description": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 609 # Comments: 343",
+      "published_at": "2026-12-04T13:35:38Z",
+      "collected_at": "2026-12-05T16:49:39Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "author": "theanonymousone",
+      "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 645 # Comments: 435",
+      "published_at": "2026-12-04T07:24:44Z",
+      "collected_at": "2026-12-05T16:49:39Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "author": "James_Stryker_D",
+      "description": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild. Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 857 # Comments: 474",
+      "published_at": "2026-12-04T00:55:48Z",
+      "collected_at": "2026-12-05T16:49:39Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

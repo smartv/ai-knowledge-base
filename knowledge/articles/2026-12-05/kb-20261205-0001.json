@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261205-0001",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "source": "hacker_news",
+  "source_url": "https://an.dywa.ng/ecc.html",
+  "source_id": "https://news.ycombinator.com/item?id=50762585",
+  "author": "cbeuw",
+  "language": "en",
+  "published_at": "2026-12-04T16:00:11Z",
+  "collected_at": "2026-12-05T16:49:39Z",
+  "summary": "这是一篇发布在 Hacker News 上的文章，标题追问 AI 是否重新发现了一种 NSA 自 2015 年起就已掌握的密码学攻击。文章围绕椭圆曲线密码（ECC）展开，讨论 AI 在密码分析场景中是否独立复现了已知攻击手法，以及这一现象对 AI 能力评估和安全研究的意义。该条目在 Hacker News 获得 965 分和 646 条评论，说明它引发了关于 AI 是否具备真实密码学推理能力、AI 安全边界以及公开研究与情报机构知识差距的广泛讨论。值得关注之处在于，它触及 AI 在高度专业安全领域的实际能力边界，以及此类发现对密码学信任基础和 AI 安全评估方法的潜在影响。",
+  "key_points": [
+    "文章讨论 AI 是否独立重新发现了 NSA 早已掌握的椭圆曲线密码攻击",
+    "Hacker News 热度高，965 分、646 条评论，引发广泛争论",
+    "核心议题是 AI 在专业密码分析中的真实能力边界",
+    "涉及公开研究与情报机构知识差距及 AI 安全评估"
+  ],
+  "tags": [
+    "ai-safety",
+    "research",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.7,
+  "score": 7,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-05/hacker-news-best-20261205T164941556348Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-05T16:50:45Z"
+    }
+  }
+}

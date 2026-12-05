@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261205-0003",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "source_id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-04T00:00:00Z",
+  "collected_at": "2026-12-05T16:49:39Z",
+  "summary": "该条目是 OpenAI 发布的客户案例，介绍 Sierra 使用 Codex 构建并扩展内部 AI 平台，帮助员工查找答案、准备会议、交付代码等。标题称其用两天完成原本三个月的工作量，但描述未给出具体实现细节、技术架构或量化方法。值得关注之处在于它展示了编码助手类工具在企业内部平台建设中的落地方式，以及 AI 辅助开发对交付节奏的潜在影响；不过内容属于厂商客户故事，缺乏独立验证，参考价值需谨慎评估。",
+  "key_points": [
+    "Sierra 用 Codex 构建并扩展内部 AI 平台",
+    "平台用途包括答疑、会议准备和代码交付",
+    "标题称两天完成三个月工作量，描述未给细节",
+    "属 OpenAI 客户故事，缺乏独立验证"
+  ],
+  "tags": [
+    "coding-assistant",
+    "openai",
+    "deployment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-05/openai-blog-20261205T164941557305Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261205-0002",
+  "title": "Intellectual Debt After Generative AI",
+  "source": "hacker_news",
+  "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "source_id": "https://news.ycombinator.com/item?id=50757517",
+  "author": "theanonymousone",
+  "language": "en",
+  "published_at": "2026-12-04T07:24:44Z",
+  "collected_at": "2026-12-05T16:49:39Z",
+  "summary": "这是 Noema Magazine 发表的一篇评论文章，标题为《Intellectual Debt After Generative AI》，在 Hacker News 上获得 645 分与 435 条评论，讨论热度较高。文章围绕生成式 AI 带来的“智识债务”展开，即人们在借助 AI 生成内容、知识与判断时，可能积累起未被察觉的认知欠账。由于用户仅提供了标题、链接与互动数据，未给出正文细节，无法确认其具体论证、案例或结论。其值得关注之处在于：它把讨论从模型能力转向 AI 使用对人类知识生产与责任归属的长期影响，且高评论量显示该议题在技术社区引发广泛争论，适合作为 AI 社会影响与认知风险方向的观察样本。",
+  "key_points": [
+    "文章主题为生成式 AI 造成的“智识债务”",
+    "Hacker News 热度 645 分、435 条评论，争议性强",
+    "讨论焦点从模型能力转向知识生产与责任",
+    "仅凭标题与描述无法确认具体论证与案例"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-05/hacker-news-best-20261205T164941556348Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-05T16:50:45Z"
+    }
+  }
+}
