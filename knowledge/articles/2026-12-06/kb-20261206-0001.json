@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261206-0001",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "source": "hacker_news",
+  "source_url": "https://mistral.ai/products/vibe/",
+  "source_id": "https://news.ycombinator.com/item?id=50774578",
+  "author": "doener",
+  "language": "en",
+  "published_at": "2026-12-05T15:38:36Z",
+  "collected_at": "2026-12-06T16:49:09Z",
+  "summary": "Mistral 推出名为 Vibe 的编码智能体产品，定位为面向大型代码库（chonky codebases）的 coding agent。该条目来自 Hacker News，指向 Mistral 官方产品页面，讨论热度较高（464 分、156 条评论），说明开发者社区对 Mistral 进入编码智能体赛道有较强关注。从标题与描述看，它要解决的是在体量庞大、结构复杂的代码库中让 AI 智能体有效理解与操作代码的问题，这通常是通用编码助手难以处理好的场景。值得关注的原因在于：Mistral 作为模型厂商推出专用编码智能体产品，可能与其自有模型能力深度结合，并影响编码助手市场的竞争格局；同时社区讨论量表明其实用性与定位值得进一步观察。但条目本身未提供具体功能、模型、定价或开放程度等信息，需以官方页面为准。",
+  "key_points": [
+    "Mistral 推出编码智能体产品 Vibe，主打大型代码库场景",
+    "Hacker News 热度 464 分、156 条评论，社区关注度高",
+    "由模型厂商推出专用编码智能体，可能与其自有模型深度结合",
+    "条目未披露具体功能、模型与开放程度，需查官方页面"
+  ],
+  "tags": [
+    "coding-assistant",
+    "agent",
+    "mistral"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-06/hacker-news-best-20261206T164914170149Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-06T16:50:20Z"
+    }
+  }
+}

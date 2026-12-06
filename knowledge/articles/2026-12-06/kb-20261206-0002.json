@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261206-0002",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "rss",
+  "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "source_id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-05T09:00:00Z",
+  "collected_at": "2026-12-06T16:49:09Z",
+  "summary": "这是 OpenAI 与 Anthropic 联合发布的声明，指出当前互联网使用的一些密码学方法存在弱点，并支持加快采用 NIST 的后量子密码标准，声明称这些标准不受上述弱点影响。该条目解决的是对现有加密方案安全性的公开警示与迁移方向指引问题，值得关注的原因在于两家头部 AI 实验室罕见联合发声，且涉及后量子密码迁移这一基础设施层面的安全议题；但描述未给出具体技术细节、受影响算法或时间表，信息量有限。",
+  "key_points": [
+    "OpenAI 与 Anthropic 联合指出部分在线密码学方法存在弱点",
+    "双方支持加快采用 NIST 后量子密码标准",
+    "声明称 NIST 后量子标准不受上述弱点影响",
+    "未披露具体受影响算法、技术细节或迁移时间表"
+  ],
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "openai"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-06/openai-blog-20261206T164914171128Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

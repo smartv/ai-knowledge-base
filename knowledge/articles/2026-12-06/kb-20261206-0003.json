@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261206-0003",
+  "title": "The bitter lesson for agent memory",
+  "source": "hacker_news",
+  "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "source_id": "https://news.ycombinator.com/item?id=50779419",
+  "author": "tosh",
+  "language": "en",
+  "published_at": "2026-12-06T00:06:28Z",
+  "collected_at": "2026-12-06T16:49:09Z",
+  "summary": "这是一篇发布在 hatchery.build 博客上的文章，标题为《The bitter lesson for agent memory》，在 Hacker News 上获得 453 点热度与 143 条评论。从标题与来源看，文章围绕 AI 智能体的记忆机制展开，借用 Sutton 提出的“苦涩教训”视角，讨论智能体记忆设计中的取舍。条目本身仅提供标题、链接与热度数据，未披露具体技术方案、实验数据或结论，因此无法确认其提出的具体主张。值得关注之处在于：智能体记忆是当前 agent 系统落地的关键环节，涉及上下文管理、长期状态保持与检索策略；该文在 HN 引发较多讨论，说明社区对“记忆应依赖精巧工程还是随规模扩展而简化”这一路线分歧存在较高关注度。",
+  "key_points": [
+    "文章以“苦涩教训”视角讨论智能体记忆设计路线",
+    "HN 热度 453 点、143 条评论，社区讨论度较高",
+    "条目未提供具体技术方案、实验数据或结论",
+    "智能体记忆涉及上下文管理与长期状态保持"
+  ],
+  "tags": [
+    "agent",
+    "memory",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-06/hacker-news-best-20261206T164914170149Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
