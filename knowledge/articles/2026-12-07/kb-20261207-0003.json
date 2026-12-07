@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261207-0003",
+  "title": "Harness Adapters for All, Now!",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "source_id": "https://huggingface.co/blog/harness-adapters-for-all",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-07T00:00:00Z",
+  "collected_at": "2026-12-07T21:26:00Z",
+  "summary": "该条目是 Hugging Face 博客发布的一篇标题为《Harness Adapters for All, Now!》的文章，除标题、来源与发布时间外没有提供任何描述内容。从标题字面看，它讨论的是让“harness adapters”面向所有用户开放或可用，可能涉及某种适配器机制在评测或运行框架中的通用化，但具体技术内容、实现方式与适用范围均无法从现有信息确认。其值得关注之处在于 Hugging Face 作为开源模型与工具生态的重要平台发布此类内容，可能影响相关工具链的接入方式；但由于缺少描述，实际价值与影响范围存在较大不确定性，需阅读原文后才能判断。",
+  "key_points": [
+    "标题指向 harness adapters 的通用化或全面开放",
+    "无描述，具体技术内容与实现方式未知",
+    "由 Hugging Face 博客发布，可能涉及工具链生态",
+    "实际价值需阅读原文后判断"
+  ],
+  "tags": [
+    "tool",
+    "framework",
+    "huggingface"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-07/huggingface-blog-20261207T212632664678Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

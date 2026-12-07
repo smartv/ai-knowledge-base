@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261207-0001",
+  "title": "LLM UI smells and how to avoid them",
+  "source": "hacker_news",
+  "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "source_id": "https://news.ycombinator.com/item?id=50783703",
+  "author": "supermatt",
+  "language": "en",
+  "published_at": "2026-12-06T13:36:11Z",
+  "collected_at": "2026-12-07T21:26:00Z",
+  "summary": "这是一篇发布在 GitHub Gist 上的经验性文章，主题是“LLM UI smells and how to avoid them”，即大语言模型产品界面中常见的设计坏味道及其规避方法。文章在 Hacker News 上获得 1075 点热度和 346 条评论，说明它触及了当前 LLM 应用开发者的普遍痛点。它讨论的是如何识别并避免 LLM 交互界面中的反模式，帮助开发者设计更清晰、更可用的对话式或生成式界面。值得关注的原因在于：随着 LLM 产品大量涌现，界面设计问题直接影响用户体验与信任，而这类系统性的“坏味道”总结相对稀缺；同时其高热度表明社区对 LLM UI 设计规范有强烈需求，可作为产品与前端团队的设计参考。",
+  "key_points": [
+    "总结 LLM 产品界面中常见的设计反模式（smells）",
+    "给出规避这些反模式的具体建议",
+    "Hacker News 热度 1075 点、346 条评论，社区反响强烈",
+    "面向 LLM 应用的产品与前端设计实践"
+  ],
+  "tags": [
+    "llm",
+    "product",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-07/hacker-news-best-20261207T212632662695Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-07T21:27:48Z"
+    }
+  }
+}
