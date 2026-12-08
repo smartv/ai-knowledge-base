@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "huggingface-blog",
+  "source": "rss",
+  "collected_at": "2026-12-08T20:01:32Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-08T00:00:00Z",
+      "collected_at": "2026-12-08T20:01:32Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-07T00:00:00Z",
+      "collected_at": "2026-12-08T20:01:32Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-04T15:30:06Z",
+      "collected_at": "2026-12-08T20:01:32Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-04T00:00:00Z",
+      "collected_at": "2026-12-08T20:01:32Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-03T15:55:32Z",
+      "collected_at": "2026-12-08T20:01:32Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

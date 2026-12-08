@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261208-0005",
+  "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+  "source": "rss",
+  "source_url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+  "source_id": "https://lobste.rs/s/l0g9fr",
+  "author": "blog.goose.love by blyxyas",
+  "language": "en",
+  "published_at": "2026-12-07T11:15:07Z",
+  "collected_at": "2026-12-08T20:01:32Z",
+  "summary": "该条目介绍了一项针对 19 个大型语言模型的合规性测试，考察它们是否遵循 AGENTS.md 文件中的约定，以抑制所谓的 AI-slop（低质、冗余的 AI 生成内容）。AGENTS.md 是一种面向编码代理的说明文件，用于约束代理行为。该测试试图回答：不同模型在多大程度上能遵守这类项目级指令。其价值在于为使用编码代理的开发者提供模型选择参考，并揭示指令遵循能力的差异；但由于描述信息有限，具体测试方法、评分标准与结果细节均未呈现，需谨慎看待其结论的普适性。",
+  "key_points": [
+    "测试 19 个 LLM 对 AGENTS.md 指令的遵循程度",
+    "目标是抑制低质冗余的 AI 生成内容",
+    "为编码代理场景下的模型选择提供参考",
+    "描述未披露测试方法与具体结果"
+  ],
+  "tags": [
+    "llm",
+    "agents",
+    "evaluation"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-08/lobsters-ai-ml-20261208T200133441003Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

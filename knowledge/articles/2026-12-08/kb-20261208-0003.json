@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261208-0003",
+  "title": "Post-quantum SSH on the Hub",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+  "source_id": "https://huggingface.co/blog/ssh-post-quantum",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-08T00:00:00Z",
+  "collected_at": "2026-12-08T20:01:32Z",
+  "summary": "该条目为 Hugging Face 官方博客文章，标题为《Post-quantum SSH on the Hub》，发布时间为 2026-12-08，但未提供描述内容。从标题可判断，文章主题涉及在 Hugging Face Hub 上部署或支持后量子（post-quantum）SSH，即面向抗量子计算攻击的 SSH 加密方案。其可能解决的问题是：随着量子计算发展，传统 SSH 密钥交换与签名算法面临被破解风险，平台需提前迁移至后量子密码学以保障代码与模型仓库的访问安全。值得关注的原因在于，Hugging Face Hub 是 AI 模型与数据集的重要托管平台，其安全基础设施的密码学升级对开源 AI 生态具有示范意义，也反映后量子迁移正从理论走向实际工程落地。由于缺少原文细节，具体实现方式、算法选型与影响范围无法确认。",
+  "key_points": [
+    "标题指向 Hugging Face Hub 上的后量子 SSH 支持",
+    "主题涉及抗量子计算攻击的 SSH 加密迁移",
+    "关系 AI 模型托管平台的访问与传输安全",
+    "无描述内容，具体实现与算法未明"
+  ],
+  "tags": [
+    "infrastructure",
+    "open-source",
+    "deployment"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-08/huggingface-blog-20261208T200133442114Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

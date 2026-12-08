@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261208-0001",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50796504",
+  "source_id": "https://news.ycombinator.com/item?id=50796504",
+  "author": "nonethewiser",
+  "language": "en",
+  "published_at": "2026-12-07T15:39:06Z",
+  "collected_at": "2026-12-08T20:01:32Z",
+  "summary": "这是一条 Hacker News 上的讨论帖，作者基于公司内部 AI 工作流分享会的观察，提出一个观点：所谓 AI 使用“技能”可能并不真正存在，或至少无关紧要。他认为最终产出质量几乎完全由用户的领域知识和模型自身能力决定；虽然完全不会用工具的人（例如不提供基本上下文）确实会失败，但 wiki、图数据库、项目管理框架、各类技能等并不能显著提升最终输出。工作流并非毫无意义，但它们更多是个人化的习惯，用于适配重复性任务和个人偏好，无法把产出质量推高到超出“用户领域知识 + 模型能力”所决定的上限。帖子获得 472 分、422 条评论，说明该观点在社区引发广泛争论，值得关注是因为它直接挑战了当前围绕提示工程、上下文工程和 AI 工作流构建的大量实践与投入。",
+  "key_points": [
+    "核心论点：产出质量由用户领域知识与模型能力决定",
+    "承认完全不会用工具的人会失败，但不认为技能能提升上限",
+    "wiki、图数据库、项目管理框架等对最终输出影响有限",
+    "工作流更多是个人化习惯，而非可迁移的通用技能",
+    "帖子热度高，引发社区对 AI 技能价值的广泛争论"
+  ],
+  "tags": [
+    "opinion",
+    "prompt-engineering",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-08/hacker-news-best-20261208T200133440499Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-08T20:02:42Z"
+    }
+  }
+}

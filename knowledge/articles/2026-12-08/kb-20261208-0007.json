@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261208-0007",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "source": "rss",
+  "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "source_id": "https://lobste.rs/s/hrz9tm",
+  "author": "vitalik.eth.limo via andyc",
+  "language": "en",
+  "published_at": "2026-12-08T00:14:13Z",
+  "collected_at": "2026-12-08T20:01:32Z",
+  "summary": "该条目是 Vitalik Buterin 发布的一篇关于次 n log n 乘法算法的文章，标题强调“AI 数学是什么样的”，但提供的描述仅包含 Lobsters 评论链接，未给出算法细节、实验数据或结论。从标题可推断其主题涉及低于 n log n 复杂度的乘法算法，属于算法与数学交叉话题，可能讨论 AI 在数学研究或算法发现中的角色。由于缺乏实质内容，无法确认其具体贡献、适用场景或验证结果。值得关注之处在于作者身份与标题暗示的 AI 与数学方法论视角，但信息不足，需阅读原文才能判断价值。",
+  "key_points": [
+    "标题指向次 n log n 乘法算法，属算法复杂度话题",
+    "描述仅含评论链接，缺少算法细节与结论",
+    "作者为 Vitalik Buterin，可能涉及 AI 与数学方法论",
+    "信息不足，无法评估实际贡献与验证结果"
+  ],
+  "tags": [
+    "research",
+    "deep-learning",
+    "paper"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-08/lobsters-ai-ml-20261208T200133441003Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

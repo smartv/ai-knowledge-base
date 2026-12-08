@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261208-0006",
+  "title": "Millennium expands access to OpenAI models and expertise",
+  "source": "rss",
+  "source_url": "https://openai.com/index/millennium-expands-openai-access",
+  "source_id": "https://openai.com/index/millennium-expands-openai-access",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-08T05:00:00Z",
+  "collected_at": "2026-12-08T20:01:32Z",
+  "summary": "该条目是 OpenAI 官方博客发布的一则企业合作消息：投资机构 Millennium 通过一项多年期协议扩大对 ChatGPT 与 Codex 的使用权限，同时 OpenAI 的工程师将继续与该机构团队协作。它解决的是金融机构在内部规模化引入生成式 AI 工具与工程支持的问题，属于企业级部署与产品落地动态，而非模型或技术发布。值得关注之处在于，它体现了 OpenAI 以多年协议加工程师驻场协作的方式推动企业客户深度采用其产品，可作为观察 AI 厂商企业销售模式与金融行业 AI 渗透的样本；但条目未披露协议金额、使用规模、具体应用场景或效果数据，信息量有限，技术参考价值不高。",
+  "key_points": [
+    "Millennium 通过多年期协议扩大 ChatGPT 与 Codex 使用权限",
+    "OpenAI 工程师将继续与该投资机构团队协作",
+    "属于企业合作与产品落地消息，非模型或技术发布",
+    "未披露金额、规模、场景与效果等具体数据"
+  ],
+  "tags": [
+    "openai",
+    "deployment",
+    "coding-assistant"
+  ],
+  "category": "tool",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-08/openai-blog-20261208T200133441567Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
