@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0007",
+  "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+  "source": "hacker_news",
+  "source_url": "https://twitter.com/i/trending/2130681329087906197",
+  "source_id": "https://news.ycombinator.com/item?id=50826766",
+  "author": "bigwheels",
+  "language": "en",
+  "published_at": "2026-12-09T18:43:50Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "该条目来自 Hacker News，标题称 Anthropic CEO 批准通过 BT 种子下载盗版书籍用于 AI 训练，链接指向 Twitter 趋势页，HN 讨论获得 390 分、184 条评论。它涉及大模型训练数据来源的合法性与版权合规问题，触及 AI 公司数据获取伦理与行业透明度争议。由于描述仅含链接与热度信息，未提供具体事实细节、当事方回应或证据，内容真实性有待核实，但高讨论热度表明社区对头部 AI 实验室数据实践高度敏感，值得关注后续报道与官方回应。",
+  "key_points": [
+    "标题指控 Anthropic CEO 批准盗版书籍用于 AI 训练",
+    "HN 讨论热度 390 分、184 条评论，社区关注度高",
+    "涉及训练数据版权合规与 AI 伦理争议",
+    "条目仅含链接与热度，缺少具体证据细节"
+  ],
+  "tags": [
+    "llm",
+    "training",
+    "ai-safety"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/hacker-news-best-20261209T230542420005Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

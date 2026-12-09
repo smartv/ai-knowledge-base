@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0006",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "source_id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-09T17:04:49Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "该条目是 Hugging Face 博客上由 IBM Research 发布的一篇文章，标题为《Agents That Wake Up: How CUGA Listens, Acts and Reports Back》。从标题可判断，文章围绕名为 CUGA 的智能体机制展开，强调其“唤醒”特性，即能够监听输入、执行动作并向外界回报结果，形成感知—行动—反馈的闭环。由于条目未提供描述，具体实现方式、技术架构与评测数据均无法确认。其值得关注之处在于，它涉及智能体如何被事件触发并主动响应，而非仅被动等待调用，这与当前 agent 运行时与编排方向相关，可能为构建可持续运行、可观测的智能体系统提供思路。",
+  "key_points": [
+    "文章来自 Hugging Face 博客，作者标注为 IBM Research",
+    "标题指向名为 CUGA 的智能体，强调监听、行动与回报",
+    "核心概念是智能体被唤醒后主动响应事件",
+    "缺少描述，具体架构与效果无法确认"
+  ],
+  "tags": [
+    "agent",
+    "agent-runtime",
+    "orchestration"
+  ],
+  "category": "framework",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/huggingface-blog-20261209T230542421590Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

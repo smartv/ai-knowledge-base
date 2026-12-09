@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "hacker-news-best",
+  "source": "hacker_news",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50826766",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "author": "bigwheels",
+      "description": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 390 # Comments: 184",
+      "published_at": "2026-12-09T18:43:50Z",
+      "collected_at": "2026-12-09T23:05:40Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "author": "blackcatsec",
+      "description": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually believe they want the government to regulate them? No, you knuckleheads: they want regulat Edit: I just realized this cut off my copy and paste. Oops. This is what I get for posting from bed before coffee. My deepest apologies. Hopefully the conversation is good nonetheless! I promise not to do that again and will proofread before posting and falling back asleep. The thought finished with regulatory capture. Comments URL: https://news.ycombinator.com/item?id=50822944 Points: 700 # Comments: 666",
+      "published_at": "2026-12-09T14:23:33Z",
+      "collected_at": "2026-12-09T23:05:40Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "author": "tptacek",
+      "description": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 491 # Comments: 193",
+      "published_at": "2026-12-08T19:57:30Z",
+      "collected_at": "2026-12-09T23:05:40Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50812260",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "author": "tosh",
+      "description": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 484 # Comments: 1237",
+      "published_at": "2026-12-08T18:25:27Z",
+      "collected_at": "2026-12-09T23:05:40Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50810899",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "author": "vinhnx",
+      "description": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 607 # Comments: 195",
+      "published_at": "2026-12-08T17:00:16Z",
+      "collected_at": "2026-12-09T23:05:40Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

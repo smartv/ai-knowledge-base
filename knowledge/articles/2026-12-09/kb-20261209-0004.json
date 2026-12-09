@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0004",
+  "title": "State of AI, 2026",
+  "source": "hacker_news",
+  "source_url": "https://openrouter.ai/state-of-ai/2026",
+  "source_id": "https://news.ycombinator.com/item?id=50810899",
+  "author": "vinhnx",
+  "language": "en",
+  "published_at": "2026-12-08T17:00:16Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "这是 OpenRouter 发布的《State of AI, 2026》报告页面，在 Hacker News 上获得 607 点热度与 195 条评论，说明它在技术社区引发了较多讨论。从标题与来源看，该条目属于对 2026 年 AI 整体状况的年度综述类内容，可能涉及模型使用与生态趋势的总结。由于提供的描述仅包含链接与热度信息，未给出报告的具体数据、结论或方法细节，无法确认其覆盖范围与分析口径。其价值主要在于作为 OpenRouter 平台视角的行业观察入口，并附带 HN 社区讨论可供交叉参考；关注 AI 模型选型、API 聚合服务与行业趋势的读者可将其作为线索，但具体结论需以原文为准。",
+  "key_points": [
+    "OpenRouter 发布 2026 年 AI 状况报告",
+    "HN 热度 607 点、195 条评论，社区关注度较高",
+    "描述仅含链接与热度，无具体数据结论",
+    "可作为行业趋势与模型生态的观察入口"
+  ],
+  "tags": [
+    "llm",
+    "api",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-09/hacker-news-best-20261209T230542420005Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-09T23:06:55Z"
+    }
+  }
+}

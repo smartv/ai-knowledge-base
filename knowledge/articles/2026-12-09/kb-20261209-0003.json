@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0003",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/specter3",
+  "source_id": "https://huggingface.co/blog/allenai/specter3",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-08T20:06:21Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "该条目为 Hugging Face 博客发布的 SPECTER3 介绍，从标题可知其定位是面向科学搜索与专利检索的嵌入模型。它要解决的问题是科研文献与专利文本的语义检索需求，即用向量嵌入提升这类专业语料的召回与匹配效果。值得关注的原因在于：科学文献与专利属于术语密集、领域性强的长文本，通用嵌入模型往往表现有限，而 SPECTER 系列此前已在学术检索场景积累口碑，第三代若延续该方向，可能为科研检索、专利查新与知识库构建提供更专用的嵌入方案。由于条目未提供描述，具体模型结构、训练数据、评测指标与发布细节均无法确认，需以原文为准。",
+  "key_points": [
+    "SPECTER3 是面向科学搜索与专利检索的嵌入模型",
+    "针对科研文献与专利等专业长文本的语义检索场景",
+    "延续 SPECTER 系列在学术检索方向的定位",
+    "条目无描述，模型细节与评测数据需查原文"
+  ],
+  "tags": [
+    "embedding",
+    "retrieval",
+    "research"
+  ],
+  "category": "model",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-09/huggingface-blog-20261209T230542421590Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-09T23:06:55Z"
+    }
+  }
+}

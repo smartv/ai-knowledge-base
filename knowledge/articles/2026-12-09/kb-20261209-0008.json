@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0008",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/recall-eval",
+  "source_id": "https://huggingface.co/blog/recall-eval",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-09T00:00:00Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "该条目是 Hugging Face 博客发布的一篇介绍性文章，标题为《Can Your Agent's Memory Find the Answer? Introducing recall-eval》，从标题看，它推出一个名为 recall-eval 的评测工具或方法，关注点是智能体（Agent）的记忆能力——即智能体能否从其记忆中找到正确答案。它试图解决的问题是：如何衡量和验证 Agent 记忆系统的检索有效性，而不是仅凭主观感受判断记忆功能是否可用。值得关注的原因在于，记忆是 Agent 长期任务与个性化场景的关键组件，但缺乏针对性的评测手段，recall-eval 若提供可复用的评测方式，将有助于开发者比较不同记忆实现、定位检索失败环节。由于条目未提供描述，文章的具体指标、实现方式与适用范围均无法确认，需阅读原文进一步核实。",
+  "key_points": [
+    "标题指向 Agent 记忆能力的评测工具 recall-eval",
+    "核心问题是 Agent 能否从记忆中检索到正确答案",
+    "记忆评测有助于比较不同记忆实现的效果",
+    "条目无描述，具体方法与指标需查阅原文"
+  ],
+  "tags": [
+    "agent",
+    "memory",
+    "evaluation"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/huggingface-blog-20261209T230542421590Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0011",
+  "title": "Why are we taking AI executives seriously?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50822944",
+  "source_id": "https://news.ycombinator.com/item?id=50822944",
+  "author": "blackcatsec",
+  "language": "en",
+  "published_at": "2026-12-09T14:23:33Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "这是一篇发布于 Hacker News 的讨论帖，作者质疑公众为何认真对待 AI 企业高管的公开表态。帖子指出，当前围绕 AI 的讨论弥漫着一种近乎集体性的非理性，不仅体现在对 LLM 是否具有意识、能否解决人类无法解决的问题等议题上，也体现在对企业高管言论的轻信上。作者以美国资本主义历史为参照提出反问：何时有资本所有者主动在媒体上呼吁政府监管自己？他认为这类呼吁的真实意图是监管俘获（regulatory capture），而非自我约束。帖子因复制粘贴被截断，作者随后补充说明完整观点以 regulatory capture 收尾。该帖获得 700 分、666 条评论，反映出社区对 AI 话语权与监管动机的高度关注，值得作为 AI 治理与行业叙事批评的样本阅读。",
+  "key_points": [
+    "质疑公众为何轻信 AI 企业高管的公开表态",
+    "认为高管呼吁监管实为追求监管俘获",
+    "批评围绕 AI 的讨论存在集体非理性",
+    "帖子获 700 分、666 条评论，讨论热度高"
+  ],
+  "tags": [
+    "opinion",
+    "ai",
+    "alignment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/hacker-news-best-20261209T230542420005Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

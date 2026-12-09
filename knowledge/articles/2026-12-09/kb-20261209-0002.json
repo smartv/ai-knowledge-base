@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0002",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "source": "rss",
+  "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "source_id": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-09T18:00:00Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "OpenAI 与 Moonshot 宣布合作，在 ChatGPT 中引入更早的干预机制，以帮助预防与暴力相关的伤害。根据描述，这些措施包括在对话内直接给出警告，以及对相关账号实施临时暂停，从而在潜在风险升级前介入。该条目的价值在于展示主流大模型产品如何把安全防护从被动响应转向对话过程中的前置干预，涉及平台间协作、用户提示与账号处置等具体手段。对于关注 AI 安全、产品治理与聊天机器人风险控制的研究者和从业者，这一合作提供了安全机制落地方式的参考，但描述未披露技术细节、覆盖范围或效果数据，实际影响仍需观察。",
+  "key_points": [
+    "OpenAI 与 Moonshot 合作强化 ChatGPT 安全防护",
+    "引入对话内警告与账号临时暂停等干预手段",
+    "目标是在暴力相关伤害发生前更早介入",
+    "体现大模型产品安全机制向对话中前置干预转变"
+  ],
+  "tags": [
+    "ai-safety",
+    "chatbot",
+    "alignment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-09/openai-blog-20261209T230542421050Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-09T23:06:55Z"
+    }
+  }
+}

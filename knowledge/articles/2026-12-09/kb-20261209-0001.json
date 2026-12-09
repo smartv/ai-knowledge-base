@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0001",
+  "title": "How much water and electricity does AI use?",
+  "source": "rss",
+  "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "source_id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-09T09:00:00Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "这是 OpenAI 官方博客发布的一篇研究介绍，聚焦 AI 使用的水、电与排放问题。文章基于新研究，估算回答 ChatGPT 与 Codex 查询所消耗的能源、水资源及产生的排放，并说明其研究方法与结论的适用边界。该条目值得关注，是因为它把 AI 推理的环境成本从抽象讨论落到具体查询层面，为开发者、企业评估 AI 部署的可持续性提供了官方口径的参考；同时文中明确列出方法局限，提醒读者不宜将估算值简单外推。对于关注 AI 基础设施、能耗与绿色部署的读者，这是一份兼具数据视角与自我限定说明的材料。",
+  "key_points": [
+    "估算 ChatGPT 与 Codex 单次查询的能耗、水耗与排放",
+    "由 OpenAI 官方博客发布，附研究方法与结论局限说明",
+    "把 AI 环境成本落到具体查询层面，便于评估部署影响",
+    "明确方法边界，提示不宜简单外推估算结果"
+  ],
+  "tags": [
+    "ai",
+    "infrastructure",
+    "deployment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-09/openai-blog-20261209T230542421050Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-09T23:06:55Z"
+    }
+  }
+}

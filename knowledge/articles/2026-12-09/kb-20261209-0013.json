@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0013",
+  "title": "I am curious about the anti-AI motivations",
+  "source": "hacker_news",
+  "source_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+  "source_id": "https://news.ycombinator.com/item?id=50812260",
+  "author": "tosh",
+  "language": "en",
+  "published_at": "2026-12-08T18:25:27Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "该条目是 Hacker News 上关于一条 Twitter 帖子的讨论入口，标题为“I am curious about the anti-AI motivations”，即对反 AI 动机的好奇与探讨。描述仅包含原文链接、评论链接以及 484 点热度、1237 条评论的元数据，未提供帖子正文或讨论的具体观点。因此本条目的核心价值在于它作为一个高热度社区讨论的入口，反映出围绕 AI 的社会态度与争议受到广泛关注，但具体内容需访问原链接才能了解。",
+  "key_points": [
+    "标题聚焦对反 AI 动机的好奇与探讨",
+    "Hacker News 热度 484 点、评论 1237 条",
+    "描述仅含链接与元数据，无正文观点",
+    "属于社区讨论入口而非技术内容"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/hacker-news-best-20261209T230542420005Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

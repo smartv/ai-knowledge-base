@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0005",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "source": "hacker_news",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "source_id": "https://news.ycombinator.com/item?id=50813672",
+  "author": "tptacek",
+  "language": "en",
+  "published_at": "2026-12-08T19:57:30Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "这是一篇来自密歇根大学研究者 Paul Grub 的评论文章，标题意为“一篇加密的呐喊：限制密码学研究中的 LLM 使用是不好的”。文章针对当前部分机构或平台对密码学研究场景施加 LLM 使用限制的做法提出批评，主张此类限制会阻碍学术研究。该文在 Hacker News 上获得 491 分和 193 条评论，说明围绕 LLM 在专业研究领域的使用边界存在广泛争议，值得关注其对 AI 使用政策讨论的推动作用。",
+  "key_points": [
+    "文章批评对密码学研究限制 LLM 使用的做法",
+    "作者来自密歇根大学，属学术评论而非技术发布",
+    "Hacker News 热度 491 分、193 条评论，争议性强",
+    "涉及 LLM 使用政策与研究自由的边界讨论"
+  ],
+  "tags": [
+    "llm",
+    "ai-safety",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-09/hacker-news-best-20261209T230542420005Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-09T23:06:55Z"
+    }
+  }
+}

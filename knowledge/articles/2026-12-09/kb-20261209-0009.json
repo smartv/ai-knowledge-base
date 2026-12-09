@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0009",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "source": "rss",
+  "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "source_id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-09T16:00:00Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "该条目介绍 Mazda 与 OpenAI 合作探索将 AI 智能体用于汽车设计，并借助仿真手段测试碰撞部件、改进空气动力学表现，同时为未来研究提供参考。它要解决的问题是传统汽车设计中碰撞与气动验证成本高、迭代慢，尝试用智能体驱动的仿真流程提升效率。值得关注之处在于，这是 OpenAI 官方博客披露的汽车制造场景落地案例，展示了 AI 智能体从通用对话走向工程仿真与设计辅助的路径，对关注智能体在工业设计、仿真验证中应用的团队具有参考价值。但条目未披露具体模型、性能数据或量化收益，实际效果仍需后续验证。",
+  "key_points": [
+    "Mazda 与 OpenAI 合作探索 AI 智能体用于汽车设计",
+    "借助仿真测试碰撞部件并改进空气动力学",
+    "属于 OpenAI 官方博客披露的行业落地案例",
+    "未披露具体模型、数据与量化收益"
+  ],
+  "tags": [
+    "agent",
+    "product",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/openai-blog-20261209T230542421050Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

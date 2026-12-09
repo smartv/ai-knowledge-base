@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261209-0010",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "source": "rss",
+  "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source_id": "https://openai.com/index/vulnerability-response-with-ai",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-08T18:00:00Z",
+  "collected_at": "2026-12-09T23:05:40Z",
+  "summary": "OpenAI 发布博客，介绍其如何利用 Codex 协调关键漏洞的响应工作：在补丁可用之前，借助 Codex 跨软件产品评估风险并测试防御措施。该条目聚焦 AI 在安全运维流程中的实际应用，而非新模型或新工具发布。值得关注之处在于，它展示了编码智能体从代码生成延伸到漏洞响应协调与防御验证这类高风险安全场景，为理解 AI 辅助安全运营的落地方式提供了官方视角，但描述未披露具体技术细节、效果数据或适用范围。",
+  "key_points": [
+    "OpenAI 介绍用 Codex 协调关键漏洞响应流程",
+    "在补丁发布前评估跨产品风险并测试防御",
+    "体现编码智能体向安全运维场景延伸",
+    "未披露具体技术细节与效果数据"
+  ],
+  "tags": [
+    "openai",
+    "ai-safety",
+    "coding-assistant"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-09/openai-blog-20261209T230542421050Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
