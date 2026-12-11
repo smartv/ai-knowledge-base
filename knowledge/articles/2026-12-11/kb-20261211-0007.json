@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261211-0007",
+  "title": "Additional privacy information for Australian users",
+  "source": "rss",
+  "source_url": "https://openai.com/policies/au-privacy-information",
+  "source_id": "https://openai.com/policies/au-privacy-information",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-10T12:00:00Z",
+  "collected_at": "2026-12-11T01:07:40Z",
+  "summary": "该条目是 OpenAI 面向澳大利亚用户发布的隐私信息说明，介绍其计算机程序在处理账户管理和服务个性化时可能使用的个人数据。它解决的是特定司法辖区用户对数据使用范围的知情需求，属于合规与透明度披露，而非技术产品或研究发布。值得关注之处在于它反映了 OpenAI 在不同地区监管环境下的隐私政策落地方式，对关注 AI 合规、数据治理及澳大利亚市场部署的读者有一定参考价值，但内容本身不涉及模型能力、性能或工程实现，信息增量有限。",
+  "key_points": [
+    "OpenAI 面向澳大利亚用户发布的隐私信息说明",
+    "涉及账户管理与服务个性化中的个人数据使用",
+    "属于合规披露，非技术产品或研究发布",
+    "对关注 AI 数据治理与区域合规者有参考价值"
+  ],
+  "tags": [
+    "openai",
+    "ai-safety",
+    "deployment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-11/openai-blog-20261211T010744957914Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261211-0004",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "source_id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-10T15:05:52Z",
+  "collected_at": "2026-12-11T01:07:40Z",
+  "summary": "该条目为 Hugging Face 博客文章，标题为《Training the next Olmo with Google Cloud TPUs》，作者为 huggingface-blog，发布时间为 2026-12-10。从标题可判断，内容涉及在 Google Cloud TPU 上训练下一代 Olmo 模型，属于模型训练基础设施与开源模型研发方向。由于条目未提供描述，无法确认具体技术细节、性能数据或发布成果。其值得关注之处在于 Olmo 作为开源模型系列，其训练平台选择与工程实践对开源大模型训练路线具有参考意义，同时 TPU 作为非 GPU 训练路径也涉及训练基础设施的多样性。但仅凭标题信息有限，实际价值需待正文披露后评估。",
+  "key_points": [
+    "标题指向在 Google Cloud TPU 上训练下一代 Olmo 模型",
+    "Olmo 为开源模型系列，训练实践对开源社区有参考价值",
+    "涉及 TPU 训练路径，关系到大模型训练基础设施选择",
+    "条目无描述，具体技术细节与成果无法确认"
+  ],
+  "tags": [
+    "llm",
+    "training",
+    "open-source"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-11/huggingface-blog-20261211T010744958269Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261211-0009",
+  "title": "Investing in San Francisco",
+  "source": "rss",
+  "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "source_id": "https://openai.com/index/investing-in-san-francisco-housing",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-10T15:00:00Z",
+  "collected_at": "2026-12-11T01:07:40Z",
+  "summary": "该条目是 OpenAI 官方博客发布的一则公告，说明 OpenAI 承诺向 Housing Accelerator Fund 提供最高 1 亿美元的贷款，目标是帮助旧金山停滞的住房项目破土动工。它并非技术产品、模型或研究论文，而是企业资金投入与社区住房议题相关的公共事务信息。值得关注之处在于，这是 OpenAI 以资金方式介入所在城市住房问题的动作，反映了 AI 公司参与地方公共议题的动向；但条目未提供贷款条款、项目筛选标准、时间表或预期住房数量等细节，信息量有限，对技术从业者的直接参考价值较低。",
+  "key_points": [
+    "OpenAI 承诺向 Housing Accelerator Fund 提供最高 1 亿美元贷款",
+    "资金用于推动旧金山停滞的住房项目破土动工",
+    "属于企业公共事务与社区投资，非技术产品或研究发布",
+    "未披露贷款条款、项目标准与预期住房数量等细节"
+  ],
+  "tags": [
+    "openai",
+    "deployment",
+    "infrastructure"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-11/openai-blog-20261211T010744957914Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

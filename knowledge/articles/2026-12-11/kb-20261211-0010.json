@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261211-0010",
+  "title": "Rebuild What, Exactly?",
+  "source": "rss",
+  "source_url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+  "source_id": "https://lobste.rs/s/d11dew",
+  "author": "samhenri.gold via krinkle",
+  "language": "en",
+  "published_at": "2026-12-10T11:42:37Z",
+  "collected_at": "2026-12-11T01:07:40Z",
+  "summary": "该条目是 samhenri.gold 于 2026 年 12 月发布的一篇博客文章，标题为《Rebuild What, Exactly?》，经 krinkle 转载至 Lobste.rs 并附评论链接。提供的描述仅包含评论入口，未给出正文内容、论点或涉及的具体技术对象，因此无法判断其讨论的是软件重写、系统重建还是其他议题。从标题的质疑语气看，文章可能对某种“重建”主张提出反问或批评，但缺乏原文依据，不能确认其立场、案例或结论。该文值得关注之处仅在于它引发了社区讨论，但当前信息不足以评估其技术价值或影响范围，读者需自行阅读原文与评论后再作判断。",
+  "key_points": [
+    "标题为《Rebuild What, Exactly?》，正文内容未在描述中提供",
+    "来源为个人博客，经 Lobste.rs 转载并附评论链接",
+    "标题带质疑语气，可能针对某种重建主张提出反问",
+    "缺乏原文细节，无法确认论点、案例与结论"
+  ],
+  "tags": [
+    "opinion",
+    "open-source",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-11/lobsters-ai-ml-20261211T010744957482Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
