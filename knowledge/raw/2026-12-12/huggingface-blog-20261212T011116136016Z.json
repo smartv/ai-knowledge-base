@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "huggingface-blog",
+  "source": "rss",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-11T00:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-11T00:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-10T19:15:09Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-10T15:05:52Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-10T09:18:08Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

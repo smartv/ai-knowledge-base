@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0008",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "source_id": "https://lobste.rs/s/apni1v",
+  "author": "arxiv.org via ndr",
+  "language": "en",
+  "published_at": "2026-12-12T00:40:38Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "该条目是 arXiv 论文《Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning》的链接聚合，来自 rss，附带 lobste.rs 评论入口，但描述中未提供摘要、方法细节或实验数据。从标题可判断，论文探讨将进化策略（Evolution Strategies）扩展到大规模场景，用于大语言模型微调，并将其定位为强化学习之外的替代路径。其潜在价值在于为 LLM 后训练提供不依赖策略梯度与奖励建模的优化思路，可能影响微调成本与可扩展性；但由于缺少原文内容，具体贡献、规模与效果均无法核实，关注度也较低，建议仅作线索记录并查阅原文后再评估。",
+  "key_points": [
+    "标题显示论文研究大规模进化策略用于 LLM 微调",
+    "定位为强化学习之外的微调替代路径",
+    "条目仅为链接聚合，未提供方法或实验细节",
+    "热度为 0，实际影响需查阅原文核实"
+  ],
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "training"
+  ],
+  "category": "paper",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-12/lobsters-ai-ml-20261212T011116135170Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

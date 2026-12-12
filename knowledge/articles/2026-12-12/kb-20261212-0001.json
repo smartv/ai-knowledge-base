@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0001",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source_id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-11T00:00:00Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "这是 OpenAI 官方发布的一则客户案例，介绍 Mozilla 在约三周的测试中使用 GPT-6 Cyber 发现 146 个 Firefox 漏洞。条目强调的流程是：模型产出漏洞线索后，由浏览器工程师评估发现并审查修复方案，之后才推送给用户。它值得关注的原因在于，这是把大模型用于真实大型开源浏览器安全审计的公开实践，展示了 AI 辅助漏洞发现从演示走向工程化流程的可能，同时保留了人工研判环节。但条目未披露漏洞严重程度、误报率、成本与具体方法细节，因此其可复现性和实际安全收益仍需谨慎看待。",
+  "key_points": [
+    "Mozilla 用 GPT-6 Cyber 约三周发现 146 个 Firefox 漏洞",
+    "漏洞由浏览器工程师评估并审查修复后才面向用户",
+    "展示大模型参与真实浏览器安全审计的工程流程",
+    "未披露误报率、漏洞等级与成本等关键细节"
+  ],
+  "tags": [
+    "llm",
+    "ai-safety",
+    "open-source"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-12/openai-blog-20261212T011116135580Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-12T01:12:18Z"
+    }
+  }
+}

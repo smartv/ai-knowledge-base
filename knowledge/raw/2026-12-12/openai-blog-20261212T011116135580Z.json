@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "openai-blog",
+  "source": "rss",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "author": "openai-blog",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published_at": "2026-12-11T19:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "author": "openai-blog",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published_at": "2026-12-11T00:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "author": "openai-blog",
+      "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "published_at": "2026-12-10T15:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "author": "openai-blog",
+      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "published_at": "2026-12-10T14:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/policies/au-privacy-information",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "author": "openai-blog",
+      "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "published_at": "2026-12-10T12:00:00Z",
+      "collected_at": "2026-12-12T01:10:42Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

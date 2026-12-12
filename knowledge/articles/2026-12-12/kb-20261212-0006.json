@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0006",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+  "source_id": "https://huggingface.co/blog/training-swarms-part-2",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-11T00:00:00Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "这是 Hugging Face 博客“training-swarms”系列的第二篇，标题以“群体、单体、留言板与 Artifactory”并列，核心问题是：让一个群体（swarm）内部互相通信，究竟在什么情况下才有帮助。从标题可判断，文章对比了单体式与群体式两种组织方式，并涉及留言板这类通信机制以及 Artifactory 这一组件，讨论群体通信带来的收益与代价。由于条目没有提供描述，无法确认其具体方法、实验设置或结论。该文值得关注之处在于，它触及多智能体系统设计中一个关键取舍：通信能带来协作与信息共享，但也可能引入开销与噪声，因此“何时该让群体对话”是构建 agent 编排与运行时的重要设计问题。",
+  "key_points": [
+    "对比群体与单体两种组织方式，探讨群体通信的适用条件",
+    "标题提及留言板与 Artifactory，涉及群体内部通信机制",
+    "聚焦多智能体协作中通信收益与代价的权衡",
+    "属 Hugging Face 博客 training-swarms 系列第二篇"
+  ],
+  "tags": [
+    "agent",
+    "agent-orchestration",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-12/huggingface-blog-20261212T011116136016Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

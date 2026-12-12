@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0010",
+  "title": "Is your son an open source AI hacker?",
+  "source": "hacker_news",
+  "source_url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+  "source_id": "https://news.ycombinator.com/item?id=50848787",
+  "author": "lxe",
+  "language": "en",
+  "published_at": "2026-12-11T05:00:21Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "该条目是 Hacker News 上的一则讨论帖，标题为“Is your son an open source AI hacker?”，指向 trustmebrocertificateauthority.com 上的一篇文档页面，描述中另给出 gwern.net 的一个文档链接，并附有 HN 评论页地址。帖子获得 1089 点热度与 191 条评论，说明社区关注度较高。从标题与链接路径看，内容涉及安全与开源 AI 话题，但用户提供的标题与描述未包含正文细节，无法确认其具体论点、案例或结论。值得关注之处在于它引发了大量讨论，可能反映开源 AI 与安全议题的社区情绪，但仅凭现有信息不足以判断其技术价值。",
+  "key_points": [
+    "标题指向开源 AI 与安全话题，但描述未提供正文内容",
+    "HN 热度 1089 点、191 条评论，社区讨论活跃",
+    "描述中给出 gwern.net 文档链接，具体内容未知",
+    "来源为 hacker_news，属于社区讨论而非正式研究"
+  ],
+  "tags": [
+    "ai-safety",
+    "open-source",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-12/hacker-news-best-20261212T011116134749Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

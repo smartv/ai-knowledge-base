@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0002",
+  "title": "Introducing GPT‑6.3 Astra",
+  "source": "rss",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source_id": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-11T19:00:00Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "OpenAI 通过官方博客发布新旗舰模型 GPT‑6.3 Astra，定位为面向最困难工作任务的旗舰模型。条目仅给出模型名称与一句定位描述，未披露参数规模、上下文长度、基准测试成绩、定价、可用渠道或与上一代模型的差异，也未说明具体能力边界。其值得关注之处在于：这是 OpenAI 官方以“旗舰”定位推出的新一代模型，通常意味着其最强通用能力层级发生更新，可能影响开发者在高难度推理、编码与复杂任务上的模型选型；但由于缺乏可验证的技术细节与评测数据，实际能力提升幅度尚无法判断，需等待完整技术文档与第三方评测。",
+  "key_points": [
+    "OpenAI 官方发布新旗舰模型 GPT‑6.3 Astra",
+    "定位为处理最困难工作任务的旗舰模型",
+    "描述未披露参数、上下文、评测与定价信息",
+    "旗舰定位可能影响高难度任务的模型选型"
+  ],
+  "tags": [
+    "openai",
+    "model",
+    "llm"
+  ],
+  "category": "model",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-12/openai-blog-20261212T011116135580Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-12T01:12:18Z"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0009",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "source": "hacker_news",
+  "source_url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "source_id": "https://news.ycombinator.com/item?id=50847856",
+  "author": "toss1",
+  "language": "en",
+  "published_at": "2026-12-11T02:39:54Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "该条目是一条来自 Hacker News 的讨论帖，指向一条 Twitter 内容，标题声称美国政府与前沿 AI 实验室正谋划打压开放权重 AI 模型。描述仅包含链接与热度信息（925 分、478 条评论），未提供具体政策细节、当事方声明或证据。其价值在于反映社区对开放权重模型监管风险的强烈关注：若此类动向属实，将直接影响开源模型的发布、分发与商用许可，进而波及依赖开放权重的开发者与下游生态。由于原始信息仅为社交媒体指控，缺乏可核实事实，应视为待验证的舆情信号而非既定政策，关注点在于后续官方文件与实验室回应。",
+  "key_points": [
+    "标题指控美政府与前沿实验室谋划打压开放权重模型",
+    "原帖仅为社交媒体内容，缺少可核实证据与细节",
+    "HN 热度 925 分、478 条评论，社区关注度高",
+    "若属实将影响开源模型发布、分发与商用许可",
+    "应等待官方文件与实验室回应再作判断"
+  ],
+  "tags": [
+    "open-source",
+    "ai-safety",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-12/hacker-news-best-20261212T011116134749Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

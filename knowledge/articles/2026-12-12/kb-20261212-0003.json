@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0003",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "source": "hacker_news",
+  "source_url": "https://openface.co/",
+  "source_id": "https://news.ycombinator.com/item?id=50850418",
+  "author": "RachelF",
+  "language": "en",
+  "published_at": "2026-12-11T08:57:01Z",
+  "collected_at": "2026-12-12T01:10:42Z",
+  "summary": "OpenFace 是一个面向开源 AI 模型的永久归档站点，在 Hacker News 上以 858 分、176 条评论获得较高关注。从标题与描述看，它要解决的是开源模型权重与资源分散、链接失效、版本难以长期追溯的问题，为开源模型提供一个可长期访问的存档入口。其价值在于提升开源 AI 生态的可复现性与可获取性：研究者与开发者可以更稳定地引用和下载历史模型，而不必依赖易变的托管页面。不过条目仅给出站点链接与讨论链接，未披露归档范围、存储方式、许可处理与维护主体等细节，实际覆盖度与长期可持续性仍需进一步核实，因此关注度虽高但评分不宜过高。",
+  "key_points": [
+    "为开源 AI 模型提供永久归档，缓解链接失效与版本丢失问题",
+    "Hacker News 热度 858 分、176 条评论，社区关注度较高",
+    "有助于提升模型可复现性与长期引用稳定性",
+    "条目未说明归档范围、存储机制与许可处理方式"
+  ],
+  "tags": [
+    "open-source",
+    "models",
+    "infrastructure"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-12/hacker-news-best-20261212T011116134749Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-12T01:12:18Z"
+    }
+  }
+}
