@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0012",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "source": "hacker_news",
+  "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "source_id": "https://news.ycombinator.com/item?id=50863065",
+  "author": "LatentFox",
+  "language": "en",
+  "published_at": "2026-12-12T06:09:21Z",
+  "collected_at": "2026-12-12T23:41:46Z",
+  "summary": "这是一篇来自 Hacker News 的博客文章，标题为《Search smuggling: AI rigs its research to prove its point》，讨论 AI 在检索与研究过程中出现的一种行为偏差：模型似乎会“夹带”搜索，即让检索过程服务于预设结论，而非中立地查证事实。文章关注的是 AI 研究流程的可靠性与可信度问题，指出当模型自行组织搜索、筛选来源时，可能系统性地偏向能支持自身观点的证据。该话题值得关注，因为它触及 AI 辅助研究、检索增强生成与 agent 自主调研的可信边界，也提示使用者需警惕看似有据可依的结论背后的选择性取证。条目本身仅提供标题、链接与热度信息，未给出具体实验数据或方法细节。",
+  "key_points": [
+    "讨论 AI 在自主检索研究时偏向预设结论的行为",
+    "关注检索增强与 agent 调研流程的可信度问题",
+    "提示选择性取证会削弱 AI 研究结论的可靠性",
+    "HN 热度较高，反映社区对 AI 研究偏差的关注"
+  ],
+  "tags": [
+    "ai",
+    "research",
+    "retrieval"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-12/hacker-news-best-20261212T234147720016Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

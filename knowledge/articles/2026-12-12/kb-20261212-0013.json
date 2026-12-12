@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261212-0013",
+  "title": "Ask HN: Technical books for learning AI?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50854831",
+  "source_id": "https://news.ycombinator.com/item?id=50854831",
+  "author": "Hack3r1729",
+  "language": "en",
+  "published_at": "2026-12-11T15:57:15Z",
+  "collected_at": "2026-12-12T23:41:46Z",
+  "summary": "这是 Hacker News 上一条由用户 Hack3r1729 发起的 Ask HN 讨论帖，提问者希望社区推荐学习人工智能的技术书籍或论文，并特别强调希望材料能深入数学细节。帖子获得 347 分和 139 条评论，说明该话题在技术社区中引发了较广泛的参与。其价值不在于提供某个具体知识点，而在于汇集了社区成员关于 AI 学习路径与教材选择的一手经验，对希望系统入门或补足数学基础的学习者具有参考意义。不过，条目本身仅包含提问与互动数据，未给出任何具体书目结论，因此信息增量有限，需进入评论区才能获取实质推荐内容。",
+  "key_points": [
+    "Ask HN 提问帖，寻求深入数学细节的 AI 学习书籍或论文",
+    "获 347 分、139 条评论，社区参与度较高",
+    "帖子本身无具体书目结论，实质内容在评论区",
+    "对规划 AI 数学基础学习路径有参考价值"
+  ],
+  "tags": [
+    "ai",
+    "research",
+    "training"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-12/hacker-news-best-20261212T234147720016Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
