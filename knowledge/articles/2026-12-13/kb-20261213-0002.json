@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261213-0002",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "source": "hacker_news",
+  "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "source_id": "https://news.ycombinator.com/item?id=50879862",
+  "author": "theanonymousone",
+  "language": "en",
+  "published_at": "2026-12-13T19:06:06Z",
+  "collected_at": "2026-12-13T23:29:46Z",
+  "summary": "这是一篇来自 Hacker News 的讨论帖，指向 sid.ai 的研究文章《LLM 输出与人类文本的对比》，标题声称 AI 每 15 天写出的内容量相当于整个公共互联网。条目本身仅提供标题、链接与热度数据（283 分、214 条评论），未给出研究方法、统计口径或具体数据。其核心议题是 LLM 生成文本的规模及其相对人类文本的比例，涉及训练数据污染、网络内容生态与信息质量等值得关注的问题。由于缺乏原文细节，无法核实“15 天”这一说法的依据，只能将其视为引发社区热议的规模性论断，需回到原文确认测算方式后再作判断。",
+  "key_points": [
+    "标题称 AI 每 15 天产出相当于公共互联网体量的文本",
+    "条目仅含链接与热度，未提供测算方法与数据来源",
+    "HN 讨论热度较高，283 分、214 条评论",
+    "议题涉及 LLM 输出规模、数据污染与内容生态"
+  ],
+  "tags": [
+    "llm",
+    "research",
+    "evaluation"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-13/hacker-news-best-20261213T232947781480Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
