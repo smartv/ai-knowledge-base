@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0009",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "source": "rss",
+  "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+  "source_id": "https://openai.com/index/norad-tracks-santa-2026",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-14T20:00:00Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "OpenAI 与 NORAD 合作推出“NORAD Tracks Santa”节日活动，在 Holiday Workshop 中提供三项互动体验：给精灵换装、设计自己的玩具，以及对经典节日故事进行个性化改编。该条目属于面向公众的产品化 AI 体验，重点在于展示生成式 AI 在节日娱乐场景中的创意互动能力，而非技术发布或模型能力评测。值得关注的是 OpenAI 与 NORAD 这一长期圣诞追踪项目的合作延续，以及 AI 被用于低门槛、趣味性的内容创作。由于描述未涉及具体模型、技术架构或性能数据，其技术情报价值有限。",
+  "key_points": [
+    "OpenAI 与 NORAD 合作推出节日互动活动 Holiday Workshop",
+    "包含精灵换装、玩具设计、节日故事改编三项体验",
+    "属于面向公众的 AI 创意娱乐产品，非技术发布",
+    "描述未披露所用模型、技术细节或性能数据"
+  ],
+  "tags": [
+    "openai",
+    "product",
+    "ai"
+  ],
+  "category": "tool",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/openai-blog-20261215T043031042529Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

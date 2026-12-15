@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0008",
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50890747",
+  "source_id": "https://news.ycombinator.com/item?id=50890747",
+  "author": "JacquesLRB",
+  "language": "en",
+  "published_at": "2026-12-14T14:50:12Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "这是 Hacker News 上的一则 Ask HN 讨论帖，作者讲述自己近两年因 AI 而焦虑：一方面怀疑大量 AI 热度是人为制造的（水军、选择性隐瞒），另一方面又担心模型持续变强将带来大规模失业，白领与蓝领岗位都难幸免，这种无力感已严重影响其心理健康与工作动力。帖子获得 584 分、679 条评论，说明该话题在技术社区引发广泛共鸣。值得关注的是，它反映了 AI 从业者与普通职场人对技术冲击的情绪反应，以及社区如何讨论 hype 与真实风险之间的界限。",
+  "key_points": [
+    "作者在“AI 热度被夸大”与“大规模失业将至”两种判断间反复摇摆",
+    "担忧覆盖白领与蓝领岗位，认为没有真正安全的职业",
+    "焦虑已影响心理健康与工作动力，作者称自己像“空壳”",
+    "帖子获 584 分、679 条评论，显示社区高度共鸣",
+    "属于情绪与观点类讨论，不含具体技术方案或数据"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "llms"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/hacker-news-best-20261215T043031041591Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

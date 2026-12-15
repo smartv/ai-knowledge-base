@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0005",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "source": "rss",
+  "source_url": "https://openai.com/index/preserving-human-understanding",
+  "source_id": "https://openai.com/index/preserving-human-understanding",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-14T12:00:00Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "这是 OpenAI 发布的一篇立场性文章，说明其计划如何让 AI 研究始终处于人类指导之下，并明确表示不会追求完全递归式自我改进。文章回应的是超级智能时代人类对 AI 发展方向失去掌控的担忧，试图为前沿实验室的研发边界给出公开承诺。值得关注之处在于，它涉及 AI 安全与治理中最核心的议题之一：是否允许系统自主改进自身、以及人类在研发回路中的角色如何保持。由于内容为原则性表态而非技术方案，其实际约束力与可验证性仍有待观察。",
+  "key_points": [
+    "OpenAI 阐述如何让 AI 研究保持在人类指导之下",
+    "明确表示不会追求完全递归式自我改进",
+    "回应超级智能时代人类对方向失控的担忧",
+    "属于原则性表态，缺少具体技术机制与验证方式"
+  ],
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "openai"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/openai-blog-20261215T043031042529Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

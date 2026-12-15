@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0007",
+  "title": "Young viewers are losing interest in AI-made content",
+  "source": "hacker_news",
+  "source_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "source_id": "https://news.ycombinator.com/item?id=50883914",
+  "author": "randycupertino",
+  "language": "en",
+  "published_at": "2026-12-14T01:37:28Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "这是一篇来自 Kidscreen 的报道，标题指出年轻观众正在迅速对 AI 生成内容失去兴趣。该条目在 Hacker News 上获得 572 分和 790 条评论，讨论热度较高。它关注的是 AI 生成内容在年轻受众中的接受度变化，属于对 AI 内容产品与创作生态的观察性讨论。值得关注的原因在于，它提示 AI 生成内容可能面临用户兴趣衰减的问题，对内容平台、创作者和 AI 产品设计具有参考意义。由于描述仅提供标题与链接，具体调查方法、样本和结论细节无法从现有信息中确认。",
+  "key_points": [
+    "报道称年轻观众对 AI 生成内容的兴趣正在快速下降",
+    "Hacker News 热度达 572 分、790 条评论，讨论度高",
+    "涉及 AI 生成内容的受众接受度与内容生态问题",
+    "现有信息仅含标题与链接，缺少具体调查细节"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "product"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/hacker-news-best-20261215T043031041591Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

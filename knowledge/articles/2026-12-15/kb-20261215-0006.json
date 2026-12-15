@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0006",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "source_id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-14T21:49:44Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "该条目是 Hugging Face 博客上由 IBM Research 发布的一篇技术文章，标题为“Programmatic Inference: Compiling Requests into Self-Verifying Programs”。从标题看，它讨论一种将推理请求编译为可自我验证程序的思路，可能涉及把自然语言请求转化为程序化执行流程，并通过自验证机制提升推理结果的可靠性。由于条目未提供描述，具体方法、实现细节与实验数据均无法确认。值得关注之处在于，它指向推理阶段的程序化与可验证性方向，与当前围绕 LLM 推理可靠性、工具调用和代理执行的研究兴趣相关，但实际价值需结合原文内容判断。",
+  "key_points": [
+    "标题指向将推理请求编译为自验证程序的技术思路",
+    "由 IBM Research 发布在 Hugging Face 博客，属技术分享类内容",
+    "条目无描述，具体方法、实现与效果无法确认",
+    "涉及推理可靠性与程序化执行，需结合原文评估实际价值"
+  ],
+  "tags": [
+    "llm",
+    "reasoning",
+    "inference"
+  ],
+  "category": "paper",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/huggingface-blog-20261215T043031042990Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0010",
+  "title": "A Language For Nobody",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "source_id": "https://lobste.rs/s/byrvks",
+  "author": "lucumr.pocoo.org via arcatan",
+  "language": "en",
+  "published_at": "2026-12-14T06:21:04Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "这是 Armin Ronacher 博客上的一篇观点文章，标题为《A Language For Nobody》，条目仅提供了标题、链接与 Lobste.rs 讨论入口，未给出正文内容。从标题与来源看，文章很可能讨论某种“无人使用”的编程语言或技术选择，但具体论点、涉及的语言与结论均无法从现有信息确认。值得关注之处在于作者长期关注开发者工具与语言设计，其观点常引发社区讨论；不过由于缺少实质描述，本条目的信息价值有限，建议先阅读原文再判断。",
+  "key_points": [
+    "条目仅有标题与链接，缺少正文描述，无法确认具体论点",
+    "标题暗示讨论某种无人使用的编程语言或技术选择",
+    "来源为 Armin Ronacher 个人博客，附带 Lobste.rs 讨论入口",
+    "缺少事实细节，信息价值有限，需阅读原文后再评估"
+  ],
+  "tags": [
+    "opinion",
+    "open-source",
+    "tool"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/lobsters-ai-ml-20261215T043031042079Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

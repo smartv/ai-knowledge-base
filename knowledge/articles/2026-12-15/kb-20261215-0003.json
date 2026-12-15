@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261215-0003",
+  "title": "How teams across MIXI build software with Codex",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/mixi-codex",
+  "source_id": "https://openai.com/business/customer-stories/mixi-codex",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-14T00:00:00Z",
+  "collected_at": "2026-12-15T04:30:27Z",
+  "summary": "这是 OpenAI 发布的客户案例，介绍 MIXI 各团队如何用 Codex 构建软件。据描述，MIXI 用 Codex 测试手机游戏并跨团队开发工具，其中一名从未写过代码的员工约一周内把机器人连接到传感器用于试验。该案例的价值在于展示编码助手在非专业开发者与跨团队工具建设中的落地方式，可作为评估 Codex 实际业务效果的参考，但内容属厂商客户故事，缺少量化指标与独立验证。",
+  "key_points": [
+    "MIXI 用 Codex 测试手机游戏并跨团队构建工具",
+    "一名无编程经验员工约一周完成机器人接传感器试验",
+    "属 OpenAI 客户案例，展示编码助手落地场景",
+    "缺少量化效果数据，需谨慎看待厂商叙事"
+  ],
+  "tags": [
+    "coding-assistant",
+    "openai",
+    "tool"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-15/openai-blog-20261215T043031042529Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
