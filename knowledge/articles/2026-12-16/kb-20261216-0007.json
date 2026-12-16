@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0007",
+  "title": "Go Contributions in the LLM Era",
+  "source": "hacker_news",
+  "source_url": "https://go.dev/blog/llm-era",
+  "source_id": "https://news.ycombinator.com/item?id=50905666",
+  "author": "technics256",
+  "language": "en",
+  "published_at": "2026-12-15T14:53:47Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "这是 Go 官方博客的一篇文章，主题是 LLM 时代下的 Go 语言贡献。从标题与来源看，文章讨论在 AI 辅助编程普及的背景下，Go 项目的社区贡献方式可能发生的变化。该条目在 Hacker News 获得 353 分、119 条评论，说明开发者社区对“LLM 如何影响开源贡献流程”这一话题有较高关注度。由于提供的描述仅包含链接与热度数据，未给出文章正文内容，无法确认其具体主张、涉及的工具或结论，因此仅能判断其为一篇关于开源协作与 AI 编程的讨论性文章，值得关注但信息有限。",
+  "key_points": [
+    "Go 官方博客讨论 LLM 时代下的 Go 贡献话题",
+    "Hacker News 热度 353 分、119 条评论，社区关注度较高",
+    "涉及 AI 辅助编程对开源贡献流程的影响",
+    "提供信息仅为标题与链接，缺少正文细节"
+  ],
+  "tags": [
+    "llm",
+    "open-source",
+    "coding-assistant"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/hacker-news-best-20261216T032836974677Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

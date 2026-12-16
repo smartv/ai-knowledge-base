@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0012",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "rss",
+  "source_url": "https://www.namtao.com/it-s-not-wasted-data",
+  "source_id": "https://lobste.rs/s/wpcr2x",
+  "author": "namtao.com via florianhartung",
+  "language": "en",
+  "published_at": "2026-12-15T22:02:29Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "这是一篇来自个人博客的观点文章，讨论人类与 AI 在训练数据上的差异，标题强调这些数据并非“浪费”。文章同时提供视频与音频版本，并在 Lobste.rs 上有讨论。由于描述中未给出具体论点、方法或数据，无法判断其论证深度与结论，仅能确认它属于围绕训练数据差异的评论性内容，值得关注之处在于它触及数据选择与训练目标这一常被忽视的话题。",
+  "key_points": [
+    "讨论人类与 AI 训练数据的差异，主张数据并非浪费",
+    "提供视频与音频版本，并在 Lobste.rs 引发讨论",
+    "描述未包含具体论点、方法或数据，信息量有限"
+  ],
+  "tags": [
+    "training",
+    "data",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/lobsters-ai-ml-20261216T032836975331Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

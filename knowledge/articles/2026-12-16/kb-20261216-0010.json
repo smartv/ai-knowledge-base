@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0010",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/phonon-small",
+  "source_id": "https://huggingface.co/blog/phonon-small",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-15T00:00:00Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "Hugging Face 博客宣布开源 Phonon 系列的三款文本转语音（TTS）模型，体积从 12 MB 到 22 MB，主打极小体积。该条目解决的是语音合成模型部署体积与资源占用问题，为资源受限场景提供轻量选择。值得关注之处在于其开源属性和 MB 级模型规模，但条目未提供模型架构、音质指标、语言支持或推理性能等细节，实际效果需以官方发布内容为准。",
+  "key_points": [
+    "开源三款 Phonon 文本转语音模型，体积 12 MB 至 22 MB",
+    "主打极小体积，面向资源受限的语音合成部署场景",
+    "来自 Hugging Face 博客，属开源发布",
+    "条目未提供音质、语言支持与推理性能等细节"
+  ],
+  "tags": [
+    "open-source",
+    "speech",
+    "model"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/huggingface-blog-20261216T032836976604Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

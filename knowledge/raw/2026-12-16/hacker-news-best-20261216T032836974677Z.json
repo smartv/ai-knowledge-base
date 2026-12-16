@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "feed": "hacker-news-best",
+  "source": "hacker_news",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "count": 4,
+  "items": [
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50905666",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "author": "technics256",
+      "description": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 353 # Comments: 119",
+      "published_at": "2026-12-15T14:53:47Z",
+      "collected_at": "2026-12-16T03:28:36Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "author": "ilamont",
+      "description": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 325 # Comments: 550",
+      "published_at": "2026-12-14T18:25:33Z",
+      "collected_at": "2026-12-16T03:28:36Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50893169",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "author": "asdfologist",
+      "description": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 625 # Comments: 312",
+      "published_at": "2026-12-14T17:12:31Z",
+      "collected_at": "2026-12-16T03:28:36Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=50890747",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "author": "JacquesLRB",
+      "description": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White collar jobs? Done. Blue collar and supposedly other \"safe\" ones? Overcrowded soon, apocalypse too since white collars won't be able to pay them and ultimately automated. I absolutely hate to be stuck in this dooming state but my rational side always brings it back, it's been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won't put food in the table long term. I've become an empty husk going to work while seeing the writing on the wall and it's terrible. Comments URL: https://news.ycombinator.com/item?id=50890747 Points: 670 # Comments: 751",
+      "published_at": "2026-12-14T14:50:12Z",
+      "collected_at": "2026-12-16T03:28:36Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

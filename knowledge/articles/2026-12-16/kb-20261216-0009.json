@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0009",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "source_id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-15T18:00:53Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "该条目是 NVIDIA 在 Hugging Face 博客发布的 Kumo-Labs 表格语言预测模型，标题表明其目标是把表格上下文学习（tabular in-context learning）引入大语言模型。它面向表格数据的建模与预测场景，试图让 LLM 直接利用表格上下文完成任务，而非依赖传统表格模型流程。由于条目没有提供描述，具体方法、数据与效果无法确认；值得关注之处在于 NVIDIA 将表格学习与 LLM 结合的方向，可能对结构化数据处理和表格类应用有参考价值。",
+  "key_points": [
+    "NVIDIA 发布 Kumo-Labs 表格语言预测模型，托管于 Hugging Face",
+    "核心方向是将表格上下文学习引入 LLM",
+    "面向表格数据的建模与预测场景",
+    "条目无描述，具体方法与效果无法确认"
+  ],
+  "tags": [
+    "llm",
+    "model",
+    "deep-learning"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/huggingface-blog-20261216T032836976604Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

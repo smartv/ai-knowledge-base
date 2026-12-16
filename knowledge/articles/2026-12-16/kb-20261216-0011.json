@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0011",
+  "title": "The judgement bubble",
+  "source": "rss",
+  "source_url": "https://openai.com/index/the-judgement-bubble",
+  "source_id": "https://openai.com/index/the-judgement-bubble",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-15T18:00:00Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "这是 OpenAI 博客发布的一篇观点文章，作者 Hemanth Asirvatham 与 Elliott Mokski 探讨“判断力泡沫”这一概念：即便面对超级智能 AI，获取建议本身仍有成本，因此人类判断力依然有存在空间。文章从建议成本的角度切入，讨论 AI 辅助决策的边界，而非直接给出技术方案。值得关注之处在于，它来自 OpenAI 官方渠道，反映了头部 AI 机构对“AI 能力增强后人类角色如何定位”这一议题的公开思考，对理解人机协作分工与 AI 治理讨论有一定参考价值。",
+  "key_points": [
+    "OpenAI 官方博客观点文章，作者为 Hemanth Asirvatham 与 Elliott Mokski",
+    "核心论点是获取建议存在成本，为人类判断力留出空间",
+    "讨论场景为超级智能 AI 条件下的决策与建议使用",
+    "属于概念性论述，未提供具体技术方案或实证数据"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "openai"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/openai-blog-20261216T032836976001Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

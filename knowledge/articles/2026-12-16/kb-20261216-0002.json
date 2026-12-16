@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0002",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "source_id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-15T08:00:00Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "这是 OpenAI 发布的客户案例，介绍印度电商平台 Meesho 如何用 GPT‑6.1 Sol 与 Codex SDK 构建代码审查系统。该系统自动检查已证实的缺陷，并将高风险改动标记出来交由人工复核，从而让 AI 处理低风险拉取请求。其价值在于展示了 AI 代码审查在真实生产环境中的落地路径：通过风险分级把自动化与人工把关结合，既提升审查效率又控制质量风险，对希望引入 AI 辅助代码审查的工程团队具有参考意义。",
+  "key_points": [
+    "基于 GPT‑6.1 Sol 与 Codex SDK 构建代码审查系统",
+    "自动检查已证实缺陷，低风险 PR 由 AI 处理",
+    "高风险改动标记后转交人工复核",
+    "体现风险分级的人机协作审查模式"
+  ],
+  "tags": [
+    "coding-assistant",
+    "llm",
+    "automation"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-16/openai-blog-20261216T032836976001Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-16T03:29:31Z"
+    }
+  }
+}

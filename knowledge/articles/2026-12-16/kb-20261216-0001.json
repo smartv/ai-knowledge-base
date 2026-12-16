@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0001",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "rss",
+  "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "source_id": "https://openai.com/index/dynamic-weird-machine-programming",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-15T18:00:00Z",
+  "collected_at": "2026-12-16T03:28:36Z",
+  "summary": "OpenAI 发布文章介绍其使用 GPT-6 Cyber 与“动态怪异机器编程”（dynamic weird machine programming）方法评估 NGINX HTTP/2 漏洞的实践。该工作聚焦于漏洞可利用性判断，指出部分缺陷的实际可利用程度可能高于此前认知。其价值在于展示了将大模型能力用于安全漏洞分析与攻击面评估的新路径，对安全研究、漏洞优先级排序和防御加固具有参考意义；但条目未披露具体漏洞编号、复现细节或量化结果，需结合原文进一步核实。",
+  "key_points": [
+    "OpenAI 用 GPT-6 Cyber 评估 NGINX HTTP/2 漏洞",
+    "采用动态怪异机器编程方法分析可利用性",
+    "结论称部分缺陷比此前认为的更易被利用",
+    "体现大模型在安全漏洞研究中的应用探索"
+  ],
+  "tags": [
+    "llm",
+    "ai-safety",
+    "research"
+  ],
+  "category": "paper",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-16/openai-blog-20261216T032836976001Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-16T03:29:31Z"
+    }
+  }
+}
