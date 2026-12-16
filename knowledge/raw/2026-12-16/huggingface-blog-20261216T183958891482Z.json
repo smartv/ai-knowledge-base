@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "huggingface-blog",
+  "source": "rss",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-16T12:20:44Z",
+      "collected_at": "2026-12-16T18:39:57Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at": "2026-12-16T18:39:57Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-15T18:00:53Z",
+      "collected_at": "2026-12-16T18:39:57Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-15T15:47:52Z",
+      "collected_at": "2026-12-16T18:39:57Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-15T15:13:08Z",
+      "collected_at": "2026-12-16T18:39:57Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

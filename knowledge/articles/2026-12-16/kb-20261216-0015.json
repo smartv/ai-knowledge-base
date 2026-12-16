@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0015",
+  "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+  "source": "rss",
+  "source_url": "https://hexagonmath.org/pdf/2612.02490v1",
+  "source_id": "https://lobste.rs/s/e4plbx",
+  "author": "hexagonmath.org via nk_kolja",
+  "language": "en",
+  "published_at": "2026-12-16T12:11:31Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "该条目介绍了一项关于椭圆曲线离散对数（ECDL）的新算法研究，声称实现了真正的 L[1/2] 亚指数复杂度，而此前所谓的亚指数算法仅勉强达到亚指数级别。描述指出该算法目前仍带有“银河级”常数，实际可用性有限，但因其被声称是确定性的，未来可能通过随机化或启发式方法获得加速。值得关注的是，该攻击对 secp256k1 更弱（复杂度 L[1/2,√6]，因其具有额外自同态），而 P-256 和 Ec25519 相对更强。这涉及比特币等系统广泛使用的曲线，属于密码学安全领域的重要理论进展，但目前尚不构成现实威胁。",
+  "key_points": [
+    "声称实现真正的 L[1/2] 亚指数 ECDL 算法，区别于此前勉强亚指数的结果",
+    "算法常数极大，实际可用性有限，但确定性特征可能通过随机化或启发式优化",
+    "secp256k1 因额外自同态而更易受攻击，P-256 与 Ec25519 相对更强",
+    "属于密码学理论进展，对依赖椭圆曲线的系统安全具有潜在长期影响"
+  ],
+  "tags": [
+    "paper",
+    "research",
+    "deep-learning"
+  ],
+  "category": "paper",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-16/lobsters-ai-ml-20261216T183958890490Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

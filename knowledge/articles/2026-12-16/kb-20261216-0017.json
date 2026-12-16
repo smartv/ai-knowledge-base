@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0017",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "source": "hacker_news",
+  "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "source_id": "https://news.ycombinator.com/item?id=50914441",
+  "author": "notfried",
+  "language": "en",
+  "published_at": "2026-12-16T03:26:39Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "这是一篇来自 Krebs on Security 的评论文章，标题指出 AI 攻击工具正在对技术债“追加保证金”，即攻击者借助 AI 工具更高效地利用组织长期积累的未修补漏洞与陈旧系统。文章讨论的核心问题是：AI 降低了攻击门槛，使原本被忽视的技术债从成本问题变成安全风险。值得关注的是，它把 AI 安全议题从模型对齐转向了基础设施与运维层面的现实威胁，提醒安全与工程团队重新评估遗留系统的暴露面。条目本身仅提供标题与链接，未给出具体案例、数据或技术细节。",
+  "key_points": [
+    "AI 攻击工具降低攻击门槛，放大既有技术债的安全风险",
+    "技术债从工程成本问题转变为可被利用的攻击面",
+    "关注点偏向基础设施与运维安全，而非模型对齐",
+    "条目仅含标题与链接，缺少具体案例与数据支撑"
+  ],
+  "tags": [
+    "ai-safety",
+    "infrastructure",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/hacker-news-best-20261216T183958889996Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

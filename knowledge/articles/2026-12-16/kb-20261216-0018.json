@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0018",
+  "title": "AI was cheap until we couldn't work without it",
+  "source": "hacker_news",
+  "source_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "source_id": "https://news.ycombinator.com/item?id=50911359",
+  "author": "syntheticheart",
+  "language": "en",
+  "published_at": "2026-12-15T21:57:34Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "这是一篇来自 Hacker News 的评论文章，标题为《AI was cheap until we couldn't work without it》，讨论 AI 工具从早期低成本、可选使用，逐渐变成工作流程中难以脱离的依赖后，成本与使用方式发生的变化。文章关注的核心问题是：当 AI 成为日常工作的必要环节，其定价、依赖风险与替代成本会如何影响个人和组织。该条目在 HN 获得 360 分、414 条评论，说明这一话题引发了较广泛的讨论，值得关注 AI 工具成本结构与工作流依赖性的读者参考。",
+  "key_points": [
+    "讨论 AI 从低成本可选工具变为工作必需品的转变",
+    "关注 AI 依赖加深后带来的成本与替代风险",
+    "HN 热度 360 分、414 条评论，讨论度较高",
+    "属于观点类文章，非技术实现或产品发布"
+  ],
+  "tags": [
+    "ai",
+    "llm",
+    "product"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/hacker-news-best-20261216T183958889996Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

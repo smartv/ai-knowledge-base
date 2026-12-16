@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0019",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "source": "hacker_news",
+  "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "source_id": "https://news.ycombinator.com/item?id=50921426",
+  "author": "malshe",
+  "language": "en",
+  "published_at": "2026-12-16T15:54:59Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "路透社报道，Google 与美国联邦贸易委员会（FTC）达成和解，将支付 10 亿美元，并允许学校选择退出其 AI 模式。该条目来自 Hacker News，获得 313 分和 101 条评论，说明此事在技术社区引发较高关注。它涉及大型科技公司 AI 产品在校园场景中的合规与监管问题，值得关注的是和解金额规模、学校退出机制，以及监管机构对 AI 服务在未成年人教育环境中部署的态度。",
+  "key_points": [
+    "Google 与 FTC 达成和解，将支付 10 亿美元",
+    "学校可自主选择退出 Google 的 AI 模式",
+    "Hacker News 热度 313 分、101 条评论",
+    "涉及 AI 产品在校园场景的监管与合规"
+  ],
+  "tags": [
+    "ai",
+    "ai-safety",
+    "product"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/hacker-news-best-20261216T183958889996Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

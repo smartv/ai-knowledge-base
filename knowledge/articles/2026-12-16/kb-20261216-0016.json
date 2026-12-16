@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0016",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "source_id": "https://huggingface.co/blog/tokenizers-v1-release",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-16T00:00:00Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "Hugging Face 发布 tokenizers v1.0.0，标题强调更快、更正确、跨平台可用。分词器是 LLM 训练与推理链路中的基础组件，其性能与正确性直接影响数据预处理吞吐、推理延迟以及跨语言、跨平台的一致性。该版本值得关注之处在于它标志着这一被广泛使用的开源分词库进入 1.0 稳定阶段，对依赖它的训练框架、推理服务和部署环境具有升级参考价值。由于条目未提供描述，具体性能提升幅度、修复的正确性问题以及支持平台范围均无法从现有信息确认。",
+  "key_points": [
+    "Hugging Face 分词库 tokenizers 发布 v1.0.0 正式版本",
+    "标题强调更快、更正确、跨平台可用三个方向",
+    "分词器是 LLM 训练与推理的基础组件，影响吞吐与延迟",
+    "1.0 稳定版对训练框架与推理部署的升级有参考价值",
+    "条目无描述，具体性能数据与修复内容无法确认"
+  ],
+  "tags": [
+    "huggingface",
+    "open-source",
+    "tool"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-16/huggingface-blog-20261216T183958891482Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0014",
+  "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+  "source": "hacker_news",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "source_id": "https://news.ycombinator.com/item?id=50917761",
+  "author": "mbekhit",
+  "language": "en",
+  "published_at": "2026-12-16T11:02:32Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "该条目是一篇 Hacker News 讨论文章，标题指出在“停止训练放射科医生”言论十年后，AI 在完整 CT 报告任务上仍有 81%–93% 的失败率。文章聚焦于放射学 AI 在真实完整 CT 报告场景中表现崩塌的现象，探讨为何此前亮眼的评分在真实报告中难以维持。该话题值得关注，因为它直接触及医疗 AI 评估与真实临床可用性之间的落差，也呼应了 AI 能力宣传与实际落地效果之间的长期争议。",
+  "key_points": [
+    "AI 在完整 CT 报告上失败率达 81%–93%",
+    "讨论此前高分评估与真实报告表现之间的落差",
+    "涉及医疗 AI 评估与临床可用性问题",
+    "Hacker News 热度 549 分、331 条评论"
+  ],
+  "tags": [
+    "ai",
+    "evaluation",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-16/hacker-news-best-20261216T183958889996Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

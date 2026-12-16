@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261216-0021",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source_id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-16T00:00:00Z",
+  "collected_at": "2026-12-16T18:39:57Z",
+  "summary": "这是 OpenAI 发布的一则客户案例，介绍 Brex 正在应用安全场景中测试名为 Daybreak 的产品。Brex 的信任负责人分享了工程师在早期评审阶段如何对安全告警进行优先级排序的经验。该条目属于厂商客户故事，而非技术论文或开源发布，其价值在于提供了一个企业将 AI 工具引入安全评审流程的实践视角，可用于观察 AI 在安全运营中的落地方式与早期使用反馈。由于描述信息有限，未披露 Daybreak 的具体技术架构、效果数据或部署细节，关注度与可验证性均较低。",
+  "key_points": [
+    "Brex 在应用安全场景中测试 Daybreak 产品",
+    "信任负责人分享早期评审中告警优先级排序经验",
+    "属于 OpenAI 客户案例，非技术论文或开源发布",
+    "未披露技术架构、效果数据或部署细节"
+  ],
+  "tags": [
+    "ai",
+    "openai",
+    "product"
+  ],
+  "category": "tool",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-16/openai-blog-20261216T183958891016Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
