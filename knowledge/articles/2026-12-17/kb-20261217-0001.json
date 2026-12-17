@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261217-0001",
+  "title": "AI undermines decades of research on effective problem solving",
+  "source": "hacker_news",
+  "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "source_id": "https://news.ycombinator.com/item?id=50921804",
+  "author": "eigenBasis",
+  "language": "en",
+  "published_at": "2026-12-16T16:23:17Z",
+  "collected_at": "2026-12-17T14:52:35Z",
+  "summary": "这是一篇来自 fast.ai 的评论文章，标题主张 AI 正在削弱数十年来关于有效问题解决的研究成果。文章围绕“问题发现”这一主题展开，讨论 AI 对既有问题解决方法论的影响。该条目在 Hacker News 上获得 560 分和 232 条评论，说明其观点引发了较多讨论，值得关注 AI 对研究与实践方法论的冲击。",
+  "key_points": [
+    "文章主张 AI 削弱了数十年来关于有效问题解决的研究积累",
+    "聚焦“问题发现”主题，而非单纯的解题能力",
+    "Hacker News 热度 560 分、232 条评论，讨论度较高",
+    "属于观点类内容，需结合原文判断其论证依据"
+  ],
+  "tags": [
+    "ai",
+    "research",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-17/hacker-news-best-20261217T145236537384Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

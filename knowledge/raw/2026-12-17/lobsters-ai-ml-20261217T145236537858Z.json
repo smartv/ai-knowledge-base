@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "lobsters-ai-ml",
+  "source": "rss",
+  "collected_at": "2026-12-17T14:52:35Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/e4plbx",
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+      "url": "https://hexagonmath.org/pdf/2612.02490v1",
+      "author": "hexagonmath.org via nk_kolja",
+      "description": "<p>The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics.</p> <p>Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional endomorphisms) than P-256 and Ec25519.</p> <p><a href=\"https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic\">Comments</a></p>",
+      "published_at": "2026-12-16T12:11:31Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/nzfy9w",
+      "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+      "url": "https://modus-lisp.github.io/",
+      "author": "modus-lisp.github.io via r31r06",
+      "description": "<p>A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) with native translators for nine CPU architectures.</p> <p><a href=\"https://lobste.rs/s/nzfy9w/modus_bare_metal_lisp_for_sovereign\">Comments</a></p>",
+      "published_at": "2026-12-15T22:52:29Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/wpcr2x",
+      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+      "url": "https://www.namtao.com/it-s-not-wasted-data",
+      "author": "namtao.com via florianhartung",
+      "description": "<p>Also available in video/audio form: <a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\">https://www.youtube.com/watch?v=pqiZhn0zp0c</a></p> <p><a href=\"https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training\">Comments</a></p>",
+      "published_at": "2026-12-15T22:02:29Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/bbxemn",
+      "title": "horb of the mivvel",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "author": "dn42.burble.com via henkjan",
+      "description": "<p><a href=\"https://lobste.rs/s/bbxemn/horb_mivvel\">Comments</a></p>",
+      "published_at": "2026-12-14T09:48:46Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/byrvks",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "author": "lucumr.pocoo.org via arcatan",
+      "description": "<p><a href=\"https://lobste.rs/s/byrvks/language_for_nobody\">Comments</a></p>",
+      "published_at": "2026-12-14T06:21:04Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

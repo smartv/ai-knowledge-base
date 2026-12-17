@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "openai-blog",
+  "source": "rss",
+  "collected_at": "2026-12-17T14:52:35Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "author": "openai-blog",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "published_at": "2026-12-17T00:00:00Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "author": "openai-blog",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "author": "openai-blog",
+      "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "published_at": "2026-12-16T00:00:00Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "author": "openai-blog",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "author": "openai-blog",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "collected_at": "2026-12-17T14:52:35Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

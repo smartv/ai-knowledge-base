@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261217-0003",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/perfectted",
+  "source_id": "https://openai.com/business/customer-stories/perfectted",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-17T00:00:00Z",
+  "collected_at": "2026-12-17T14:52:35Z",
+  "summary": "这是 OpenAI 官网发布的一则客户案例，介绍抹茶品牌 PerfectTed 如何使用 ChatGPT、Codex 和 OpenAI API 提升创意产出、自动化工作流程，并支持团队规模化运营全球业务。该条目属于厂商营销性质的客户故事，而非技术发布或研究论文，内容以应用场景展示为主，缺少模型能力、性能指标或架构细节。其价值在于提供一个消费品品牌将对话式 AI 与代码生成工具嵌入日常运营的实践样本，可供关注 AI 落地方式与团队效率提升的读者参考，但不宜作为技术选型依据。",
+  "key_points": [
+    "OpenAI 客户案例，介绍抹茶品牌 PerfectTed 的 AI 应用实践",
+    "使用 ChatGPT、Codex 与 OpenAI API 三类产品",
+    "目标是释放创意、自动化工作流并支持全球业务扩张",
+    "属营销性质内容，无技术指标或架构细节"
+  ],
+  "tags": [
+    "openai",
+    "product",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-17/openai-blog-20261217T145236538253Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

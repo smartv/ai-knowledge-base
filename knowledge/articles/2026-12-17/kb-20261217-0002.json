@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261217-0002",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "source": "hacker_news",
+  "source_url": "https://www.allstate.com/serviceupdate",
+  "source_id": "https://news.ycombinator.com/item?id=50921788",
+  "author": "deroe",
+  "language": "en",
+  "published_at": "2026-12-16T16:22:03Z",
+  "collected_at": "2026-12-17T14:52:35Z",
+  "summary": "该条目是 Hacker News 上关于 Allstate 服务更新页面的讨论帖，标题称 Allstate 几乎持续不断地遭到 AI 工具攻击。帖子获得 533 分、387 条评论，热度较高，说明 AI 驱动的自动化攻击已成为保险等大型企业面临的现实安全问题。由于描述仅包含链接与讨论数据，未提供攻击方式、影响范围或应对措施等细节，其价值主要在于引发对 AI 工具被滥用于持续攻击、企业安全防护与 AI 安全治理的讨论。",
+  "key_points": [
+    "标题称 Allstate 几乎持续遭到 AI 工具攻击",
+    "Hacker News 热度 533 分、387 条评论，讨论活跃",
+    "描述未给出攻击方式、影响范围或应对细节",
+    "反映 AI 工具滥用与企业安全防护的行业关注点"
+  ],
+  "tags": [
+    "ai-safety",
+    "automation",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-17/hacker-news-best-20261217T145236537384Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
