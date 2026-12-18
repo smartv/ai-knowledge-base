@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "huggingface-blog",
+  "source": "rss",
+  "collected_at": "2026-12-18T14:41:11Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-18T05:00:13Z",
+      "collected_at": "2026-12-18T14:41:11Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-18T00:00:00Z",
+      "collected_at": "2026-12-18T14:41:11Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-17T19:24:18Z",
+      "collected_at": "2026-12-18T14:41:11Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-17T17:52:43Z",
+      "collected_at": "2026-12-18T14:41:11Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "huggingface-blog",
+      "source": "rss",
+      "source_id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "author": "huggingface-blog",
+      "description": "",
+      "published_at": "2026-12-17T00:00:00Z",
+      "collected_at": "2026-12-18T14:41:11Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

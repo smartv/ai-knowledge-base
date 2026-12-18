@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261218-0005",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "source_id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-18T05:00:13Z",
+  "collected_at": "2026-12-18T14:41:11Z",
+  "summary": "该条目是 Hugging Face 博客上关于使用 NVIDIA Nemotron 3.5 Transcribe 进行阿拉伯语语音识别的技术文章，标题强调提示词语言对识别效果的影响。它关注的是阿拉伯语 ASR 场景下提示词语言选择这一实践问题，提示开发者在使用该转写模型时需注意提示词语言与目标语言之间的匹配关系。由于条目未提供描述，具体实验设置、对比结果与结论均无法确认。值得关注之处在于，它把提示词工程引入语音识别流程，对多语言 ASR 的部署与调优具有参考价值，但信息量有限，需结合原文进一步核实。",
+  "key_points": [
+    "主题为使用 NVIDIA Nemotron 3.5 Transcribe 进行阿拉伯语语音识别",
+    "标题强调提示词语言对转写效果有影响",
+    "属于多语言 ASR 场景下的提示词工程实践",
+    "条目无描述，具体方法与结论需查阅原文"
+  ],
+  "tags": [
+    "speech",
+    "prompt-engineering",
+    "multimodal"
+  ],
+  "category": "paper",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-18/huggingface-blog-20261218T144112113651Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

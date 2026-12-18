@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261218-0001",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "source_id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-17T00:00:00Z",
+  "collected_at": "2026-12-18T14:41:11Z",
+  "summary": "这是 Hugging Face 博客发布的一篇关于 AI 评测生态的梳理文章，标题指向对评测领域整体格局的测绘，聚焦专业知识、可及性与开放性三个维度。它试图回答评测资源由谁掌握、谁能参与、开放程度如何等问题，为理解当前 AI 评测体系的分布与门槛提供框架性视角。由于条目未提供正文描述，具体方法与结论无法确认，但评测生态的开放性与参与门槛是当前模型能力比较、基准可信度讨论中的关键议题，值得关注其后续内容。",
+  "key_points": [
+    "标题指向对 AI 评测生态的整体测绘，而非单一基准介绍",
+    "关注专业知识、可及性与开放性三个维度",
+    "涉及评测资源由谁掌握、谁能参与的问题",
+    "评测开放性与门槛关系到基准可信度与公平比较"
+  ],
+  "tags": [
+    "evaluation",
+    "benchmark",
+    "ai"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-18/huggingface-blog-20261218T144112113651Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

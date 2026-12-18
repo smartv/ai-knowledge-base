@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261218-0003",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "source_id": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-18T00:00:00Z",
+  "collected_at": "2026-12-18T14:41:11Z",
+  "summary": "该条目是 Hugging Face 博客发布的一篇关于 Qwen4 harness adapters 的介绍，标题称其为“单一 LoRA 适配器”，用于在“每个推理层级”实现高效的 agentic coding。从标题判断，它面向基于 Qwen4 的智能体编码场景，试图用单个 LoRA 适配器覆盖不同推理强度，从而降低适配与部署成本。由于条目没有提供描述，具体实现方式、性能数据和适用范围均无法确认。值得关注之处在于：若该方案确实成立，可能简化 agentic coding 的适配流程，并为开源模型在编码智能体中的高效部署提供新思路。",
+  "key_points": [
+    "标题称其为单一 LoRA 适配器，面向 Qwen4 harness 场景",
+    "目标是支持各推理层级下的高效 agentic coding",
+    "可能降低智能体编码适配与部署的复杂度",
+    "条目无描述，具体机制与效果无法核实"
+  ],
+  "tags": [
+    "llm",
+    "agent",
+    "open-source"
+  ],
+  "category": "model",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-18/huggingface-blog-20261218T144112113651Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

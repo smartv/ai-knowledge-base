@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261218-0002",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "source": "hacker_news",
+  "source_url": "https://wisdomtable.ai/",
+  "source_id": "https://news.ycombinator.com/item?id=50927560",
+  "author": "pmandelstein",
+  "language": "en",
+  "published_at": "2026-12-16T23:02:25Z",
+  "collected_at": "2026-12-18T14:41:11Z",
+  "summary": "一位80岁、非程序员的前裁缝与禅修者，用几个月时间在iPad上通过与Claude对话，做出了名为WisdomTable的AI应用。用户可提出真实问题，从79个声音（佛陀、耶稣、马可·奥勒留、汉娜·阿伦特、弗洛伊德、玛丽·奥利弗、临终关怀护士、你的祖母等）中最多选十个，或添加自己的角色，让它们共同回答并彼此呼应或温和分歧；还可追问、让某个声音“多说一点”，或让AI总结共识、分歧与一句可带走的话。回复由AI依据各人真实教诲与说话方式想象生成，并非引语，网站已明确说明。技术上是一个GitHub Pages上的HTML页面加一个调用Claude的Cloudflare Worker，无账号、无广告、不存储数据，免费并由作者自付AI成本。值得关注的是它展示了非程序员借助AI完成产品构建的路径，以及用多角色对话做反思与阅读引导的轻量应用形态。",
+  "key_points": [
+    "80岁非程序员在iPad上通过与Claude对话完成开发",
+    "最多选十个声音共同回答，可追问、展开与总结共识分歧",
+    "AI生成内容基于真实教诲但非引语，网站明确标注",
+    "单页HTML加Cloudflare Worker调用Claude，无账号无存储",
+    "免费且作者自付AI成本，定位为引导阅读真实文本的邀请"
+  ],
+  "tags": [
+    "llm",
+    "product",
+    "prompt-engineering"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-18/hacker-news-best-20261218T144112112731Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
