@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0004",
+  "title": "Expanding our safeguards on AI research",
+  "source": "hacker_news",
+  "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "source_id": "https://news.ycombinator.com/item?id=50960304",
+  "author": "surprisetalk",
+  "language": "en",
+  "published_at": "2026-12-19T01:45:19Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "Anthropic 发布文章，宣布扩大对 AI 研究的安全保障措施。该条目来自 Hacker News，热度较高，说明业界对前沿实验室如何界定和管控敏感研究议题高度关注。由于描述仅提供链接与讨论数据，未披露具体措施内容，其价值主要在于提示 AI 安全治理正从模型层延伸到研究活动本身，值得跟踪后续细则与社区反馈。",
+  "key_points": [
+    "Anthropic 宣布扩大 AI 研究领域的安全保障措施",
+    "Hacker News 讨论热度高，591 分、618 条评论",
+    "描述未披露具体措施细节，需查阅原文",
+    "反映 AI 安全治理向研究活动层面延伸的趋势"
+  ],
+  "tags": [
+    "ai-safety",
+    "anthropic",
+    "alignment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-19/hacker-news-best-20261219T135148849931Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

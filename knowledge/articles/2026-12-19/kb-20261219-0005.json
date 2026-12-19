@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0005",
+  "title": "Lies, damned lies, and AI benchmarks",
+  "source": "hacker_news",
+  "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+  "source_id": "https://news.ycombinator.com/item?id=50948647",
+  "author": "matt_d",
+  "language": "en",
+  "published_at": "2026-12-18T08:44:07Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "这是一篇来自 Hamel 博客、在 Hacker News 上获得 534 分和 188 条评论的文章，标题借用“谎言、该死的谎言与统计”的句式，指向 AI 基准测试的可信度问题。从标题与来源看，文章讨论的是 AI 基准（benchmark）作为模型能力衡量手段的局限与误用，属于对评测实践的批评性观点文章。它值得关注的原因在于：基准分数常被用于模型选型、宣传与排名，若评测本身存在偏差或可被操纵，会直接影响技术决策；同时该文在 HN 引发大量讨论，说明评测可信度是当前社区的共同关切。由于仅提供标题与链接，具体论据与案例无法确认。",
+  "key_points": [
+    "标题借用“谎言、该死的谎言与统计”，指向 AI 基准测试的可信度问题",
+    "文章来自 Hamel 博客，在 Hacker News 获 534 分、188 条评论，讨论热度高",
+    "主题涉及基准分数被用于模型选型与宣传时可能产生的误导",
+    "属于对评测实践的批评性观点，而非新模型或新工具发布"
+  ],
+  "tags": [
+    "benchmark",
+    "evaluation",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-19/hacker-news-best-20261219T135148849931Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

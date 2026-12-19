@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "lobsters-ai-ml",
+  "source": "rss",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/rwmfbm",
+      "title": "What Was AlphaFold?",
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "author": "blog.cappnc.org via FedericoSchonborn",
+      "description": "<p><a href=\"https://lobste.rs/s/rwmfbm/what_was_alphafold\">Comments</a></p>",
+      "published_at": "2026-12-19T02:15:37Z",
+      "collected_at": "2026-12-19T13:51:47Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/l5k7yc",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "author": "anthropic.com via martinald",
+      "description": "<p><a href=\"https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research\">Comments</a></p>",
+      "published_at": "2026-12-19T02:07:26Z",
+      "collected_at": "2026-12-19T13:51:47Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/lyxdyo",
+      "title": "A Cascaded Approach to Duplex Problems",
+      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+      "author": "avartha.ai by 1ntEgr8",
+      "description": "<p><a href=\"https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems\">Comments</a></p>",
+      "published_at": "2026-12-18T23:29:52Z",
+      "collected_at": "2026-12-19T13:51:47Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/bbduva",
+      "title": "What are the Countermeasures?",
+      "url": "https://www.massicotte.org/blog/countermeasures/",
+      "author": "massicotte.org via xlthlx",
+      "description": "<p><a href=\"https://lobste.rs/s/bbduva/what_are_countermeasures\">Comments</a></p>",
+      "published_at": "2026-12-17T20:08:36Z",
+      "collected_at": "2026-12-19T13:51:47Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/e4plbx",
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+      "url": "https://hexagonmath.org/pdf/2612.02490v1",
+      "author": "hexagonmath.org via nk_kolja",
+      "description": "<p>The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics.</p> <p>Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional endomorphisms) than P-256 and Ec25519.</p> <p><a href=\"https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic\">Comments</a></p>",
+      "published_at": "2026-12-16T12:11:31Z",
+      "collected_at": "2026-12-19T13:51:47Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

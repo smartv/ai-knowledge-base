@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0002",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "source": "rss",
+  "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "source_id": "https://openai.com/index/how-we-built-intelligent-ui",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-18T08:00:00Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "OpenAI 介绍了 ChatGPT 中 Intelligent UI 的构建方式：通过新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，让模型输出能够转化为可交互的界面。该方案解决的是如何把模型生成内容稳定地映射为平台原生 UI 组件，而非仅输出纯文本。值得关注的是，它展示了模型输出格式、编译与渲染分层协作的工程路径，对构建富交互式 AI 产品具有参考价值。",
+  "key_points": [
+    "采用新的响应格式承载界面意图",
+    "服务端编译器负责将模型输出转换为可渲染结构",
+    "客户端运行时与平台原生渲染器配合完成展示",
+    "体现模型输出与 UI 渲染分层解耦的工程思路"
+  ],
+  "tags": [
+    "openai",
+    "llm",
+    "product"
+  ],
+  "category": "framework",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-19/openai-blog-20261219T135148851168Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-19T13:52:43Z"
+    }
+  }
+}

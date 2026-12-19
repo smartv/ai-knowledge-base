@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0006",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/qodo",
+  "source_id": "https://openai.com/business/customer-stories/qodo",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-18T00:00:00Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "这是 OpenAI 发布的 Qodo 客户案例，介绍 Qodo 在代码审查场景中使用 GPT-5.6 与 GPT-6 的效果。据描述，GPT-5.6 相比 GPT-5.5 将代码审查速度提升约 1.5 倍，同时减少 50% 的 token 消耗；GPT-6 则使用户实际采纳的缺陷发现占比提高 20%。该案例的价值在于，它用真实业务指标量化了模型升级在代码审查这一高频工程场景中的收益，既涉及推理效率与成本，也涉及输出质量与可执行性，对评估编码助手类产品的模型选型与 ROI 有参考意义。",
+  "key_points": [
+    "GPT-5.6 相比 GPT-5.5 代码审查速度提升约 1.5 倍",
+    "token 消耗减少 50%，直接降低推理成本",
+    "GPT-6 使用户实际采纳的缺陷发现占比提高 20%",
+    "以客户案例形式量化模型升级在代码审查场景的收益"
+  ],
+  "tags": [
+    "openai",
+    "coding-assistant",
+    "evaluation"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-19/openai-blog-20261219T135148851168Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

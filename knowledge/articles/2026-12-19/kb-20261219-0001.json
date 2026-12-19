@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0001",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "source": "rss",
+  "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "source_id": "https://openai.com/index/introducing-gpt-live-1-2",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-18T08:00:00Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "OpenAI 发布 GPT-Live-1.2，将全双工视频能力引入 ChatGPT 与 OpenAI API。该模型可在用户共享画面时同步观看，并实时聆听与回应，解决传统多模态交互中视频输入与语音对话难以并行的问题。值得关注的是，全双工视频意味着模型能边看边听边说，为实时视觉助手、远程协作与交互式应用提供新的能力基础，同时通过 API 开放也便于开发者集成到自有产品中。",
+  "key_points": [
+    "GPT-Live-1.2 将全双工视频能力引入 ChatGPT 与 OpenAI API",
+    "模型可在用户共享画面时同步观看，并实时聆听与回应",
+    "面向实时视觉交互场景，为开发者提供 API 集成能力"
+  ],
+  "tags": [
+    "openai",
+    "multimodal",
+    "llm"
+  ],
+  "category": "model",
+  "relevance_score": 0.7,
+  "score": 7,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-19/openai-blog-20261219T135148851168Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-19T13:52:43Z"
+    }
+  }
+}

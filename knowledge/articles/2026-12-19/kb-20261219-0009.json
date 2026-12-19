@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0009",
+  "title": "A Cascaded Approach to Duplex Problems",
+  "source": "rss",
+  "source_url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+  "source_id": "https://lobste.rs/s/lyxdyo",
+  "author": "avartha.ai by 1ntEgr8",
+  "language": "en",
+  "published_at": "2026-12-18T23:29:52Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "该条目是 avartha.ai 博客的一篇文章，标题为《A Cascaded Approach to Duplex Problems》，讨论针对“双工问题”的级联式方法。描述中仅包含指向 lobste.rs 讨论帖的链接，未提供具体技术细节、实现方式或实验数据。从标题看，文章可能涉及将复杂问题拆解为多级串联处理流程的思路，但具体适用场景与效果无法从现有信息确认。由于缺乏实质内容，其参考价值有限，仅适合作为线索进一步查阅原文与社区讨论。",
+  "key_points": [
+    "标题指向双工问题的级联式处理方法",
+    "描述仅含 lobste.rs 讨论链接，无技术细节",
+    "未提供实现方式、实验数据或效果验证",
+    "需查阅原文与社区讨论才能评估价值"
+  ],
+  "tags": [
+    "ai",
+    "research",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-19/lobsters-ai-ml-20261219T135148850454Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0007",
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "source_id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-18T00:00:00Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "这是 OpenAI 发布的一则客户案例，介绍小型财富管理公司 Abundance Wealth Counselors 如何将 ChatGPT、Codex 和 dots 等 AI 工具用于业务。据描述，该公司借助 AI 自动处理文书工作、构建定制工具，并在问题演变为风险之前提前发现。该条目的价值在于展示 AI 在中小型专业服务机构中的实际落地方式，而非提供技术细节或可复现方案；由于内容属于厂商客户故事，缺乏量化效果与独立验证，参考时应保持审慎。",
+  "key_points": [
+    "OpenAI 客户案例，展示小型财富管理公司的 AI 应用",
+    "用 ChatGPT、Codex 和 dots 自动化文书处理",
+    "通过 AI 构建定制工具并提前发现问题",
+    "属于厂商宣传性案例，缺少量化效果数据"
+  ],
+  "tags": [
+    "openai",
+    "automation",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-19/openai-blog-20261219T135148851168Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

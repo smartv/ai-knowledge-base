@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261219-0008",
+  "title": "What Was AlphaFold?",
+  "source": "rss",
+  "source_url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "source_id": "https://lobste.rs/s/rwmfbm",
+  "author": "blog.cappnc.org via FedericoSchonborn",
+  "language": "en",
+  "published_at": "2026-12-19T02:15:37Z",
+  "collected_at": "2026-12-19T13:51:47Z",
+  "summary": "这是一篇来自个人博客、经 Lobste.rs 讨论区转发的文章，标题为《What Was AlphaFold?》，从标题看属于对 AlphaFold 的回顾性评述，可能讨论其历史定位与影响。但条目仅提供了标题、链接和评论区入口，未包含正文内容或任何具体论点、数据与结论，因此无法判断其分析深度与信息价值。该条目热度为 0，且发布时间标注为 2026 年，来源为个人博客，权威性有限。对关注蛋白质结构预测与 AI for Science 的读者而言，若原文确有对 AlphaFold 的复盘，可能具备一定参考价值，但仅凭现有元数据不足以支撑高评分。",
+  "key_points": [
+    "标题指向对 AlphaFold 的回顾性评述，但正文内容未提供",
+    "条目仅有链接与评论区入口，无摘要、数据或结论",
+    "来源为个人博客经 Lobste.rs 转发，热度为 0",
+    "发布时间标注为 2026 年，时效性与权威性存疑"
+  ],
+  "tags": [
+    "ai",
+    "research",
+    "deep-learning"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-19/lobsters-ai-ml-20261219T135148850454Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
