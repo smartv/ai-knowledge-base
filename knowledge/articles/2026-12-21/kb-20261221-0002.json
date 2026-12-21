@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0002",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "source": "hacker_news",
+  "source_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source_id": "https://news.ycombinator.com/item?id=50983657",
+  "author": "zanek",
+  "language": "en",
+  "published_at": "2026-12-21T00:41:17Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "这是一篇来自 Hacker News 的评论文章，标题为《Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography》，讨论 Anthropic 可能推动的 AI 安全护栏路径：以法律强制实施、以密码学手段验证。文章关注 AI 安全治理如何从企业自律转向可验证的合规机制，涉及监管、密码学证明与 AI 护栏的结合。该条目在 Hacker News 获得 588 分和 215 条评论，说明这一议题在技术社区引发较高关注，值得关注其对 AI 安全政策与技术验证方向的讨论价值。",
+  "key_points": [
+    "文章讨论以法律强制、密码学验证的 AI 护栏路径",
+    "聚焦 Anthropic 在 AI 安全治理上的可能走向",
+    "涉及监管合规与可验证安全机制的结合",
+    "Hacker News 热度 588 分、215 条评论，社区关注度高"
+  ],
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "anthropic"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-21/hacker-news-best-20261221T173632710530Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-21T17:37:24Z"
+    }
+  }
+}

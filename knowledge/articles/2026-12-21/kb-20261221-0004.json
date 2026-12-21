@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0004",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "source": "rss",
+  "source_url": "https://openai.com/index/gpt-ada-physics",
+  "source_id": "https://openai.com/index/gpt-ada-physics",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-21T06:00:00Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "OpenAI 发布 GPT-Ada 在物理学研究中的应用案例：两篇预印本论文中，物理学家借助 GPT-Ada 对加速膨胀宇宙进行建模，并在实时模拟标准模型方面取得进展。该条目展示了大模型作为科研辅助工具在数十年未解物理问题上的潜力，值得关注的是其从通用对话向科学建模与计算辅助场景的延伸，但具体方法、验证程度与可复现性仍需以预印本原文为准。",
+  "key_points": [
+    "GPT-Ada 被用于两篇物理学预印本研究",
+    "涉及加速膨胀宇宙的建模问题",
+    "推进标准模型的实时模拟",
+    "体现大模型在科研辅助场景的应用潜力"
+  ],
+  "tags": [
+    "llm",
+    "research",
+    "models"
+  ],
+  "category": "model",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-21/openai-blog-20261221T173632711234Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-21T17:37:24Z"
+    }
+  }
+}

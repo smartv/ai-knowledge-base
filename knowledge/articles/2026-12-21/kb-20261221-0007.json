@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0007",
+  "title": "Introducing OpenAI Voyager",
+  "source": "rss",
+  "source_url": "https://openai.com/index/voyager",
+  "source_id": "https://openai.com/index/voyager",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-21T14:00:00Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "OpenAI 发布名为 Voyager 的新项目，面向企业与研究人员开放，宣称可让他们获得 AI 能力的“下一次重大跃升”，用于解决长期存在的问题并达成此前不可能的结果。该条目仅给出项目定位与目标受众，未披露具体技术形态、能力指标、开放方式或时间表，因此其价值主要在于信号意义：OpenAI 正以项目化方式向外部机构输出前沿能力，可能影响企业级 AI 应用的接入路径与竞争格局。关注点在于后续是否公布访问条件、能力边界与安全约束。",
+  "key_points": [
+    "OpenAI 推出 Voyager 项目，面向企业与研究人员开放",
+    "定位为获取 AI 能力重大跃升的通道，解决长期难题",
+    "描述未披露具体技术形态、能力指标与开放方式",
+    "信号意义在于前沿能力向外部机构项目化输出"
+  ],
+  "tags": [
+    "openai",
+    "ai",
+    "research"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-21/openai-blog-20261221T173632711234Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

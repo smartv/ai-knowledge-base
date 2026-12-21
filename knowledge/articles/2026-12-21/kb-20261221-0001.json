@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0001",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "source": "hacker_news",
+  "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "source_id": "https://news.ycombinator.com/item?id=50984048",
+  "author": "pcvarmint",
+  "language": "en",
+  "published_at": "2026-12-21T01:30:52Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "据 CNBC 报道，Anthropic 将阻止 Claude 被用于预训练新的 AI 模型。该条目在 Hacker News 上获得 557 分和 126 条评论，讨论热度较高。这一举措涉及模型提供方对自身输出用途的限制，关系到 AI 模型训练数据的来源合规、服务条款边界以及行业竞争格局。值得关注的是，它可能影响依赖第三方模型生成数据来训练自有模型的团队，并引发关于模型输出使用权限、数据授权与 AI 安全治理的讨论。",
+  "key_points": [
+    "Anthropic 将阻止 Claude 被用于预训练新的 AI 模型",
+    "该消息在 Hacker News 获得 557 分、126 条评论",
+    "涉及模型输出用途限制与训练数据合规问题",
+    "可能影响依赖第三方模型生成训练数据的团队"
+  ],
+  "tags": [
+    "anthropic",
+    "ai-safety",
+    "training"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-21/hacker-news-best-20261221T173632710530Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-21T17:37:24Z"
+    }
+  }
+}

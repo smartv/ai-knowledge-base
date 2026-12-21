@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0009",
+  "title": "The Anti-Singularity",
+  "source": "rss",
+  "source_url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+  "source_id": "https://lobste.rs/s/iddsv6",
+  "author": "math.columbia.edu via lr0",
+  "language": "en",
+  "published_at": "2026-12-21T16:39:23Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "该条目来自哥伦比亚大学数学系 Peter Woit 的博客 Not Even Wrong，标题为《The Anti-Singularity》，描述中仅包含指向 Lobsters 讨论帖的链接，未提供正文内容。从标题看，文章可能讨论与“奇点”叙事相反的观点，但具体论点、涉及的技术或人物均无法从现有信息确认。由于缺少实质内容，无法判断其技术价值，仅可作为一条待进一步阅读的评论性线索。",
+  "key_points": [
+    "来源为数学博客 Not Even Wrong，属评论性内容",
+    "标题暗示对奇点叙事的反向观点，但正文未提供",
+    "描述仅有 Lobsters 讨论链接，无实质信息",
+    "无法确认涉及的具体技术或论证"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-21/lobsters-ai-ml-20261221T173632710893Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

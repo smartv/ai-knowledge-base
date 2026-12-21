@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0003",
+  "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+  "source": "hacker_news",
+  "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "source_id": "https://news.ycombinator.com/item?id=50984235",
+  "author": "nreece",
+  "language": "en",
+  "published_at": "2026-12-21T01:58:31Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "安永（EY）的一项研究指出，AI 已在企业中被广泛使用，但在工作流程未被重新设计的地方，AI 带来的价值会流失。该研究关注的是 AI 落地中的组织与流程问题，而非模型能力本身，强调仅部署工具不足以产生回报，需要同步重构工作方式。该条目在 Hacker News 获得 306 分和 207 条评论，讨论热度较高，对正在推进 AI 转型的企业具有参考价值。",
+  "key_points": [
+    "研究认为 AI 已无处不在，但价值在未重新设计工作的地方流失",
+    "问题核心在于工作流程与组织方式，而非 AI 工具本身",
+    "强调部署 AI 需同步重构工作方式才能产生实际回报",
+    "Hacker News 上获得 306 分、207 条评论，讨论热度较高"
+  ],
+  "tags": [
+    "ai",
+    "deployment",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-21/hacker-news-best-20261221T173632710530Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-21T17:37:24Z"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261221-0005",
+  "title": "The next generation of game development",
+  "source": "rss",
+  "source_url": "https://openai.com/index/next-generation-game-development",
+  "source_id": "https://openai.com/index/next-generation-game-development",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-21T05:44:00Z",
+  "collected_at": "2026-12-21T17:35:57Z",
+  "summary": "OpenAI 发布博客，介绍其使用 GPT-Ada 在两周内完成两款游戏开发：与电影制作人合作改编 CRITTERZ，并从零构建 Bite Size Town。该条目展示了大模型在游戏开发流程中的实际应用案例，涉及内容改编与原创制作两种路径。值得关注之处在于，它提供了 AI 辅助游戏开发的落地样本，可用于观察模型在创意生产、协作流程和端到端交付中的角色，但描述未披露具体技术细节、成本或质量评估。",
+  "key_points": [
+    "OpenAI 使用 GPT-Ada 在两周内完成两款游戏开发",
+    "CRITTERZ 为与电影制作人合作改编的项目",
+    "Bite Size Town 为从零构建的原创游戏",
+    "展示大模型在游戏开发流程中的实际应用案例"
+  ],
+  "tags": [
+    "openai",
+    "llm",
+    "product"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-21/openai-blog-20261221T173632711234Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
