@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261222-0001",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "source": "hacker_news",
+  "source_url": "https://commontraces.org/",
+  "source_id": "https://news.ycombinator.com/item?id=50996047",
+  "author": "MonLiH",
+  "language": "en",
+  "published_at": "2026-12-21T19:52:37Z",
+  "collected_at": "2026-12-22T15:34:19Z",
+  "summary": "该条目介绍一个名为 commontraces.org 的项目，号召用户上传自己的 agent 日志（traces），以加速开源 LLM 研究。它针对的是 agent 运行轨迹数据稀缺、难以公开获取的问题，通过汇集真实使用中的 agent 日志，为开源模型训练与评测提供数据来源。条目在 Hacker News 上获得 869 分、257 条评论，讨论热度较高，说明社区对 agent 数据共享与开源研究基础设施有较强兴趣。值得关注的是其数据来源、隐私与授权处理方式，以及这些日志将如何被用于模型改进。",
+  "key_points": [
+    "项目号召上传 agent 日志以支持开源 LLM 研究",
+    "针对 agent 轨迹数据稀缺、难以公开获取的问题",
+    "Hacker News 热度 869 分、257 条评论，社区关注度高",
+    "关注点在于数据隐私、授权与日志使用方式"
+  ],
+  "tags": [
+    "agent",
+    "dataset",
+    "open-source"
+  ],
+  "category": "dataset",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-22/hacker-news-best-20261222T153431793771Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-22T15:35:30Z"
+    }
+  }
+}

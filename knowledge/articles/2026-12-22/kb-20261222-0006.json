@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261222-0006",
+  "title": "Opening an OpenAI Office in Canada",
+  "source": "rss",
+  "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "source_id": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-22T00:00:00Z",
+  "collected_at": "2026-12-22T15:34:19Z",
+  "summary": "OpenAI 宣布在多伦多开设办公室并本地招聘，同时介绍加拿大企业如何用 AI 管理库存和审阅财务文档。该条目属于公司扩张与客户案例类公告，不涉及模型、框架或技术细节，对技术选型与研发的参考价值有限，主要反映 OpenAI 在加拿大的市场布局和 AI 在库存管理、财务文档审阅等企业场景中的落地情况。",
+  "key_points": [
+    "OpenAI 将在多伦多开设办公室并本地招聘",
+    "公告提及加拿大企业用 AI 管理库存",
+    "公告提及加拿大企业用 AI 审阅财务文档",
+    "属于公司扩张与客户案例，无技术细节"
+  ],
+  "tags": [
+    "openai",
+    "product",
+    "deployment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-22/openai-blog-20261222T153431794828Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

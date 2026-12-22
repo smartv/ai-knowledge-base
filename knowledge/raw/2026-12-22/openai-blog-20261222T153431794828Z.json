@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "openai-blog",
+  "source": "rss",
+  "collected_at": "2026-12-22T15:34:19Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "author": "openai-blog",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_at": "2026-12-22T00:00:00Z",
+      "collected_at": "2026-12-22T15:34:19Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "author": "openai-blog",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "published_at": "2026-12-21T14:00:00Z",
+      "collected_at": "2026-12-22T15:34:19Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "author": "openai-blog",
+      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "published_at": "2026-12-21T06:00:00Z",
+      "collected_at": "2026-12-22T15:34:19Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "author": "openai-blog",
+      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "published_at": "2026-12-21T05:44:00Z",
+      "collected_at": "2026-12-22T15:34:19Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    },
+    {
+      "feed": "openai-blog",
+      "source": "rss",
+      "source_id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "author": "openai-blog",
+      "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "published_at": "2026-12-21T00:00:00Z",
+      "collected_at": "2026-12-22T15:34:19Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://openai.com/news/rss.xml",
+        "feed_category": "公司博客"
+      }
+    }
+  ]
+}

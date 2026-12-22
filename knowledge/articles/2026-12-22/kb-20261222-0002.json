@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261222-0002",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "source": "rss",
+  "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "source_id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-21T00:00:00Z",
+  "collected_at": "2026-12-22T15:34:19Z",
+  "summary": "这是 OpenAI 发布的客户案例，介绍 Hebbia 借助 GPT-6.3 Astra 在交易团队场景中减少拼凑数字的时间，将更多精力用于解读数据含义。据标题所述，Hebbia 使用该模型后以少 40% 的步骤得到正确答案。该条目属于厂商客户故事，可用于观察新模型在金融交易分析类工作流中的实际应用效果与效率提升，但描述信息有限，缺乏具体评测方法与数据细节，参考价值需结合原始案例判断。",
+  "key_points": [
+    "OpenAI 客户案例，介绍 Hebbia 使用 GPT-6.3 Astra 的效果",
+    "标题称以少 40% 的步骤得到正确答案",
+    "面向交易团队，减少拼凑数字时间，聚焦数据解读",
+    "属厂商客户故事，缺少评测方法与细节"
+  ],
+  "tags": [
+    "openai",
+    "llm",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-22/openai-blog-20261222T153431794828Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
