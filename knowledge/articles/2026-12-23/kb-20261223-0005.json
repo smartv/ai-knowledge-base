@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261223-0005",
+  "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+  "source": "rss",
+  "source_url": "https://tufalabs.ai/research/tufazip/",
+  "source_id": "https://lobste.rs/s/vvmqgf",
+  "author": "tufalabs.ai via kerollmops",
+  "language": "en",
+  "published_at": "2026-12-22T22:25:31Z",
+  "collected_at": "2026-12-23T15:30:59Z",
+  "summary": "tufazip 是 Tufa Labs 发布的一项研究，主题是“学习压缩十亿字节的维基百科”，即用学习方法对大规模文本进行压缩。条目仅提供标题、链接与 Lobsters 讨论入口，未给出方法细节、压缩率或对比基线，因此无法判断其技术路线与效果。值得关注之处在于它把学习式压缩与维基百科这一公开语料结合，可能对数据存储、传输与语料处理有参考价值，但当前信息量有限，需阅读原文后再评估。",
+  "key_points": [
+    "研究主题为用学习方法压缩十亿字节维基百科文本",
+    "来源为 Tufa Labs 研究页面，附 Lobsters 讨论链接",
+    "条目未提供方法、压缩率或对比基线等细节",
+    "学习式压缩可能对存储与语料处理有参考价值"
+  ],
+  "tags": [
+    "research",
+    "dataset",
+    "deep-learning"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-23/lobsters-ai-ml-20261223T153101886047Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

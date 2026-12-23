@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261223-0002",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=51016411",
+  "source_id": "https://news.ycombinator.com/item?id=51016411",
+  "author": "brushfoot",
+  "language": "en",
+  "published_at": "2026-12-23T00:28:03Z",
+  "collected_at": "2026-12-23T15:30:59Z",
+  "summary": "该条目指出 Cloudflare 的 Responsible AI 页面在 12 月 8 日仍声明公司自身不训练大语言模型、客户数据不会被用于训练 LLM，而到 12 月 15 日的下一次 archive.org 快照中该句已被删除。发帖者据此询问 Cloudflare 现在是否在用客户数据训练 LLM，以及训练的是哪些模型。该条目值得关注，因为它涉及云服务商对客户数据使用承诺的措辞变化，可能影响用户对数据隐私与合规风险的判断，但条目本身仅提供页面快照对比，未给出 Cloudflare 的官方解释或具体训练细节。",
+  "key_points": [
+    "12 月 8 日页面声明 Cloudflare 不自行训练 LLM，客户数据不用于训练",
+    "12 月 15 日快照中该声明已被删除，引发对政策变化的疑问",
+    "发帖者询问 Cloudflare 是否在用客户数据训练 LLM 及具体模型",
+    "条目仅提供页面快照对比，未包含官方回应或训练细节"
+  ],
+  "tags": [
+    "llm",
+    "ai-safety",
+    "alignment"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-23/hacker-news-best-20261223T153101885335Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-23T15:31:57Z"
+    }
+  }
+}

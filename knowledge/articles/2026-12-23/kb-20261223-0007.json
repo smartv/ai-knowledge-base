@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261223-0007",
+  "title": "Proofs and Prompts",
+  "source": "rss",
+  "source_url": "https://proofsandprompts.com/",
+  "source_id": "https://lobste.rs/s/7ueqq7",
+  "author": "proofsandprompts.com via evmar",
+  "language": "en",
+  "published_at": "2026-12-22T16:44:21Z",
+  "collected_at": "2026-12-23T15:30:59Z",
+  "summary": "该条目来自 RSS 源，标题为“Proofs and Prompts”，链接指向 proofsandprompts.com，作者标注为 proofsandprompts.com via evmar，发布时间为 2026-12-22，热度为 0。描述中仅包含一个指向 lobste.rs 讨论页的链接，没有提供任何关于该网站或项目内容、功能、技术方案或应用场景的实质信息。因此无法判断它具体是什么、解决什么问题，也无法评估其技术价值或值得关注的理由。仅从标题推测可能与形式化证明与提示词相关，但这属于无依据的推断，不应作为事实。建议在获取正文内容后再做分析。",
+  "key_points": [
+    "条目仅含标题、链接和讨论页链接，无实质内容描述",
+    "来源为 RSS，作者标注为 proofsandprompts.com via evmar",
+    "热度为 0，发布时间为 2026-12-22",
+    "无法确认其属于模型、框架、工具还是观点类内容"
+  ],
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.1,
+  "score": 1,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-23/lobsters-ai-ml-20261223T153101886047Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

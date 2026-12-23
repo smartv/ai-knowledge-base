@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261223-0003",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "source": "hacker_news",
+  "source_url": "https://mistral.ai/news/mistral-discovery/",
+  "source_id": "https://news.ycombinator.com/item?id=51008586",
+  "author": "notfried",
+  "language": "en",
+  "published_at": "2026-12-22T15:58:09Z",
+  "collected_at": "2026-12-23T15:30:59Z",
+  "summary": "Mistral 发布名为 Mistral Discovery 的产品，官方定位为“把前沿 AI 交到科学家手中”，面向科研场景提供前沿模型能力。该条目来自 Hacker News，获得 1538 分与 314 条评论，讨论热度很高。由于描述仅包含标题与链接，未披露具体模型规格、功能、定价或开放方式，其技术细节与可用性仍需查阅原文确认。值得关注之处在于：Mistral 作为欧洲主要模型厂商，将产品线延伸至科研用户，可能影响科研领域的前沿模型选型与竞争格局，也反映科研场景对前沿 AI 的需求正在成为厂商争夺的方向。",
+  "key_points": [
+    "Mistral 推出 Mistral Discovery，定位为面向科学家的前沿 AI 产品",
+    "Hacker News 热度 1538 分、314 条评论，社区关注度高",
+    "条目未提供模型规格、功能与开放方式等细节，需查原文",
+    "反映科研场景成为前沿模型厂商的新竞争方向"
+  ],
+  "tags": [
+    "mistral",
+    "llm",
+    "research"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-23/hacker-news-best-20261223T153101885335Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-23T15:31:57Z"
+    }
+  }
+}

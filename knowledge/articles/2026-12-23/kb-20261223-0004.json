@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261223-0004",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "source": "rss",
+  "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source_id": "https://openai.com/index/chatgpt-financial-services-updates",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-22T19:00:00Z",
+  "collected_at": "2026-12-23T15:30:59Z",
+  "summary": "OpenAI 发布面向金融服务的新版 ChatGPT，搭载 GPT-6.3 Astra，重点提升金融推理能力、金融搜索质量，并新增公司筛选工具与更丰富的金融数据接入。该产品面向金融行业用户，解决专业场景下模型推理深度不足、检索结果不精准以及数据覆盖有限的问题。值得关注的是，这是通用大模型向垂直行业产品化落地的典型动作，将模型能力、检索与筛选工具打包为行业解决方案，可能影响金融机构的投研与合规工作流，也反映 OpenAI 在行业化产品线上的持续投入。",
+  "key_points": [
+    "新版 ChatGPT for Financial Services 搭载 GPT-6.3 Astra 模型",
+    "强化金融推理能力，提升专业场景下的分析质量",
+    "改进金融搜索，并新增公司筛选工具",
+    "扩展金融数据覆盖范围，面向金融行业用户"
+  ],
+  "tags": [
+    "openai",
+    "llm",
+    "product"
+  ],
+  "category": "tool",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-23/openai-blog-20261223T153101886745Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-23T15:31:57Z"
+    }
+  }
+}

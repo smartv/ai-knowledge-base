@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261223-0001",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "source": "rss",
+  "source_url": "https://openai.com/index/openai-safety-cases-update",
+  "source_id": "https://openai.com/index/openai-safety-cases-update",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-22T12:00:00Z",
+  "collected_at": "2026-12-23T15:30:59Z",
+  "summary": "OpenAI 发布安全案例（safety cases）方法更新，说明其如何用安全案例来决定何时启动或暂停一次训练运行。文中介绍团队如何评估对齐（alignment）、遏制（containment）与监控（monitoring）三个方面。该内容属于前沿模型开发中的安全治理实践，把安全评估嵌入训练流程的决策节点，而非事后审查，对关注 AI 安全、训练基础设施与模型发布流程的读者具有参考价值。",
+  "key_points": [
+    "安全案例用于决定训练运行的启动或暂停",
+    "评估维度包括对齐、遏制与监控",
+    "将安全评估嵌入训练流程决策节点",
+    "属于 OpenAI 安全治理方法的公开说明"
+  ],
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "training"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-23/openai-blog-20261223T153101886745Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-23T15:31:57Z"
+    }
+  }
+}
