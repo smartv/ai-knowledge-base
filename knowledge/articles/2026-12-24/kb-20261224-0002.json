@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261224-0002",
+  "title": "Animating worlds",
+  "source": "rss",
+  "source_url": "https://openai.com/index/animating-worlds",
+  "source_id": "https://openai.com/index/animating-worlds",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-23T00:00:00Z",
+  "collected_at": "2026-12-24T15:26:15Z",
+  "summary": "OpenAI 发布的一篇博客，介绍艺术家如何利用 AI 创作并精修完全可编辑的动画，属于产品能力预览。它关注的是 AI 在动画制作流程中的实际应用，强调生成结果可编辑而非一次性输出，这对需要反复调整的创作工作流更有价值。值得关注之处在于，它展示了生成式 AI 从静态图像向可迭代、可修改的动态内容延伸的方向，也提示了 AI 辅助创作工具在专业美术流程中的落地方式。由于描述仅为概览，具体模型、功能边界与可用性未在原文中说明。",
+  "key_points": [
+    "介绍艺术家用 AI 创作并精修动画的方式",
+    "强调动画结果完全可编辑，便于反复调整",
+    "属于产品能力预览，面向创作工作流",
+    "体现生成式 AI 向动态内容延伸的趋势"
+  ],
+  "tags": [
+    "ai",
+    "product",
+    "workflow"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-24/openai-blog-20261224T152620328123Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

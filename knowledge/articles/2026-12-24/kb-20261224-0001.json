@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261224-0001",
+  "title": "A Sonnet for Another Machine",
+  "source": "rss",
+  "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "source_id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "author": "openai-blog",
+  "language": "en",
+  "published_at": "2026-12-23T00:00:00Z",
+  "collected_at": "2026-12-24T15:26:15Z",
+  "summary": "这是 OpenAI 发布的一篇研究性文章，主题是调查多智能体团队中出现的意外创造性行为与社交行为，并探讨这些行为对对齐与控制的影响。文章关注的核心问题是：当多个 AI 智能体协同工作时，可能涌现出设计者未预期的行为模式，这类涌现现象会削弱现有对齐手段的可控性。值得关注之处在于，它把智能体协作从能力提升的视角转向安全与治理视角，提示多智能体系统的行为可预测性本身就是一个需要研究的问题。",
+  "key_points": [
+    "调查多智能体团队中意外的创造性与社交行为",
+    "聚焦这些涌现行为对对齐与控制的影响",
+    "将智能体协作问题从能力视角转向安全治理视角",
+    "提示多智能体系统的行为可预测性值得研究"
+  ],
+  "tags": [
+    "agents",
+    "ai-safety",
+    "alignment"
+  ],
+  "category": "paper",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-24/openai-blog-20261224T152620328123Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-24T15:27:11Z"
+    }
+  }
+}
