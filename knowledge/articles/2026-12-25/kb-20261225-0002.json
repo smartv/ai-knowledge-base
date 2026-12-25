@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261225-0002",
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "source": "hacker_news",
+  "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "source_id": "https://news.ycombinator.com/item?id=51027595",
+  "author": "jorispeeters",
+  "language": "en",
+  "published_at": "2026-12-23T19:17:45Z",
+  "collected_at": "2026-12-25T15:28:52Z",
+  "summary": "这是一篇 Semafor 报道，讨论开源 AI 支持者正在组织起来，准备在华盛顿展开政策层面的博弈。文章聚焦开源 AI 阵营如何联合发声、应对监管与政策压力，属于行业政策与生态动态观察，而非技术发布。值得关注之处在于，它反映出开源 AI 社区正从技术协作走向政治与政策倡导，可能影响未来开源模型、开放权重及相关监管规则的走向。该条目在 Hacker News 上获得 1783 分、628 条评论，讨论热度较高，说明开源 AI 的政策化议题已引发广泛关注。",
+  "key_points": [
+    "开源 AI 支持者正组织起来，准备在华盛顿进行政策博弈",
+    "报道聚焦开源 AI 阵营的联合发声与监管应对",
+    "反映开源 AI 从技术协作走向政策倡导的趋势",
+    "Hacker News 热度 1783 分、628 条评论，讨论度高"
+  ],
+  "tags": [
+    "open-source",
+    "ai",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-25/hacker-news-best-20261225T152853344799Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

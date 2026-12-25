@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261225-0003",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "source": "hacker_news",
+  "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "source_id": "https://news.ycombinator.com/item?id=51026332",
+  "author": "hubraumhugo",
+  "language": "en",
+  "published_at": "2026-12-23T17:46:50Z",
+  "collected_at": "2026-12-25T15:28:52Z",
+  "summary": "这是一个在 Hacker News 上发布的 Show HN 项目，用于追踪 HN 社区对各家 AI 实验室及其模型的情绪倾向。它把 HN 上关于 AI 实验室和模型的讨论汇总成情绪指标，帮助读者了解社区对不同厂商和模型的态度变化。该条目在 HN 获得 489 分和 241 条评论，说明社区对 AI 厂商口碑与舆论走向有较高关注度。对关注模型选型、厂商声誉和社区反馈的研究者与从业者而言，这类情绪追踪可作为公开讨论的补充信号，但需注意其基于论坛讨论，代表性有限。",
+  "key_points": [
+    "追踪 HN 社区对 AI 实验室及其模型的情绪倾向",
+    "以 Show HN 形式发布，获 489 分、241 条评论",
+    "可作为观察厂商口碑与社区反馈的公开信号",
+    "基于论坛讨论，样本代表性有限，需谨慎解读"
+  ],
+  "tags": [
+    "evaluation",
+    "llm",
+    "open-source"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-25/hacker-news-best-20261225T152853344799Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

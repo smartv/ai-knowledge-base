@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261225-0001",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "source": "hacker_news",
+  "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "source_id": "https://news.ycombinator.com/item?id=51036170",
+  "author": "theanonymousone",
+  "language": "en",
+  "published_at": "2026-12-24T11:33:09Z",
+  "collected_at": "2026-12-25T15:28:52Z",
+  "summary": "该条目是 Hacker News 上的一则讨论帖，标题称英伟达 CEO 黄仁勋表示英伟达将成为前沿 AI 模型公司，并附有 vectorwire.ai 的文章链接与 HN 评论链接。帖子获得 1244 分、742 条评论，热度很高。它值得关注之处在于：英伟达长期被视为 AI 算力与 GPU 供应商，若其定位转向自研前沿模型，可能改变模型层与硬件层的竞争格局，并引发关于算力厂商与模型厂商关系的讨论。但条目本身仅提供标题与链接，未包含具体模型名称、技术路线、发布时间或战略细节，相关判断需以原文为准。",
+  "key_points": [
+    "标题称黄仁勋宣布英伟达将成为前沿 AI 模型公司",
+    "HN 帖子热度 1244 分、742 条评论，讨论度很高",
+    "条目仅含标题与链接，缺少模型与技术细节",
+    "若属实，可能影响算力厂商与模型厂商的竞争格局"
+  ],
+  "tags": [
+    "ai",
+    "gpu",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-25/hacker-news-best-20261225T152853344799Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

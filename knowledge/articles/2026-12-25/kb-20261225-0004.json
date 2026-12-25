@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261225-0004",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "source": "rss",
+  "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "source_id": "https://lobste.rs/s/uxh33q",
+  "author": "blog.remote-mcp.com via goliath",
+  "language": "en",
+  "published_at": "2026-12-25T15:10:08Z",
+  "collected_at": "2026-12-25T15:28:52Z",
+  "summary": "这是一篇博客文章，标题为《The Grug Brained AI-Developer: An LLM appendix》，属于对“Grug Brained”系列观点的补充附录，讨论 AI 开发者与 LLM 相关话题。条目仅提供标题、来源链接和评论区链接，未给出正文内容，因此无法确认其具体论点、案例或结论。从标题与来源看，它更可能是个人观点类文章而非技术发布或研究论文。值得关注之处在于它延续了开发者社区对 AI 辅助开发实践的讨论，但信息量有限，需阅读原文后才能判断其价值。",
+  "key_points": [
+    "标题表明这是 Grug Brained 系列的 LLM 附录，属观点类文章",
+    "条目仅含标题与评论链接，缺少正文内容与具体论点",
+    "来源为个人博客，热度为 0，社区关注度有限",
+    "主题涉及 AI 开发者与 LLM 实践，但细节无法从现有信息确认"
+  ],
+  "tags": [
+    "llm",
+    "ai",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-25/lobsters-ai-ml-20261225T152853345099Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
