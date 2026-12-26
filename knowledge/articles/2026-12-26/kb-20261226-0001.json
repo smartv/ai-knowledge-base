@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261226-0001",
+  "title": "Handwritten Digit Recognition",
+  "source": "rss",
+  "source_url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+  "source_id": "https://lobste.rs/s/rxkhqz",
+  "author": "code.jsoftware.com via veqq",
+  "language": "en",
+  "published_at": "2026-12-26T04:51:38Z",
+  "collected_at": "2026-12-26T14:41:13Z",
+  "summary": "该条目是 J 语言社区 wiki 上的一篇随笔，主题为手写数字识别，来源为 RSS 聚合，描述中仅包含指向 lobste.rs 讨论页的链接，未提供具体方法、数据集或实验结果。从标题与站点性质看，它更可能是一篇用 J 语言实现或演示手写数字识别的技术随笔，而非新的模型或工具发布。由于缺乏实质内容，无法判断其技术深度与新颖性，仅对关注数组编程语言、经典机器学习教学示例的读者有一定参考价值，整体信息量有限。",
+  "key_points": [
+    "J 语言 wiki 上的手写数字识别随笔，属经典机器学习示例",
+    "描述仅含 lobste.rs 讨论链接，无方法、数据或结果细节",
+    "来源为 RSS 聚合，热度为 0，缺乏社区关注度",
+    "对数组编程语言与教学示例感兴趣的读者可能有参考价值"
+  ],
+  "tags": [
+    "deep-learning",
+    "research",
+    "open-source"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-26/lobsters-ai-ml-20261226T144116744325Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
