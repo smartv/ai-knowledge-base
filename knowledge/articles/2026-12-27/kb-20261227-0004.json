@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261227-0004",
+  "title": "Endings and Beginnings of Software Development",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+  "source_id": "https://lobste.rs/s/tf7snb",
+  "author": "lucumr.pocoo.org via natfu",
+  "language": "en",
+  "published_at": "2026-12-27T13:01:36Z",
+  "collected_at": "2026-12-27T15:04:34Z",
+  "summary": "这是 Armin Ronacher 博客上的一篇观点文章，标题为《Endings and Beginnings of Software Development》，由 natfu 通过 RSS 收录并附有 Lobsters 讨论链接。条目本身未提供正文或摘要，仅能确认其主题涉及软件开发阶段的结束与开始，属于个人技术评论而非工具、模型或研究论文。由于缺少实质内容，无法判断其具体论点、涉及的技术栈或对 AI 辅助开发的立场，因此信息价值有限，仅适合作为对软件开发范式变迁感兴趣的读者进一步点开原文阅读的线索。",
+  "key_points": [
+    "标题指向软件开发阶段的结束与开始，属个人观点文章",
+    "来源为 lucumr.pocoo.org 博客，经 RSS 收录并附 Lobsters 讨论链接",
+    "条目未提供正文摘要，具体论点与技术细节无法确认",
+    "无热度数据，缺乏社区反馈信号"
+  ],
+  "tags": [
+    "opinion",
+    "ai",
+    "workflow"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-27/lobsters-ai-ml-20261227T150435891960Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "feed": "hacker-news-best",
+  "source": "hacker_news",
+  "collected_at": "2026-12-27T15:04:34Z",
+  "count": 2,
+  "items": [
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=51072023",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "author": "DeepLogin",
+      "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 263 # Comments: 167",
+      "published_at": "2026-12-27T09:16:39Z",
+      "collected_at": "2026-12-27T15:04:34Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "hacker-news-best",
+      "source": "hacker_news",
+      "source_id": "https://news.ycombinator.com/item?id=51062875",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "author": "ksec",
+      "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1103 # Comments: 437",
+      "published_at": "2026-12-26T16:19:19Z",
+      "collected_at": "2026-12-27T15:04:34Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://hnrss.org/best?q=AI+OR+LLM+OR+agent",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

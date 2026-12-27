@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261227-0001",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "source": "hacker_news",
+  "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "source_id": "https://news.ycombinator.com/item?id=51062875",
+  "author": "ksec",
+  "language": "en",
+  "published_at": "2026-12-26T16:19:19Z",
+  "collected_at": "2026-12-27T15:04:34Z",
+  "summary": "Epoch AI 的数据洞察指出，前沿 AI 能力大约在 11 个月后才会出现在可在笔记本电脑上运行的开源模型中，衡量依据是 ECI 能力指数。该条目讨论的是前沿闭源模型与本地可部署开源模型之间的能力差距及其随时间收窄的速度，而非某个具体模型或工具。它值得关注，是因为这一时间差直接关系到开源生态追赶前沿的速度、本地推理与隐私部署的可行性，以及硬件与量化等技术对能力落地的约束。",
+  "key_points": [
+    "前沿能力约 11 个月后才进入笔记本级开源模型",
+    "以 ECI 指数衡量前沿模型与本地开源模型的能力差距",
+    "反映开源生态追赶前沿模型的时间滞后",
+    "对本地部署、隐私推理与硬件选型有参考价值"
+  ],
+  "tags": [
+    "open-source",
+    "llm",
+    "evaluation"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-27/hacker-news-best-20261227T150435891690Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-27T15:05:33Z"
+    }
+  }
+}

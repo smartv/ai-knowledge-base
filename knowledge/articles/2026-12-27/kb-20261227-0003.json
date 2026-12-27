@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261227-0003",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "source": "hacker_news",
+  "source_url": "https://www.nippon.com/en/articles/-/58275",
+  "source_id": "https://news.ycombinator.com/item?id=51072023",
+  "author": "DeepLogin",
+  "language": "en",
+  "published_at": "2026-12-27T09:16:39Z",
+  "collected_at": "2026-12-27T15:04:34Z",
+  "summary": "该条目报道日本年度流行词为“gyurareru”，指因人工智能而失去工作。文章来自 nippon.com，在 Hacker News 上获得 263 分和 167 条评论，说明 AI 对就业的冲击已成为日本社会广泛讨论的公共议题。值得关注的是，这一词汇的流行反映出 AI 替代人类岗位的焦虑正从技术圈扩散到大众语境，可能影响劳动力市场预期、政策讨论与企业用工决策。条目本身仅提供标题、链接与热度信息，未包含具体行业、数据或政策细节。",
+  "key_points": [
+    "日本年度流行词为“gyurareru”，意为因 AI 失去工作",
+    "该词流行显示 AI 替代就业焦虑进入大众公共讨论",
+    "Hacker News 热度 263 分、167 条评论，讨论度较高",
+    "条目未提供具体行业、数据或政策细节"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "research"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-27/hacker-news-best-20261227T150435891690Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

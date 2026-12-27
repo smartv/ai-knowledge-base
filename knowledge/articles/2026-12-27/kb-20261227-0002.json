@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261227-0002",
+  "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+  "source": "rss",
+  "source_url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+  "source_id": "https://lobste.rs/s/cpcpn4",
+  "author": "softwaremechanic.mataroa.blog by HanaMMWonko",
+  "language": "en",
+  "published_at": "2026-12-27T14:37:41Z",
+  "collected_at": "2026-12-27T15:04:34Z",
+  "summary": "ShardStow 是一个用 Rust 编写的离线电子书压缩与阅读工具（v0.0.15），作者因 Anna's Archive 下线而开发，目标是让电子书经 USB 插入手机后离线阅读。它探索在严格阅读器约束下的神经文本压缩：阅读器 crate 仅用整数运算（无 f32/f64）、不使用 mmap、仅 CPU 解码（AVX2/VNNI、NEON/SDOT 及标量回退），且 USB 盘上不存正文倒排索引或向量数据库。值得关注的是它把神经压缩与极简离线阅读场景结合，并公开了编码器结果表与原始遥测数据，对边缘设备上的压缩与推理工程有参考价值。",
+  "key_points": [
+    "Rust 实现的离线电子书压缩与阅读工具，面向 USB 插入手机的阅读场景",
+    "阅读器仅用整数运算、无 mmap、纯 CPU 解码，支持 AVX2/VNNI 与 NEON/SDOT",
+    "USB 盘上不保留正文倒排索引或向量数据库，强调紧凑与快速提取",
+    "作者公开编码器结果表与原始遥测数据，便于评估压缩效果",
+    "项目由作者借助生成式 AI 辅助研究后构建，部分文档为 AI 生成并编辑"
+  ],
+  "tags": [
+    "open-source",
+    "inference",
+    "quantization"
+  ],
+  "category": "tool",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-27/lobsters-ai-ml-20261227T150435891960Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
