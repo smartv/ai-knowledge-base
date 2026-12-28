@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261228-0002",
+  "title": "AI debt insurance cost surges to record level",
+  "source": "hacker_news",
+  "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "source_id": "https://news.ycombinator.com/item?id=51077249",
+  "author": "cs702",
+  "language": "en",
+  "published_at": "2026-12-27T19:28:49Z",
+  "collected_at": "2026-12-28T18:34:06Z",
+  "summary": "该条目是 Hacker News 上对《金融时报》一篇报道的转载，标题称“AI 债务保险成本飙升至创纪录水平”。描述仅提供原文与评论链接，并显示 232 分、161 条评论，未给出报道正文或具体数据。从标题可推断，报道关注与 AI 相关债务的信用保险成本上升，可能反映市场对 AI 领域融资与偿债风险的担忧。值得关注之处在于，它把 AI 讨论从模型能力延伸到金融风险与资本开支可持续性，且 HN 讨论热度较高，但条目本身信息有限，具体成因与数据需查阅原文。",
+  "key_points": [
+    "标题称 AI 债务保险成本升至创纪录水平，指向 AI 相关融资的信用风险",
+    "条目仅含 FT 原文与 HN 评论链接，未提供报道正文或具体数据",
+    "HN 热度 232 分、161 条评论，显示该话题引发较多讨论",
+    "关注点从模型能力转向 AI 资本开支与债务可持续性"
+  ],
+  "tags": [
+    "ai",
+    "opinion",
+    "infrastructure"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-28/hacker-news-best-20261228T183407262618Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

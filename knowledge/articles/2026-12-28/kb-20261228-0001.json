@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261228-0001",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "source": "hacker_news",
+  "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "source_id": "https://news.ycombinator.com/item?id=51073598",
+  "author": "acossta",
+  "language": "en",
+  "published_at": "2026-12-27T13:29:24Z",
+  "collected_at": "2026-12-28T18:34:06Z",
+  "summary": "该条目引用 Epoch AI 的数据洞察，指出 Nvidia 的 AI 芯片目前占用全球 EUV 光刻产能的 6–9%，而 2023 年这一比例仅为 1%。它揭示了 AI 加速器制造对先进制程产能的挤占程度，说明 AI 算力扩张已从设计层面延伸到半导体供应链的稀缺环节。值得关注的是，EUV 产能是先进芯片制造的瓶颈资源，其分配变化会影响 GPU 供给、成本以及非 AI 芯片的产能空间，因此该数据为评估 AI 基础设施扩张的物理约束提供了量化视角。",
+  "key_points": [
+    "Nvidia AI 芯片占用全球 EUV 产能 6–9%，2023 年仅 1%",
+    "EUV 光刻是先进制程瓶颈，产能分配影响 GPU 供给与成本",
+    "数据来自 Epoch AI，HN 讨论热度 430 分、334 条评论",
+    "反映 AI 算力扩张已传导至半导体制造供应链约束"
+  ],
+  "tags": [
+    "gpu",
+    "infrastructure",
+    "ai"
+  ],
+  "category": "dataset",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-28/hacker-news-best-20261228T183407262618Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-28T18:35:02Z"
+    }
+  }
+}

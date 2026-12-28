@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261228-0003",
+  "title": "SomebodyGPT – Humans Replace AI",
+  "source": "hacker_news",
+  "source_url": "https://somebodygpt.com/",
+  "source_id": "https://news.ycombinator.com/item?id=51086663",
+  "author": "djbonka",
+  "language": "en",
+  "published_at": "2026-12-28T12:39:41Z",
+  "collected_at": "2026-12-28T18:34:06Z",
+  "summary": "SomebodyGPT 是一个以“人类替代 AI”为卖点的产品，标题直白地宣称由真人取代人工智能来提供服务。条目仅提供站点链接与 Hacker News 讨论页，未披露具体实现方式、定价或适用场景，因此无法判断其技术架构与商业模式。值得关注之处在于它触及了当前 AI 产品的一个反向思路：在模型能力与成本、可靠性之间，人工介入是否仍是某些场景的更优解。该条目在 HN 获得 326 分、152 条评论，说明这一话题引发了较多讨论，但热度本身不等于产品成熟度，建议结合原站与评论区进一步核实。",
+  "key_points": [
+    "标题宣称由人类替代 AI，属于反向定位的产品思路",
+    "条目仅含链接与讨论页，未说明实现方式与商业模式",
+    "HN 获 326 分、152 条评论，话题讨论度较高",
+    "缺乏技术细节，产品成熟度与真实性需进一步核实"
+  ],
+  "tags": [
+    "ai",
+    "product",
+    "chatbot"
+  ],
+  "category": "tool",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-28/hacker-news-best-20261228T183407262618Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
