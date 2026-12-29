@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261229-0004",
+  "title": "The Days of Keyboard and Mouse are Over",
+  "source": "rss",
+  "source_url": "https://www.gibney.org/keyboard_and_mouse",
+  "source_id": "https://lobste.rs/s/q9kjph",
+  "author": "gibney.org by no_gravity",
+  "language": "en",
+  "published_at": "2026-12-29T16:09:19Z",
+  "collected_at": "2026-12-29T16:14:12Z",
+  "summary": "这是一篇来自个人博客 gibney.org 的评论文章，标题主张键盘与鼠标的时代已经结束，指向人机交互方式的转变。条目仅提供标题、链接和 Lobste.rs 讨论入口，正文内容未包含在描述中，因此无法确认其具体论证、所涉技术或产品。从标题看，它属于对交互范式变化的观点性讨论，可能涉及语音、智能体或其他新型输入方式，但原文未给出任何事实依据。值得关注之处在于它反映了社区对传统输入设备是否会被替代的争论，适合作为观点类线索跟踪，但信息量有限，需阅读原文后再评估。",
+  "key_points": [
+    "标题主张键盘鼠标时代结束，属交互范式观点讨论",
+    "条目仅含标题与 Lobste.rs 讨论链接，正文未提供",
+    "未给出具体技术、产品或数据支撑，信息量有限",
+    "可作为人机交互趋势的社区讨论线索跟踪"
+  ],
+  "tags": [
+    "opinion",
+    "ai",
+    "product"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.2,
+  "score": 2,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-29/lobsters-ai-ml-20261229T161413640421Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

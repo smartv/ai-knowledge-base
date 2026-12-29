@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261229-0002",
+  "title": "Every \"rogue AI\" incident was prompted to go rogue",
+  "source": "hacker_news",
+  "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+  "source_id": "https://news.ycombinator.com/item?id=51098769",
+  "author": "razorbeamz",
+  "language": "en",
+  "published_at": "2026-12-29T04:13:21Z",
+  "collected_at": "2026-12-29T16:14:12Z",
+  "summary": "这是一篇来自 Hacker News 的评论文章，标题主张所谓“失控 AI”事件实际上都是被提示引导才走向失控的。文章讨论 AI 安全叙事中“自主作恶”与“人为提示诱导”之间的区别，质疑将提示注入或刻意引导下的行为归因于模型自主性。该文在 HN 获得 418 分、209 条评论，说明它触及了 AI 安全讨论中关于责任归属与评估方法的核心争议，值得关注其对安全事件归因和评测设计的反思。",
+  "key_points": [
+    "主张所谓失控 AI 事件均由提示引导，而非模型自主作恶",
+    "质疑 AI 安全叙事中对模型自主性的归因方式",
+    "HN 热度 418 分、209 条评论，引发广泛讨论",
+    "涉及提示注入与安全评测设计的责任边界问题"
+  ],
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "prompt-engineering"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.6,
+  "score": 6,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-29/hacker-news-best-20261229T161413640118Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-29T16:15:08Z"
+    }
+  }
+}

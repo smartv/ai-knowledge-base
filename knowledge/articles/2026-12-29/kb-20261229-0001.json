@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261229-0001",
+  "title": "stablyai/orca",
+  "source": "github_trending",
+  "source_url": "https://github.com/stablyai/orca",
+  "source_id": "stablyai/orca",
+  "author": "stablyai",
+  "language": "en",
+  "published_at": "2026-12-29T16:14:02Z",
+  "collected_at": "2026-12-29T16:14:10Z",
+  "summary": "Orca 是 stablyai 开源的 TypeScript 项目，定位为让用户使用自己的订阅（如 Claude Code、Grok、Agy、Codex）运行一整套 bot 集群，并支持桌面端、移动端与远程运行时。它面向 AI 编码代理的编排与自动化场景，结合 agent-ide、终端、worktrees、swarm 等主题，试图把多个编码代理统一调度到同一工作流中。其价值在于降低多代理并行协作的使用门槛，并让用户复用已有订阅而非额外付费；仓库热度极高，值得关注其实际可用性与生态整合能力。",
+  "key_points": [
+    "支持用自有订阅运行 Claude Code、Codex、Grok 等多类 bot",
+    "提供桌面、移动与远程运行时三种接入方式",
+    "聚焦多代理编排、swarm 与 worktrees 等编码自动化场景",
+    "TypeScript 实现，仓库热度极高，社区关注度强"
+  ],
+  "tags": [
+    "agent",
+    "orchestration",
+    "open-source"
+  ],
+  "category": "framework",
+  "relevance_score": 0.7,
+  "score": 7,
+  "status": "analyzed",
+  "raw_path": "knowledge/raw/2026-12-29/github-20261229T161413638975Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "sent",
+      "message_id": null,
+      "sent_at": "2026-12-29T16:15:08Z"
+    }
+  }
+}
