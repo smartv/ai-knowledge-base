@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261230-0003",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "rss",
+  "source_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "source_id": "https://lobste.rs/s/4tosum",
+  "author": "blog.github.com via rau",
+  "language": "en",
+  "published_at": "2026-12-29T17:48:51Z",
+  "collected_at": "2026-12-30T15:52:33Z",
+  "summary": "这是 GitHub 安全博客对 Niels Provos 的访谈，标题显示话题涵盖 bcrypt 密码哈希、蜜罐技术、AI 智能体，以及“设想事情如何出错”的安全思维。条目本身仅提供标题与评论链接，未给出访谈正文，因此无法确认具体论点或结论。值得关注之处在于，它把 AI 智能体纳入安全从业者的风险推演框架，与 bcrypt、蜜罐等传统安全实践并置讨论，可能涉及智能体部署中的攻击面与防御思路。由于缺少实质内容，本条更适合作为线索性阅读，而非可直接引用的技术依据。",
+  "key_points": [
+    "访谈对象为 Niels Provos，话题横跨 bcrypt、蜜罐与 AI 智能体",
+    "标题强调“设想事情如何出错”，指向安全风险推演思维",
+    "条目仅含标题与评论链接，缺少访谈正文细节",
+    "将 AI 智能体与传统安全实践并置，可能涉及攻击面讨论"
+  ],
+  "tags": [
+    "ai-safety",
+    "agents",
+    "opinion"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.3,
+  "score": 3,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-30/lobsters-ai-ml-20261230T155233687434Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

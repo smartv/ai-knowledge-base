@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261230-0002",
+  "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+  "source": "rss",
+  "source_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "source_id": "https://lobste.rs/s/edkzvc",
+  "author": "media.ccc.de via c-cube",
+  "language": "en",
+  "published_at": "2026-12-29T18:32:36Z",
+  "collected_at": "2026-12-30T15:52:33Z",
+  "summary": "这是一场来自 CCC（Chaos Communication Congress）的演讲录像，主题是从零开始构建语言模型，标题以“小、古怪、需求多”形容这类模型。条目仅提供标题、来源与链接，未给出演讲内容细节，因此无法确认其具体技术路线、模型规模或演示结果。值得关注之处在于它属于面向公众的技术分享，可能涉及小规模语言模型的训练与实现经验，对希望理解 LLM 底层构建过程、而非仅调用现成 API 的开发者有参考价值。",
+  "key_points": [
+    "CCC 演讲录像，主题为从零构建语言模型",
+    "标题暗示聚焦小规模、行为古怪的模型",
+    "条目未提供具体技术细节或实验结果",
+    "面向公众的技术分享，适合了解 LLM 构建过程"
+  ],
+  "tags": [
+    "llm",
+    "training",
+    "open-source"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-30/lobsters-ai-ml-20261230T155233687434Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
