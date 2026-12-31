@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261231-0004",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "hacker_news",
+  "source_url": "https://github.com/xraymemory/shrooms.md",
+  "source_id": "https://news.ycombinator.com/item?id=51120843",
+  "author": "idempotent_",
+  "language": "en",
+  "published_at": "2026-12-30T16:34:35Z",
+  "collected_at": "2026-12-31T15:59:08Z",
+  "summary": "Shrooms.md 是一个托管在 GitHub 上的开源项目，标题将其定位为“给 agent 用的娱乐性药物”，从命名与描述看，它面向 AI agent 场景，可能通过某种提示或配置方式改变 agent 的行为状态。条目本身只提供了仓库链接与 Hacker News 讨论链接，未给出具体实现细节、技术原理或适用场景，因此无法确认其实际功能与可靠性。该项目在 Hacker News 上获得 659 分和 184 条评论，讨论热度较高，说明 agent 行为调控这一话题受到社区关注，值得作为 agent 提示工程与行为实验方向的线索进一步查看原仓库。",
+  "key_points": [
+    "开源 GitHub 项目，标题定位为给 agent 使用的“娱乐性药物”",
+    "HN 热度 659 分、184 条评论，社区讨论活跃",
+    "描述仅含链接，未披露实现原理与具体功能",
+    "可能涉及 agent 行为状态或提示层面的实验性调控"
+  ],
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "open-source"
+  ],
+  "category": "tool",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-31/hacker-news-best-20261231T155909261119Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

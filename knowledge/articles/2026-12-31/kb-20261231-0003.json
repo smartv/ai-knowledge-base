@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20261231-0003",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "source": "hacker_news",
+  "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "source_id": "https://news.ycombinator.com/item?id=51121955",
+  "author": "mraniki",
+  "language": "en",
+  "published_at": "2026-12-30T18:09:34Z",
+  "collected_at": "2026-12-31T15:59:08Z",
+  "summary": "该条目是 Hacker News 上一条热度较高的讨论，指向《纽约时报》2026 年 12 月 30 日的报道，标题称 SpaceX 使用 Anthropic 的 AI 来训练 Grok，并附有 archive.ph、unwall.app 与路透社的转载链接。条目本身未提供报道正文，因此无法确认具体合作形式、涉及模型或数据范围。值得关注之处在于，它涉及 AI 公司之间的竞争关系、模型训练数据来源与授权等敏感议题，且讨论量达 436 条，反映出社区对头部 AI 厂商之间交叉使用技术的高度关注。",
+  "key_points": [
+    "标题称 SpaceX 使用 Anthropic AI 训练 Grok，但条目未提供正文细节",
+    "来源为《纽约时报》报道，另有路透社等转载链接",
+    "HN 讨论热度 547 分、436 条评论，社区关注度高",
+    "涉及 AI 厂商间技术使用与训练数据来源的敏感议题"
+  ],
+  "tags": [
+    "ai",
+    "llm",
+    "training"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2026-12-31/hacker-news-best-20261231T155909261119Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
