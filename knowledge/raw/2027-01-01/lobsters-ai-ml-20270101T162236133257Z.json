@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed": "lobsters-ai-ml",
+  "source": "rss",
+  "collected_at": "2027-01-01T16:22:33Z",
+  "count": 5,
+  "items": [
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/y8xygr",
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "author": "lucumr.pocoo.org by mitsuhiko",
+      "description": "<p>I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful.</p> <p><a href=\"https://lobste.rs/s/y8xygr/agents_don_t_hallucinate\">Comments</a></p>",
+      "published_at": "2027-01-01T15:22:21Z",
+      "collected_at": "2027-01-01T16:22:33Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/8w3ymm",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+      "author": "brendangregg.com via rfmoz",
+      "description": "<p><a href=\"https://lobste.rs/s/8w3ymm/performance_prompts\">Comments</a></p>",
+      "published_at": "2026-12-31T18:47:31Z",
+      "collected_at": "2027-01-01T16:22:33Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/dfykch",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "author": "youtube.com via vu3rdd",
+      "description": "<p>A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code.</p> <p><a href=\"https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually\">Comments</a></p>",
+      "published_at": "2026-12-31T16:59:06Z",
+      "collected_at": "2027-01-01T16:22:33Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/qxr6vd",
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "author": "axios.com via alemi",
+      "description": "<p><a href=\"https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude\">Comments</a></p>",
+      "published_at": "2026-12-30T08:09:29Z",
+      "collected_at": "2027-01-01T16:22:33Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    },
+    {
+      "feed": "lobsters-ai-ml",
+      "source": "rss",
+      "source_id": "https://lobste.rs/s/edkzvc",
+      "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "author": "media.ccc.de via c-cube",
+      "description": "<p><a href=\"https://lobste.rs/s/edkzvc/small_quirky_needy_building_language\">Comments</a></p>",
+      "published_at": "2026-12-29T18:32:36Z",
+      "collected_at": "2027-01-01T16:22:33Z",
+      "popularity": 0,
+      "language": "en",
+      "extra": {
+        "feed_url": "https://lobste.rs/t/ai.rss",
+        "feed_category": "综合技术"
+      }
+    }
+  ]
+}

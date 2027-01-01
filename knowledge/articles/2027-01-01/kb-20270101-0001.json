@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20270101-0001",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "source": "rss",
+  "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "source_id": "https://huggingface.co/blog/agentic-resource-discovery",
+  "author": "huggingface-blog",
+  "language": "en",
+  "published_at": "2026-12-30T00:00:00Z",
+  "collected_at": "2027-01-01T16:22:33Z",
+  "summary": "该条目是 Hugging Face 博客发布的一则公告，标题为“Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data”。从标题看，它涉及面向智能体的资源发现机制（Agentic Resource Discovery 1.0）以及名为 Banyan 的项目，目标是让智能体能够连接并利用全球开放数据。由于条目未提供描述，具体实现方式、接口形态与数据范围无法确认。值得关注之处在于，智能体如何发现、检索和接入外部开放数据是当前 agent 生态中的关键环节，若该方案提供标准化路径，可能影响 agent 与数据源的集成方式。",
+  "key_points": [
+    "标题指向 Agentic Resource Discovery 1.0 与 Banyan 两个相关项目",
+    "主题是让智能体连接全球开放数据",
+    "来源为 Hugging Face 博客，属官方发布渠道",
+    "条目无描述，具体机制与数据范围无法确认"
+  ],
+  "tags": [
+    "agent",
+    "open-source",
+    "retrieval"
+  ],
+  "category": "framework",
+  "relevance_score": 0.5,
+  "score": 5,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2027-01-01/huggingface-blog-20270101T162236133981Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}

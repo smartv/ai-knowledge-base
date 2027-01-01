@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "kb-20270101-0002",
+  "title": "Agents Don’t Hallucinate",
+  "source": "rss",
+  "source_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "source_id": "https://lobste.rs/s/y8xygr",
+  "author": "lucumr.pocoo.org by mitsuhiko",
+  "language": "en",
+  "published_at": "2027-01-01T15:22:21Z",
+  "collected_at": "2027-01-01T16:22:33Z",
+  "summary": "这是 mitsuhiko 在个人博客发表的一篇观点文章，针对过去一年在 Lobsters 和 Hacker News 上反复出现的“幻觉导致问题”说法作出回应。作者认为把 agent 的问题归因于幻觉并不准确，希望借此澄清相关讨论。文章本身未提供具体技术方案或数据，价值在于提供一个值得对照的视角，帮助读者重新审视 agent 失败原因的归因方式，适合关注 agent 可靠性与 AI 安全讨论的读者参考。",
+  "key_points": [
+    "作者回应社区中关于幻觉造成问题的常见说法",
+    "主张 agent 的问题不应简单归因于幻觉",
+    "文章为观点性讨论，未给出具体技术方案或数据",
+    "适合作为 agent 可靠性归因讨论的参考视角"
+  ],
+  "tags": [
+    "agents",
+    "ai-safety",
+    "llm"
+  ],
+  "category": "opinion",
+  "relevance_score": 0.4,
+  "score": 4,
+  "status": "rejected",
+  "raw_path": "knowledge/raw/2027-01-01/lobsters-ai-ml-20270101T162236133257Z.json",
+  "article_path": null,
+  "distribution": {
+    "telegram": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    },
+    "feishu": {
+      "status": "pending",
+      "message_id": null,
+      "sent_at": null
+    }
+  }
+}
